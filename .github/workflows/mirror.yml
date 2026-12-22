@@ -1,0 +1,23 @@
+name: Mirror cook369/proxy-collect
+
+on:
+  schedule:
+    - cron: '*/5 * * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Mirror dist branch
+        run: |
+          git init --bare mirror.git
+          cd mirror.git
+          git fetch --no-tags https://github.com/cook369/proxy-collect.git \
+            +refs/heads/dist:refs/heads/dist
+          git push --force \
+            "https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}.git" \
+            refs/heads/dist:refs/heads/dist
