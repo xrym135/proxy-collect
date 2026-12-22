@@ -51,6 +51,13 @@ proxies:
   type: vless
   udp: true
   uuid: 48ff2b70-e180-582f-8866-d9a2edeed5f5
+- cipher: chacha20-ietf-poly1305
+  name: '[85la] qilan.de | GB 286553 | 2.1MB/S HOST'
+  password: k1dBOmOB4oqi7Ump37a1bQ
+  port: 8080
+  server: 82.38.31.192
+  type: ss
+  udp: true
 - alterId: 0
   cipher: auto
   name: '[85la] qilan.de | US VMESS 2383222 | 16.2MB/S HOST'
@@ -114,15 +121,6 @@ proxies:
   server: 107.155.57.11
   type: ss
   udp: true
-- alterId: 0
-  cipher: auto
-  name: '[85la] qilan.de | US VMESS 1241626 | 4.2MB/S HOST'
-  network: tcp
-  port: 18000
-  server: 67.220.95.3
-  type: vmess
-  udp: true
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
 - client-fingerprint: chrome
   down: '100'
   name: '[85la] qilan.de | TW HYSTERIA2 1317419 | 2.6MB/S HOST'
@@ -158,6 +156,13 @@ proxies:
   password: k1dBOmOB4oqi7Ump37a1bQ
   port: 8080
   server: 82.38.31.203
+  type: ss
+  udp: true
+- cipher: chacha20-ietf-poly1305
+  name: '[85la] qilan.de | GB 408889 | 2.1MB/S HOST'
+  password: k1dBOmOB4oqi7Ump37a1bQ
+  port: 8080
+  server: 82.38.31.219
   type: ss
   udp: true
 - alterId: 0
@@ -219,6 +224,20 @@ proxies:
   type: vless
   udp: true
   uuid: ca52e2b6-fb9f-4dac-b6dc-49da9923f251
+- cipher: chacha20-ietf-poly1305
+  name: '[85la] qilan.de | GB 285068 | 2.0MB/S HOST'
+  password: k1dBOmOB4oqi7Ump37a1bQ
+  port: 8080
+  server: 82.38.31.193
+  type: ss
+  udp: true
+- cipher: chacha20-ietf-poly1305
+  name: '[85la] qilan.de | GB 286947 | 2.1MB/S HOST'
+  password: k1dBOmOB4oqi7Ump37a1bQ
+  port: 8080
+  server: 82.38.31.186
+  type: ss
+  udp: true
 - cipher: none
   client-fingerprint: chrome
   flow: xtls-rprx-vision
@@ -292,6 +311,24 @@ proxies:
   type: vless
   udp: true
   uuid: 3950b45e-740d-4dca-ac95-505ec8534592
+- alterId: 0
+  cipher: auto
+  client-fingerprint: chrome
+  name: '[85la] qilan.de | US VMESS 62555 | 2.8MB/S HOST'
+  network: ws
+  port: 8443
+  server: 104.21.91.53
+  servername: v2ray1.dozapp.xyz
+  skip-cert-verify: false
+  sni: v2ray1.dozapp.xyz
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
+  ws-opts:
+    headers:
+      Host: v2ray1.dozapp.xyz
+    path: /lMnsZUN4/
 - cipher: none
   client-fingerprint: chrome
   flow: xtls-rprx-vision
@@ -361,13 +398,6 @@ proxies:
   type: ss
   udp: true
 - cipher: chacha20-ietf-poly1305
-  name: '[85la] qilan.de | GB 287227 | 2.3MB/S HOST'
-  password: k1dBOmOB4oqi7Ump37a1bQ
-  port: 8080
-  server: 82.38.31.194
-  type: ss
-  udp: true
-- cipher: chacha20-ietf-poly1305
   name: '[85la] qilan.de | GB 286879 | 2.3MB/S HOST'
   password: k1dBOmOB4oqi7Ump37a1bQ
   port: 8080
@@ -423,6 +453,13 @@ proxies:
   password: k1dBOmOB4oqi7Ump37a1bQ
   port: 8080
   server: 82.38.31.218
+  type: ss
+  udp: true
+- cipher: chacha20-ietf-poly1305
+  name: '[85la] qilan.de | NL BEB7 | 2.1MB/S HOST'
+  password: 4a2rfixophdjffa8KVA4Aa
+  port: 8080
+  server: 193.29.139.234
   type: ss
   udp: true
 - cipher: chacha20-ietf-poly1305
@@ -815,34 +852,6 @@ proxies:
   tls: true
   type: hysteria
   up: '20'
-- client-fingerprint: chrome
-  name: '[cfmeme] 🇭🇰_HK_香港_IPV4'
-  password: 0324fbc29561
-  port: 443
-  server: 5641sdds.df6h451rh.xin
-  servername: images.ctfassets.net
-  skip-cert-verify: true
-  sni: images.ctfassets.net
-  tls: true
-  type: anytls
-- name: '[cfmeme] 🇹🇼_TW_台湾_IPV4 (2)'
-  password: 2902c46c8493
-  port: 443
-  server: rtifgjdr.df6h451rh.xin
-  servername: docs.microsoft.com
-  skip-cert-verify: true
-  sni: docs.microsoft.com
-  tls: true
-  type: anytls
-- name: '[cfmeme] 🇭🇰_HK_香港_IPV4 (2)'
-  password: 2902c46c8493
-  port: 443
-  server: ibsdsf.df6h451rh.xin
-  servername: docs.microsoft.com
-  skip-cert-verify: true
-  sni: docs.microsoft.com
-  tls: true
-  type: anytls
 - alpn:
   - h3
   auth-str: dongtaiwang.com
@@ -931,15 +940,6 @@ proxies:
     headers:
       Host: guanwang.awsno.com
     path: /hls/cctv5phd.m3u8
-- name: '[cfmeme] 🇹🇼_TW_台湾->🇺🇸_US_美国_IPV4'
-  password: 0324fbc29561
-  port: 443
-  server: sdf65h46wr.df6h451rh.xin
-  servername: images.ctfassets.net
-  skip-cert-verify: true
-  sni: images.ctfassets.net
-  tls: true
-  type: anytls
 - cipher: aes-256-gcm
   name: '[cfmeme] 🇮🇹_IT_意大利_IPV4'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
@@ -1004,23 +1004,6 @@ proxies:
   skip-cert-verify: false
   tls: false
   type: ss
-- client-fingerprint: chrome
-  name: '[datiya] 🇹🇼 台湾2'
-  password: 0324fbc29561
-  port: 443
-  server: a54ge.df6h451rh.xin
-  skip-cert-verify: true
-  sni: docs.microsoft.com
-  type: anytls
-  udp: true
-- name: '[datiya] 🇹🇼 台湾3'
-  password: 2902c46c8493
-  port: 443
-  server: er8u54dh.df6h451rh.xin
-  skip-cert-verify: true
-  sni: px.ads.linkedin.com
-  type: anytls
-  udp: true
 - name: '[datiya] 🇹🇼 台湾1'
   password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
   port: 443
@@ -1028,15 +1011,6 @@ proxies:
   skip-cert-verify: true
   sni: zhilegelian444.bpca2026.top
   type: trojan
-  udp: true
-- client-fingerprint: chrome
-  name: '[datiya] 🇭🇰 香港'
-  password: 2902c46c8493
-  port: 443
-  server: 56481.df6h451rh.xin
-  skip-cert-verify: true
-  sni: images.ctfassets.net
-  type: anytls
   udp: true
 - client-fingerprint: random
   flow: xtls-rprx-vision
@@ -1111,6 +1085,18 @@ proxies:
     path: /cctv13.m3u8
 - alterId: '0'
   cipher: auto
+  name: '[fxrj] 分享日记_2'
+  network: ws
+  port: '80'
+  server: 172.111.146.64
+  type: vmess
+  uuid: 05b8c783-7f59-47f9-9923-06a465679f6a
+  ws-opts:
+    headers:
+      host: 172.111.146.64
+    path: /vmess/
+- alterId: '0'
+  cipher: auto
   name: '[fxrj] 分享日记_12'
   network: ws
   port: '80'
@@ -1121,19 +1107,6 @@ proxies:
     headers:
       host: none
     path: /cctv13.m3u8
-- alterId: '0'
-  cipher: auto
-  name: '[fxrj] 分享日记_172'
-  network: ws
-  port: '8443'
-  server: 104.18.37.116
-  tls: true
-  type: vmess
-  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
-  ws-opts:
-    headers:
-      host: v2ray1.dozapp.xyz
-    path: /lMnsZUN4/
 - name: '[fxrj] 分享日记_209'
   network: ws
   port: 443
@@ -1386,20 +1359,6 @@ proxies:
     headers:
       host: v2n1.11676767.xyz
     path: /static/cartfp=chrome
-- name: '[fxrj] 分享日记_235'
-  network: ws
-  port: 8443
-  server: 104.17.48.29
-  servername: iok990.pages.dev
-  skip-cert-verify: true
-  tls: true
-  type: vless
-  udp: true
-  uuid: 13a35482-25e7-4939-831f-4fb3b70c493a
-  ws-opts:
-    headers:
-      host: iok990.pages.dev
-    path: /
 - name: '[fxrj] 分享日记_237'
   network: ws
   port: 443
@@ -1610,20 +1569,6 @@ proxies:
     headers:
       host: fu.baiproxy.us.ci
     path: /?ed=2560
-- name: '[fxrj] 分享日记_262'
-  network: ws
-  port: 443
-  server: tether.dev
-  servername: xtdp.akaram-5624-cba.workers.dev
-  skip-cert-verify: true
-  tls: true
-  type: vless
-  udp: true
-  uuid: dd2525ab-e5b7-58c4-a9b4-511100000000
-  ws-opts:
-    headers:
-      host: xtdp.akaram-5624-cba.workers.dev
-    path: /sync
 - name: '[fxrj] 分享日记_263'
   network: ws
   port: 443
@@ -1652,20 +1597,6 @@ proxies:
     headers:
       host: ghzo7q51sn2b5e2i1670v7dmx.pages.dev
     path: /vl/c5r0drvdsoezo90ujw3stijxlpfwzod?ed=2560
-- name: '[fxrj] 分享日记_265'
-  network: ws
-  port: 443
-  server: 188.114.98.0
-  servername: f2vgbo9r0alvijz562r7q7squz57xutf.pages.dev
-  skip-cert-verify: true
-  tls: true
-  type: vless
-  udp: true
-  uuid: 51a0af77-a60c-4d9b-81a4-f50e1b38d90b
-  ws-opts:
-    headers:
-      host: f2vgbo9r0alvijz562r7q7squz57xutf.pages.dev
-    path: /fp=chrome
 - name: '[fxrj] 分享日记_267'
   network: ws
   port: 443
@@ -1749,20 +1680,6 @@ proxies:
   ws-opts:
     headers:
       host: wallweb5.pages.dev
-    path: /
-- name: '[fxrj] 分享日记_277'
-  network: ws
-  port: 8443
-  server: 162.159.152.91
-  servername: iok990.pages.dev
-  skip-cert-verify: true
-  tls: true
-  type: vless
-  udp: true
-  uuid: 13a35482-25e7-4939-831f-4fb3b70c493a
-  ws-opts:
-    headers:
-      host: iok990.pages.dev
     path: /
 - name: '[fxrj] 分享日记_280'
   network: ws
@@ -2366,20 +2283,6 @@ proxies:
     headers:
       host: web-tomcat.pages.dev
     path: /
-- name: '[fxrj] 分享日记_349'
-  network: ws
-  port: 443
-  server: 104.18.35.30
-  servername: vltj.qzz.io
-  skip-cert-verify: true
-  tls: true
-  type: vless
-  udp: true
-  uuid: 506e4a91-1d05-5683-b84c-2113f673cb19
-  ws-opts:
-    headers:
-      host: vltj.qzz.io
-    path: /id-pusat
 - name: '[fxrj] 分享日记_350'
   network: ws
   port: 443
@@ -3636,30 +3539,6 @@ proxies:
   type: vless
   udp: true
   uuid: 3fa19440-0e1f-468d-ba4b-fcc5f08d4573
-- name: '[fxrj] 分享日记_577'
-  network: tcp
-  port: 443
-  server: tt.hysenvedio.top
-  servername: tt.hysenvedio.top
-  skip-cert-verify: true
-  tls: true
-  type: vless
-  udp: true
-  uuid: 3fa19440-0e1f-468d-ba4b-fcc5f08d4573
-- name: '[fxrj] 分享日记_591'
-  network: ws
-  port: 2087
-  server: 172.67.74.177
-  servername: ns4t32a2zc38o0on-ghqgwsswrh4mqda.pages.dev
-  skip-cert-verify: true
-  tls: true
-  type: vless
-  udp: true
-  uuid: 51a0af77-a60c-4d9b-81a4-f50e1b38d90b
-  ws-opts:
-    headers:
-      host: ns4t32a2zc38o0on-ghqgwsswrh4mqda.pages.dev
-    path: /
 - name: '[fxrj] 分享日记_597'
   network: ws
   port: 2087
@@ -3702,16 +3581,6 @@ proxies:
     headers:
       host: vp10.pages.dev
     path: /
-- name: '[fxrj] 分享日记_612'
-  network: tcp
-  port: 443
-  server: 216.167.114.147
-  servername: tt.hysenvedio.top
-  skip-cert-verify: true
-  tls: true
-  type: vless
-  udp: true
-  uuid: 3fa19440-0e1f-468d-ba4b-fcc5f08d4573
 - name: '[fxrj] 分享日记_613'
   network: ws
   port: 443
@@ -3740,20 +3609,6 @@ proxies:
     headers:
       host: cdn1.salamfox.ir
     path: /5eae7479-a9e0-46e7-af35-0bf270fcf92b
-- name: '[fxrj] 分享日记_616'
-  network: ws
-  port: 2083
-  server: 172.67.163.124
-  servername: iok990.pages.dev
-  skip-cert-verify: true
-  tls: true
-  type: vless
-  udp: true
-  uuid: 13a35482-25e7-4939-831f-4fb3b70c493a
-  ws-opts:
-    headers:
-      host: iok990.pages.dev
-    path: /
 - name: '[fxrj] 分享日记_637'
   network: ws
   port: 443
@@ -4020,6 +3875,14 @@ proxies:
   tls: true
   type: http
   udp: true
+- name: '[jcnode] 🇷🇴罗马尼亚RO001 1.96MB/s危险 TG@jcnode'
+  password: None
+  port: 9002
+  server: 193.176.84.23
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
 - name: '[jcnode] 🇳🇱荷兰NL002 1.94MB/s中性 TG@jcnode'
   password: 'null'
   port: 443
@@ -4193,6 +4056,13 @@ proxies:
   type: http
   udp: true
   username: 'null'
+- name: '[jcnode] 🇷🇴罗马尼亚RO002 1.82MB/s危险 TG@jcnode'
+  port: 9002
+  server: 193.176.84.23
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
 - name: '[jcnode] 🇯🇵日本JP016 1.81MB/s纯净 TG@jcnode'
   password: 'null'
   port: 443
@@ -4338,6 +4208,13 @@ proxies:
   tls: true
   type: http
   udp: true
+- name: '[jcnode] 🇷🇴罗马尼亚RO003 1.75MB/s危险 TG@jcnode'
+  port: 9002
+  server: 193.176.84.20
+  skip-cert-verify: true
+  sni: www.bing.com
+  tls: true
+  type: http
 - name: '[jcnode] 🇺🇸美国US065 1.74MB/s危险 TG@jcnode'
   port: 9002
   server: 138.199.35.217
@@ -4350,6 +4227,13 @@ proxies:
   server: 138.199.35.207
   skip-cert-verify: true
   sni: 138.199.35.207
+  tls: true
+  type: http
+- name: '[jcnode] 🇷🇴罗马尼亚RO004 1.74MB/s危险 TG@jcnode'
+  port: 9002
+  server: 193.176.84.21
+  skip-cert-verify: true
+  sni: www.bing.com
   tls: true
   type: http
 - name: '[jcnode] 🇺🇸美国US070 1.72MB/s危险 TG@jcnode'
@@ -4392,6 +4276,14 @@ proxies:
   tls: true
   type: http
   username: 'null'
+- name: '[jcnode] 🇷🇴罗马尼亚RO005 1.72MB/s危险 TG@jcnode'
+  password: null
+  port: 9002
+  server: 193.176.84.26
+  skip-cert-verify: true
+  tls: true
+  type: http
+  username: null
 - name: '[jcnode] 🇺🇸美国US077 1.71MB/s危险 TG@jcnode'
   port: 9002
   server: 138.199.35.202
@@ -4439,6 +4331,22 @@ proxies:
   tls: true
   type: http
   udp: true
+- name: '[jcnode] 🇷🇴罗马尼亚RO006 1.69MB/s危险 TG@jcnode'
+  password: None
+  port: 9002
+  server: 193.176.84.20
+  skip-cert-verify: true
+  sub_tag: P002-260618
+  tls: true
+  type: http
+  udp: true
+- name: '[jcnode] 🇷🇴罗马尼亚RO007 1.68MB/s危险 TG@jcnode'
+  port: 9002
+  server: 193.176.84.24
+  skip-cert-verify: true
+  sni: www.bing.com
+  tls: true
+  type: http
 - name: '[jcnode] 🇺🇸美国US088 1.68MB/s危险 TG@jcnode'
   password: ''
   port: 9002
@@ -4457,6 +4365,15 @@ proxies:
   tls: true
   type: http
   username: null
+- name: '[jcnode] 🇷🇴罗马尼亚RO008 1.68MB/s危险 TG@jcnode'
+  password: 'null'
+  port: 9002
+  server: 193.176.84.27
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+  username: 'null'
 - name: '[jcnode] 🇺🇸美国US091 1.68MB/s危险 TG@jcnode'
   password: 'null'
   port: 9002
@@ -4481,6 +4398,13 @@ proxies:
   tls: true
   type: http
   username: 'null'
+- name: '[jcnode] 🇷🇴罗马尼亚RO010 1.67MB/s危险 TG@jcnode'
+  port: 9002
+  server: 193.176.84.22
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
 - name: '[jcnode] 🇺🇸美国US093 1.66MB/s危险 TG@jcnode'
   password: None
   port: 9002
@@ -4569,6 +4493,14 @@ proxies:
   tls: true
   type: http
   username: null
+- name: '[jcnode] 🇷🇴罗马尼亚RO013 1.64MB/s危险 TG@jcnode'
+  password: ''
+  port: 9002
+  server: 193.176.84.27
+  skip-cert-verify: true
+  tls: true
+  type: http
+  username: ''
 - name: '[jcnode] 🇺🇸美国US104 1.63MB/s危险 TG@jcnode'
   password: None
   port: 9002
@@ -4619,15 +4551,13 @@ proxies:
   tls: true
   type: http
   username: 'null'
-- name: '[jcnode] 🇳🇱荷兰NL022 1.58MB/s中性 TG@jcnode'
-  port: 443
-  server: 103.97.88.154
+- name: '[jcnode] 🇷🇴罗马尼亚RO014 1.58MB/s危险 TG@jcnode'
+  port: 9002
+  server: 193.176.84.25
   skip-cert-verify: true
-  sni: 4a8c2906c96058315dffbc2b0e7ff19b-98005bea43f9ac33.apache-iv.com
-  sub_tag: R002-260618
+  sni: 193.176.84.25
   tls: true
   type: http
-  udp: true
 - name: '[jcnode] 🇺🇸美国US121 1.58MB/s危险 TG@jcnode'
   port: 9002
   server: 138.199.35.213
@@ -4635,6 +4565,13 @@ proxies:
   tls: true
   type: http
   udp: true
+- name: '[jcnode] 🇷🇴罗马尼亚RO015 1.58MB/s危险 TG@jcnode'
+  port: 9002
+  server: 193.176.84.19
+  skip-cert-verify: true
+  sni: www.bing.com
+  tls: true
+  type: http
 - name: '[jcnode] 🇳🇱荷兰NL023 1.57MB/s危险 TG@jcnode'
   password: None
   port: 9002
@@ -4687,6 +4624,15 @@ proxies:
   tls: true
   type: http
   udp: true
+- name: '[jcnode] 🇷🇴罗马尼亚RO018 1.54MB/s危险 TG@jcnode'
+  password: None
+  port: 9002
+  server: 193.176.84.22
+  skip-cert-verify: true
+  sub_tag: R002-260618
+  tls: true
+  type: http
+  udp: true
 - name: '[jcnode] 🇺🇸美国US132 1.52MB/s危险 TG@jcnode'
   password: None
   port: 9002
@@ -4719,6 +4665,15 @@ proxies:
   tls: true
   type: http
   username: null
+- name: '[jcnode] 🇷🇴罗马尼亚RO021 1.48MB/s危险 TG@jcnode'
+  password: 'null'
+  port: 9002
+  server: 193.176.84.26
+  skip-cert-verify: true
+  sni: 193.176.84.26
+  tls: true
+  type: http
+  username: 'null'
 - name: '[jcnode] 🇳🇱荷兰NL029 1.47MB/s危险 TG@jcnode'
   password: ''
   port: 9002
@@ -4727,6 +4682,15 @@ proxies:
   tls: true
   type: http
   username: ''
+- name: '[jcnode] 🇷🇴罗马尼亚RO022 1.47MB/s危险 TG@jcnode'
+  password: None
+  port: 9002
+  server: 193.176.84.26
+  skip-cert-verify: true
+  sub_tag: P002-260618
+  tls: true
+  type: http
+  udp: true
 - name: '[jcnode] 🇵🇱波兰PL001 1.43MB/s中性 TG@jcnode'
   password: None
   port: 443
@@ -4745,6 +4709,16 @@ proxies:
   tls: true
   type: http
   udp: true
+- name: '[jcnode] 🇷🇴罗马尼亚RO027 1.36MB/s危险 TG@jcnode'
+  password: ''
+  port: 9002
+  server: 193.176.84.16
+  skip-cert-verify: true
+  sub_tag: P002-260618
+  tls: true
+  type: http
+  udp: true
+  username: ''
 - name: '[jcnode] 🇫🇷法国FR004 1.33MB/s中性 TG@jcnode'
   port: 443
   server: 103.82.101.43
@@ -4760,6 +4734,24 @@ proxies:
   tls: true
   type: http
   username: 'null'
+- name: '[jcnode] 🇷🇴罗马尼亚RO031 1.3MB/s危险 TG@jcnode'
+  password: None
+  port: 9002
+  server: 193.176.84.25
+  skip-cert-verify: true
+  sub_tag: R002-260618
+  tls: true
+  type: http
+  udp: true
+- name: '[jcnode] 🇷🇴罗马尼亚RO032 1.28MB/s危险 TG@jcnode'
+  password: None
+  port: 9002
+  server: 193.176.84.16
+  skip-cert-verify: true
+  sub_tag: P002-260618
+  tls: true
+  type: http
+  udp: true
 - name: '[jcnode] 🇳🇱荷兰NL040 1.26MB/s危险 TG@jcnode'
   password: None
   port: 9002
@@ -4840,6 +4832,16 @@ proxies:
   sni: 482c8436a1f7c908b48a1757abb5dd79-ce85c45206570905.apache-iv.com
   tls: true
   type: http
+- delay: 2665
+  name: '[jcnode] 🇹🇼台湾TW001 测速未知 TG@jcnode'
+  password: exaxgqkKkd0TAMrCxeonWg==
+  port: 1443
+  server: twmoon1-cdn-route.couldflare-cdn.com
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+  username: mrwdfNTD8M79LCukCieldrqZWqs=
 - name: '[jcnode] 🇭🇰香港HK004 测速未知纯净 TG@jcnode'
   password: null
   port: 443
@@ -5323,6 +5325,18 @@ proxies:
   type: vless
   udp: true
   uuid: 45e66283-51ea-4184-8104-bef27b73b989
+- client-fingerprint: chrome
+  name: '[xqkxw] 美国  YouTube@小青科学网_327'
+  port: 443
+  reality-opts:
+    public-key: I-cI3okOx4SiWx96IJOm9T0EZV-MX_7NwZ4DeKS1WDo
+    short-id: 0b7a02ad3ef5b4e3
+  server: 45.15.179.54
+  servername: bdc5a0t.lt4.h1clayd.click
+  tls: true
+  type: vless
+  udp: true
+  uuid: 891f0db1-7a8c-40b5-9c47-39f540e12c64
 - client-fingerprint: chrome
   name: '[xqkxw] 日本  YouTube@小青科学网_7'
   network: ws
@@ -5957,6 +5971,7 @@ proxy-groups:
   - '[85la] qilan.de | US VMESS 1241687 | 4.1MB/S HOST'
   - '[85la] qilan.de | US VMESS 1298346 | 14.6MB/S HOST'
   - '[85la] qilan.de | FR VLESS 1308360 | 2.0MB/S HOST'
+  - '[85la] qilan.de | GB 286553 | 2.1MB/S HOST'
   - '[85la] qilan.de | US VMESS 2383222 | 16.2MB/S HOST'
   - '[85la] qilan.de | US VMESS 1336899 | 4.0MB/S HOST'
   - '[85la] qilan.de | NL HYSTERIA2 3738987 | 33.5MB/S HOST'
@@ -5964,14 +5979,16 @@ proxy-groups:
   - '[85la] qilan.de | CA VMESS 3155844 | 5.7MB/S MOB'
   - '[85la] qilan.de | GB 408965 | 2.1MB/S HOST'
   - '[85la] qilan.de | US 1083595 | 2.5MB/S HOST'
-  - '[85la] qilan.de | US VMESS 1241626 | 4.2MB/S HOST'
   - '[85la] qilan.de | TW HYSTERIA2 1317419 | 2.6MB/S HOST'
   - '[85la] qilan.de | RO VLESS 3739201 | 40.1MB/S HOST'
   - '[85la] qilan.de | GB 286969 | 2.5MB/S HOST'
+  - '[85la] qilan.de | GB 408889 | 2.1MB/S HOST'
   - '[85la] qilan.de | US VMESS 2317576 | 28.6MB/S HOST'
   - '[85la] qilan.de | US VLESS 3738153 | 2.9MB/S HOST'
   - '[85la] qilan.de | GB 302283 | 2.2MB/S HOST'
   - '[85la] qilan.de | CA VLESS 3738412 | 4.0MB/S HOST'
+  - '[85la] qilan.de | GB 285068 | 2.0MB/S HOST'
+  - '[85la] qilan.de | GB 286947 | 2.1MB/S HOST'
   - '[85la] qilan.de | GR VLESS 2309233 | 2.0MB/S HOST'
   - '[85la] qilan.de | CN TROJAN 3435721 | D+ 40.1MB/S NAT RES'
   - '[85la] qilan.de | US 89467 | 2.1MB/S HOST'
@@ -5979,19 +5996,20 @@ proxy-groups:
   - '[85la] qilan.de | GB 280369 | 2.0MB/S HOST'
   - '[85la] qilan.de | US 299793 | 2.5MB/S HOST'
   - '[85la] qilan.de | CH VLESS 3770873 | 2.2MB/S HOST'
+  - '[85la] qilan.de | US VMESS 62555 | 2.8MB/S HOST'
   - '[85la] qilan.de | US VLESS 1320974 | 4.0MB/S HOST'
   - '[85la] qilan.de | US VLESS 1320902 | 2.1MB/S HOST'
   - '[85la] qilan.de | GB 286281 | 2.3MB/S HOST'
   - '[85la] qilan.de | FR HYSTERIA2 1317442 | 6.4MB/S HOST'
   - '[85la] qilan.de | US 1008000 | 22.9MB/S HOST'
   - '[85la] qilan.de | DE 3913401 | 2.0MB/S HOST'
-  - '[85la] qilan.de | GB 287227 | 2.3MB/S HOST'
   - '[85la] qilan.de | GB 286879 | 2.3MB/S HOST'
   - '[85la] qilan.de | US 951187 | 2.1MB/S HOST'
   - '[85la] qilan.de | PL VLESS 249950 | 1.8MB/S HOST'
   - '[85la] qilan.de | US 279943 | 6.0MB/S HOST'
   - '[85la] qilan.de | FR HYSTERIA2 2703716 | 10.8MB/S HOST'
   - '[85la] qilan.de | GB 286277 | 2.0MB/S HOST'
+  - '[85la] qilan.de | NL BEB7 | 2.1MB/S HOST'
   - '[85la] qilan.de | GB 286459 | 2.2MB/S HOST'
   - '[85la] qilan.de | GB 349943 | 2.0MB/S HOST'
   - '[85la] qilan.de | GB 286563 | 2.0MB/S HOST'
@@ -6036,16 +6054,12 @@ proxy-groups:
   - '[85la] qilan.de | DE 1020758 | 1.9MB/S HOST'
   - '[85la] qilan.de | HK HYSTERIA2 3770691 | 40.0MB/S HOST'
   - '[cfmeme] 🇺🇸_US_美国_IPV4 (2)'
-  - '[cfmeme] 🇭🇰_HK_香港_IPV4'
-  - '[cfmeme] 🇹🇼_TW_台湾_IPV4 (2)'
-  - '[cfmeme] 🇭🇰_HK_香港_IPV4 (2)'
   - '[cfmeme] 🇺🇸_US_美国_IPV4 (3)'
   - '[cfmeme] 🇺🇸_US_美国_IPV4 (4)'
   - '[cfmeme] 🇺🇸_US_美国_IPV4 (5)'
   - '[cfmeme] 🇫🇷_FR_法国_IPV4'
   - '[cfmeme] 🇺🇸 机场推荐:dafei.de 美国 89_IPV4'
   - '[cfmeme] 🇺🇸 机场推荐:dafei.de 美国 15_IPV4'
-  - '[cfmeme] 🇹🇼_TW_台湾->🇺🇸_US_美国_IPV4'
   - '[cfmeme] 🇮🇹_IT_意大利_IPV4'
   - '[cfmeme] 🇮🇹_IT_意大利_IPV4 (2)'
   - '[cfmeme] 🇮🇹_IT_意大利_IPV4 (3)'
@@ -6054,17 +6068,14 @@ proxy-groups:
   - '[cfmeme] 🇮🇹_IT_意大利_IPV4 (6)'
   - '[cfmeme] 🇮🇹_IT_意大利_IPV4 (7)'
   - '[cfmeme] 🇮🇹_IT_意大利_IPV4 (8)'
-  - '[datiya] 🇹🇼 台湾2'
-  - '[datiya] 🇹🇼 台湾3'
   - '[datiya] 🇹🇼 台湾1'
-  - '[datiya] 🇭🇰 香港'
   - '[datiya] 🇭🇰 香港2'
   - '[datiya] 🇸🇬 新加坡'
   - '[datiya] 🇯🇵 日本6'
   - '[datiya] 🇮🇳 印度'
   - '[fxrj] 分享日记_1'
+  - '[fxrj] 分享日记_2'
   - '[fxrj] 分享日记_12'
-  - '[fxrj] 分享日记_172'
   - '[fxrj] 分享日记_209'
   - '[fxrj] 分享日记_210'
   - '[fxrj] 分享日记_213'
@@ -6083,7 +6094,6 @@ proxy-groups:
   - '[fxrj] 分享日记_232'
   - '[fxrj] 分享日记_233'
   - '[fxrj] 分享日记_234'
-  - '[fxrj] 分享日记_235'
   - '[fxrj] 分享日记_237'
   - '[fxrj] 分享日记_240'
   - '[fxrj] 分享日记_242'
@@ -6099,17 +6109,14 @@ proxy-groups:
   - '[fxrj] 分享日记_259'
   - '[fxrj] 分享日记_260'
   - '[fxrj] 分享日记_261'
-  - '[fxrj] 分享日记_262'
   - '[fxrj] 分享日记_263'
   - '[fxrj] 分享日记_264'
-  - '[fxrj] 分享日记_265'
   - '[fxrj] 分享日记_267'
   - '[fxrj] 分享日记_269'
   - '[fxrj] 分享日记_270'
   - '[fxrj] 分享日记_273'
   - '[fxrj] 分享日记_275'
   - '[fxrj] 分享日记_276'
-  - '[fxrj] 分享日记_277'
   - '[fxrj] 分享日记_280'
   - '[fxrj] 分享日记_281'
   - '[fxrj] 分享日记_282'
@@ -6153,7 +6160,6 @@ proxy-groups:
   - '[fxrj] 分享日记_344'
   - '[fxrj] 分享日记_345'
   - '[fxrj] 分享日记_346'
-  - '[fxrj] 分享日记_349'
   - '[fxrj] 分享日记_350'
   - '[fxrj] 分享日记_352'
   - '[fxrj] 分享日记_353'
@@ -6244,15 +6250,11 @@ proxy-groups:
   - '[fxrj] 分享日记_545'
   - '[fxrj] 分享日记_559'
   - '[fxrj] 分享日记_571'
-  - '[fxrj] 分享日记_577'
-  - '[fxrj] 分享日记_591'
   - '[fxrj] 分享日记_597'
   - '[fxrj] 分享日记_602'
   - '[fxrj] 分享日记_607'
-  - '[fxrj] 分享日记_612'
   - '[fxrj] 分享日记_613'
   - '[fxrj] 分享日记_614'
-  - '[fxrj] 分享日记_616'
   - '[fxrj] 分享日记_637'
   - '[fxrj] 分享日记_638'
   - '[fxrj] 分享日记_643'
@@ -6279,6 +6281,7 @@ proxy-groups:
   - '[jcnode] 🇯🇵日本JP008 2.42MB/s纯净 TG@jcnode'
   - '[jcnode] 🇳🇱荷兰NL001 2.16MB/s中性 TG@jcnode'
   - '[jcnode] 🇺🇸美国US005 2.05MB/s中性 TG@jcnode'
+  - '[jcnode] 🇷🇴罗马尼亚RO001 1.96MB/s危险 TG@jcnode'
   - '[jcnode] 🇳🇱荷兰NL002 1.94MB/s中性 TG@jcnode'
   - '[jcnode] 🇳🇱荷兰NL003 1.94MB/s危险 TG@jcnode'
   - '[jcnode] 🇳🇱荷兰NL004 1.93MB/s危险 TG@jcnode'
@@ -6300,6 +6303,7 @@ proxy-groups:
   - '[jcnode] 🇺🇸美国US034 1.83MB/s危险 TG@jcnode'
   - '[jcnode] 🇺🇸美国US036 1.82MB/s危险 TG@jcnode'
   - '[jcnode] 🇺🇸美国US038 1.82MB/s危险 TG@jcnode'
+  - '[jcnode] 🇷🇴罗马尼亚RO002 1.82MB/s危险 TG@jcnode'
   - '[jcnode] 🇯🇵日本JP016 1.81MB/s纯净 TG@jcnode'
   - '[jcnode] 🇺🇸美国US040 1.81MB/s危险 TG@jcnode'
   - '[jcnode] 🇺🇸美国US041 1.81MB/s危险 TG@jcnode'
@@ -6318,24 +6322,31 @@ proxy-groups:
   - '[jcnode] 🇺🇸美国US056 1.76MB/s危险 TG@jcnode'
   - '[jcnode] 🇺🇸美国US058 1.76MB/s危险 TG@jcnode'
   - '[jcnode] 🇺🇸美国US061 1.75MB/s危险 TG@jcnode'
+  - '[jcnode] 🇷🇴罗马尼亚RO003 1.75MB/s危险 TG@jcnode'
   - '[jcnode] 🇺🇸美国US065 1.74MB/s危险 TG@jcnode'
   - '[jcnode] 🇺🇸美国US068 1.74MB/s危险 TG@jcnode'
+  - '[jcnode] 🇷🇴罗马尼亚RO004 1.74MB/s危险 TG@jcnode'
   - '[jcnode] 🇺🇸美国US070 1.72MB/s危险 TG@jcnode'
   - '[jcnode] 🇺🇸美国US072 1.72MB/s危险 TG@jcnode'
   - '[jcnode] 🇳🇱荷兰NL012 1.72MB/s危险 TG@jcnode'
   - '[jcnode] 🇺🇸美国US074 1.72MB/s危险 TG@jcnode'
   - '[jcnode] 🇺🇸美国US076 1.72MB/s危险 TG@jcnode'
+  - '[jcnode] 🇷🇴罗马尼亚RO005 1.72MB/s危险 TG@jcnode'
   - '[jcnode] 🇺🇸美国US077 1.71MB/s危险 TG@jcnode'
   - '[jcnode] 🇺🇸美国US078 1.71MB/s危险 TG@jcnode'
   - '[jcnode] 🇺🇸美国US080 1.71MB/s危险 TG@jcnode'
   - '[jcnode] 🇺🇸美国US083 1.7MB/s危险 TG@jcnode'
   - '[jcnode] 🇳🇱荷兰NL015 1.7MB/s危险 TG@jcnode'
   - '[jcnode] 🇺🇸美国US084 1.7MB/s危险 TG@jcnode'
+  - '[jcnode] 🇷🇴罗马尼亚RO006 1.69MB/s危险 TG@jcnode'
+  - '[jcnode] 🇷🇴罗马尼亚RO007 1.68MB/s危险 TG@jcnode'
   - '[jcnode] 🇺🇸美国US088 1.68MB/s危险 TG@jcnode'
   - '[jcnode] 🇺🇸美国US089 1.68MB/s中性 TG@jcnode'
+  - '[jcnode] 🇷🇴罗马尼亚RO008 1.68MB/s危险 TG@jcnode'
   - '[jcnode] 🇺🇸美国US091 1.68MB/s危险 TG@jcnode'
   - '[jcnode] 🇺🇸美国US092 1.67MB/s中性 TG@jcnode'
   - '[jcnode] 🇳🇱荷兰NL017 1.67MB/s危险 TG@jcnode'
+  - '[jcnode] 🇷🇴罗马尼亚RO010 1.67MB/s危险 TG@jcnode'
   - '[jcnode] 🇺🇸美国US093 1.66MB/s危险 TG@jcnode'
   - '[jcnode] 🇺🇸美国US094 1.66MB/s危险 TG@jcnode'
   - '[jcnode] 🇺🇸美国US096 1.66MB/s危险 TG@jcnode'
@@ -6346,29 +6357,37 @@ proxy-groups:
   - '[jcnode] 🇺🇸美国US101 1.64MB/s危险 TG@jcnode'
   - '[jcnode] 🇺🇸美国US102 1.64MB/s危险 TG@jcnode'
   - '[jcnode] 🇺🇸美国US103 1.64MB/s危险 TG@jcnode'
+  - '[jcnode] 🇷🇴罗马尼亚RO013 1.64MB/s危险 TG@jcnode'
   - '[jcnode] 🇺🇸美国US104 1.63MB/s危险 TG@jcnode'
   - '[jcnode] 🇺🇸美国US106 1.62MB/s危险 TG@jcnode'
   - '[jcnode] 🇺🇸美国US109 1.62MB/s危险 TG@jcnode'
   - '[jcnode] 🇺🇸美国US111 1.62MB/s危险 TG@jcnode'
   - '[jcnode] 🇳🇱荷兰NL020 1.62MB/s危险 TG@jcnode'
   - '[jcnode] 🇺🇸美国US113 1.61MB/s危险 TG@jcnode'
-  - '[jcnode] 🇳🇱荷兰NL022 1.58MB/s中性 TG@jcnode'
+  - '[jcnode] 🇷🇴罗马尼亚RO014 1.58MB/s危险 TG@jcnode'
   - '[jcnode] 🇺🇸美国US121 1.58MB/s危险 TG@jcnode'
+  - '[jcnode] 🇷🇴罗马尼亚RO015 1.58MB/s危险 TG@jcnode'
   - '[jcnode] 🇳🇱荷兰NL023 1.57MB/s危险 TG@jcnode'
   - '[jcnode] 🇺🇸美国US123 1.57MB/s危险 TG@jcnode'
   - '[jcnode] 🇺🇸美国US124 1.56MB/s危险 TG@jcnode'
   - '[jcnode] 🇳🇱荷兰NL024 1.56MB/s危险 TG@jcnode'
   - '[jcnode] 🇷🇴罗马尼亚RO017 1.55MB/s危险 TG@jcnode'
   - '[jcnode] 🇺🇸美国US128 1.54MB/s危险 TG@jcnode'
+  - '[jcnode] 🇷🇴罗马尼亚RO018 1.54MB/s危险 TG@jcnode'
   - '[jcnode] 🇺🇸美国US132 1.52MB/s危险 TG@jcnode'
   - '[jcnode] 🇺🇸美国US133 1.52MB/s危险 TG@jcnode'
   - '[jcnode] 🇺🇸美国US137 1.51MB/s危险 TG@jcnode'
   - '[jcnode] 🇺🇸美国US140 1.49MB/s危险 TG@jcnode'
+  - '[jcnode] 🇷🇴罗马尼亚RO021 1.48MB/s危险 TG@jcnode'
   - '[jcnode] 🇳🇱荷兰NL029 1.47MB/s危险 TG@jcnode'
+  - '[jcnode] 🇷🇴罗马尼亚RO022 1.47MB/s危险 TG@jcnode'
   - '[jcnode] 🇵🇱波兰PL001 1.43MB/s中性 TG@jcnode'
   - '[jcnode] 🇺🇸美国US160 1.36MB/s危险 TG@jcnode'
+  - '[jcnode] 🇷🇴罗马尼亚RO027 1.36MB/s危险 TG@jcnode'
   - '[jcnode] 🇫🇷法国FR004 1.33MB/s中性 TG@jcnode'
   - '[jcnode] 🇳🇱荷兰NL037 1.32MB/s中性 TG@jcnode'
+  - '[jcnode] 🇷🇴罗马尼亚RO031 1.3MB/s危险 TG@jcnode'
+  - '[jcnode] 🇷🇴罗马尼亚RO032 1.28MB/s危险 TG@jcnode'
   - '[jcnode] 🇳🇱荷兰NL040 1.26MB/s危险 TG@jcnode'
   - '[jcnode] 🇩🇪德国DE005 1.21MB/s危险 TG@jcnode'
   - '[jcnode] 🇷🇴罗马尼亚RO038 1.17MB/s危险 TG@jcnode'
@@ -6380,6 +6399,7 @@ proxy-groups:
   - '[jcnode] 🇷🇴罗马尼亚RO047 0.63MB/s危险 TG@jcnode'
   - '[jcnode] 🇫🇷法国FR010 0.53MB/s中性 TG@jcnode'
   - '[jcnode] 🇳🇱荷兰NL053 0.42MB/s中性 TG@jcnode'
+  - '[jcnode] 🇹🇼台湾TW001 测速未知 TG@jcnode'
   - '[jcnode] 🇭🇰香港HK004 测速未知纯净 TG@jcnode'
   - '[jcnode] 🇭🇰香港HK005 测速未知纯净 TG@jcnode'
   - '[jcnode] 🇰🇷韩国KR004 测速未知危险 TG@jcnode'
@@ -6436,6 +6456,7 @@ proxy-groups:
   - '[xqkxw] 日本  YouTube@小青科学网_8'
   - '[xqkxw] 美国  YouTube@小青科学网_328'
   - '[xqkxw] 芬兰  YouTube@小青科学网'
+  - '[xqkxw] 美国  YouTube@小青科学网_327'
   - '[xqkxw] 日本  YouTube@小青科学网_7'
   - '[xqkxw] 美国  YouTube@小青科学网_17'
   - '[xqkxw] 美国  YouTube@小青科学网_316'
