@@ -4,9 +4,14 @@ import glob
 import yaml
 
 src_dir, dst = sys.argv[1], sys.argv[2]
+
+# 本机 Clash Verge 内核版本较旧，不支持这些新协议类型；混进去会导致整份配置校验失败(400)
+UNSUPPORTED_TYPES = {'anytls', 'mieru', 'sudoku', 'tuic', 'shadowquic', 'ssh', 'wireguard'}
+
 seen = {}
 used_names = set()
 stats = []
+skipped_types = {}
 
 for path in sorted(glob.glob(os.path.join(src_dir, '*', 'clash.yaml'))):
     site = os.path.basename(os.path.dirname(path))
@@ -28,9 +33,13 @@ for path in sorted(glob.glob(os.path.join(src_dir, '*', 'clash.yaml'))):
         server = str(p.get('server', '')).strip().lower()
         port = str(p.get('port', ''))
         raw_name = str(p.get('name', '')).strip()
+        ptype = str(p.get('type', '')).strip().lower()
         if server in ('127.0.0.1', 'localhost', '') or port in ('0', ''):
             continue
         if '采集地址' in raw_name or '订阅信息' in raw_name:
+            continue
+        if ptype in UNSUPPORTED_TYPES:
+            skipped_types[ptype] = skipped_types.get(ptype, 0) + 1
             continue
         ident = (
             str(p.get('type', '')),
@@ -76,3 +85,5 @@ with open(dst, 'w', encoding='utf-8') as f:
 print('merged nodes:', len(seen))
 for site, status, detail in stats:
     print(site, status, detail)
+if skipped_types:
+    print('skipped unsupported types:', skipped_types)
