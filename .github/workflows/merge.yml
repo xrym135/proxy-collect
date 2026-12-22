@@ -4,6 +4,11 @@ on:
   schedule:
     - cron: '*/10 * * * *'
   workflow_dispatch:
+    inputs:
+      force:
+        description: '忽略上游变更检测，强制重新生成'
+        type: boolean
+        default: false
 
 permissions:
   contents: write
@@ -36,7 +41,7 @@ jobs:
         run: |
           a=$(git -C src rev-parse HEAD)
           b=$(cat out/.source-sha 2>/dev/null || true)
-          if [ "$a" = "$b" ]; then
+          if [ "$a" = "$b" ] && [ "${{ inputs.force }}" != "true" ]; then
             echo "skip=true" >> "$GITHUB_OUTPUT"
             echo "upstream dist unchanged: $a"
           fi
