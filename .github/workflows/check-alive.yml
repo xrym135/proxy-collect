@@ -55,8 +55,6 @@ jobs:
       - name: Push checked config
         run: |
           cd out
-          git fetch origin merged
-          git rebase origin/merged
           git add clash-checked.yaml
           if git diff --cached --quiet; then
             echo "no content change"
@@ -65,4 +63,6 @@ jobs:
           git -c user.name='github-actions[bot]' \
               -c user.email='github-actions[bot]@users.noreply.github.com' \
               commit -m "chore: dead nodes removed $(date -u +%F-%H%M)"
+          git fetch origin merged
+          git rebase origin/merged
           git push origin merged
