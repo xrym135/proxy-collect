@@ -112,24 +112,6 @@ proxies:
   type: vmess
   udp: true
   uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-- alterId: 0
-  cipher: auto
-  client-fingerprint: chrome
-  name: '[85la] qilan.de | US VMESS 26063 | 22.3MB/S HOST'
-  network: ws
-  port: 8443
-  server: 104.21.57.84
-  servername: v2ray1.dozapp.xyz
-  skip-cert-verify: false
-  sni: v2ray1.dozapp.xyz
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
-  ws-opts:
-    headers:
-      Host: v2ray1.dozapp.xyz
-    path: /lMnsZUN4/
 - cipher: rc4-md5
   name: '[85la] qilan.de | US 933012 | 11.4MB/S HOST'
   password: 14fFPrbezE3HDZzsMOr6
@@ -184,19 +166,6 @@ proxies:
     headers:
       Host: v2ray1.dozapp.xyz
     path: /lMnsZUN4/
-- alterId: 0
-  cipher: auto
-  name: '[85la] qilan.de | IN VMESS 286791 | 40.1MB/S CORP'
-  network: ws
-  port: 80
-  server: 152.67.8.205
-  type: vmess
-  udp: true
-  uuid: 9db4c708-aef8-4359-821b-38e47990be0d
-  ws-opts:
-    headers:
-      Host: 152.67.8.205
-    path: /
 - alterId: 0
   cipher: auto
   name: '[85la] qilan.de | CA VMESS 3155844 | 5.7MB/S MOB'
@@ -456,24 +425,6 @@ proxies:
   type: vless
   udp: true
   uuid: 3950b45e-740d-4dca-ac95-505ec8534592
-- alterId: 0
-  cipher: auto
-  client-fingerprint: chrome
-  name: '[85la] qilan.de | US VMESS 62555 | 2.8MB/S HOST'
-  network: ws
-  port: 8443
-  server: 104.21.91.53
-  servername: v2ray1.dozapp.xyz
-  skip-cert-verify: false
-  sni: v2ray1.dozapp.xyz
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
-  ws-opts:
-    headers:
-      Host: v2ray1.dozapp.xyz
-    path: /lMnsZUN4/
 - cipher: none
   client-fingerprint: chrome
   flow: xtls-rprx-vision
@@ -675,19 +626,6 @@ proxies:
   type: vless
   udp: true
   uuid: 1f8cf47a-b66a-4916-979f-26edfcf44eea
-- alterId: 0
-  cipher: auto
-  name: '[85la] qilan.de | KZ VMESS 3530368 | 4.0MB/S HOST'
-  network: ws
-  port: 80
-  server: 38.107.234.57
-  type: vmess
-  udp: true
-  uuid: 567f4be5-12ab-42e1-b8d9-db6fd1fdd31c
-  ws-opts:
-    headers:
-      Host: 3h-kazakhstan1.09vpn.com
-    path: /vmess/
 - cipher: chacha20-ietf-poly1305
   name: '[85la] qilan.de | GB 287163 | 2.2MB/S HOST'
   password: k1dBOmOB4oqi7Ump37a1bQ
@@ -1261,21 +1199,6 @@ proxies:
     path: /vmess/
 - alterId: 0
   cipher: auto
-  name: '[fxrj] 分享日记_2'
-  network: ws
-  port: 80
-  server: 168.138.43.75
-  servername: ''
-  skip-cert-verify: true
-  tls: false
-  type: vmess
-  uuid: 11c3627f-31e8-4695-dfbd-34076e2f1f5d
-  ws-opts:
-    headers:
-      host: jp01.a0a.xyz
-    path: /cctv13.m3u8
-- alterId: 0
-  cipher: auto
   name: '[fxrj] 分享日记_3'
   network: ws
   port: 80
@@ -1300,6 +1223,19 @@ proxies:
   tls: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: '[fxrj] 分享日记_6'
+  network: ws
+  port: 80
+  server: 132.145.80.230
+  servername: ''
+  skip-cert-verify: true
+  tls: false
+  type: vmess
+  uuid: 5155860e-d07d-46c3-9128-3afbd84626c7
+  ws-opts:
+    path: /cctv13.m3u8
 - alterId: 0
   cipher: auto
   name: '[fxrj] 分享日记_7'
@@ -1552,6 +1488,21 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
+  name: '[fxrj] 分享日记_27'
+  network: ws
+  port: 80
+  server: 104.16.0.1
+  servername: ''
+  skip-cert-verify: true
+  tls: false
+  type: vmess
+  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
+  ws-opts:
+    headers:
+      host: vmess.lbw666.dpdns.org
+    path: /ws
+- alterId: 0
+  cipher: auto
   name: '[fxrj] 分享日记_28'
   network: ws
   port: 8443
@@ -1608,21 +1559,6 @@ proxies:
   network: ws
   port: 8443
   server: 172.64.147.239
-  servername: ''
-  skip-cert-verify: true
-  tls: true
-  type: vmess
-  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
-  ws-opts:
-    headers:
-      host: v2ray1.dozapp.xyz
-    path: /lMnsZUN4/
-- alterId: 0
-  cipher: auto
-  name: '[fxrj] 分享日记_33'
-  network: ws
-  port: 8443
-  server: 188.114.97.3
   servername: ''
   skip-cert-verify: true
   tls: true
@@ -1813,21 +1749,6 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
-  name: '[fxrj] 分享日记_49'
-  network: ws
-  port: 8443
-  server: 104.21.0.1
-  servername: ''
-  skip-cert-verify: true
-  tls: true
-  type: vmess
-  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
-  ws-opts:
-    headers:
-      host: v2ray1.dozapp.xyz
-    path: /lMnsZUN4/
-- alterId: 0
-  cipher: auto
   name: '[fxrj] 分享日记_50'
   network: ws
   port: 8443
@@ -1962,19 +1883,34 @@ proxies:
     path: /lMnsZUN4/
 - alterId: 0
   cipher: auto
-  name: '[fxrj] 分享日记_66'
+  name: '[fxrj] 分享日记_64'
   network: ws
-  port: 8443
-  server: 188.114.99.137
+  port: 80
+  server: 104.21.7.133
+  servername: ''
+  skip-cert-verify: true
+  tls: false
+  type: vmess
+  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
+  ws-opts:
+    headers:
+      host: vmess.lbw666.dpdns.org
+    path: /ws?ed=2048
+- alterId: 0
+  cipher: auto
+  name: '[fxrj] 分享日记_65'
+  network: ws
+  port: 443
+  server: 104.24.0.1
   servername: ''
   skip-cert-verify: true
   tls: true
   type: vmess
-  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
+  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
   ws-opts:
     headers:
-      host: v2ray1.dozapp.xyz
-    path: /lMnsZUN4/
+      host: vmess.lbw666.dpdns.org
+    path: /ws
 - alterId: 0
   cipher: auto
   name: '[fxrj] 分享日记_67'
@@ -1990,48 +1926,6 @@ proxies:
     headers:
       host: cf5.634193.xyz
     path: 08d8a02f-115b-484b-8055-14983e4add13-vm
-- alterId: 0
-  cipher: auto
-  name: '[fxrj] 分享日记_68'
-  network: ws
-  port: 80
-  server: 57.129.132.223
-  servername: ''
-  skip-cert-verify: true
-  tls: false
-  type: vmess
-  uuid: a25cbf11-2908-4a1b-a3a8-9a571777dca3
-  ws-opts:
-    headers:
-      host: google.com
-    path: /vmess/
-- alterId: 0
-  cipher: auto
-  name: '[fxrj] 分享日记_70'
-  network: ws
-  port: 8443
-  server: 104.17.77.77
-  servername: ''
-  skip-cert-verify: true
-  tls: true
-  type: vmess
-  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
-  ws-opts:
-    headers:
-      host: v2ray1.dozapp.xyz
-    path: /lMnsZUN4/
-- name: '[fxrj] 分享日记_72'
-  network: ws
-  port: 8443
-  server: 104.19.56.112
-  servername: go.iranfree.de5.net
-  tls: true
-  type: vless
-  uuid: 56e4896e-90a9-4fe0-8480-90d3d68b9928
-  ws-opts:
-    headers:
-      host: go.iranfree.de5.net
-    path: /
 - name: '[fxrj] 分享日记_75'
   network: ws
   port: 443
@@ -2044,18 +1938,6 @@ proxies:
     headers:
       host: web-app-ji3j1z.app-wuuhuw.workers.dev
     path: /api/wsfp=chrome
-- name: '[fxrj] 分享日记_76'
-  network: ws
-  port: 8443
-  server: 172.66.44.124
-  servername: stf839dvvyog9d2qa4-b8z6ahgn7b7qi.pages.dev
-  tls: true
-  type: vless
-  uuid: b2f2f9f2-1864-48ea-839b-22815faff1f1
-  ws-opts:
-    headers:
-      host: stf839dvvyog9d2qa4-b8z6ahgn7b7qi.pages.dev
-    path: /9boznyvq8vdrvsyx?ed=2560fp=randomized
 - name: '[fxrj] 分享日记_77'
   network: ws
   port: 443
@@ -2068,18 +1950,6 @@ proxies:
     headers:
       host: cdn-edge-2fba99-gw.eng-ops-7084b7.workers.dev
     path: /9ea36182644d0f1f
-- name: '[fxrj] 分享日记_80'
-  network: ws
-  port: 443
-  server: 185.193.29.123
-  servername: notls.lukongtou.eu.org
-  tls: true
-  type: vless
-  uuid: 1d16c6e0-1bbe-435b-b661-90043fee999c
-  ws-opts:
-    headers:
-      host: notls.lukongtou.eu.org
-    path: /telegram-wangcai2🇨🇳
 - name: '[fxrj] 分享日记_81'
   network: ws
   port: 443
@@ -2092,30 +1962,6 @@ proxies:
     headers:
       host: tn1r.eu.cc
     path: /id-pusat
-- name: '[fxrj] 分享日记_82'
-  network: ws
-  port: 443
-  server: 104.20.28.233
-  servername: e33xr.qzz.io
-  tls: true
-  type: vless
-  uuid: e081da45-9fae-4687-9376-f9a6a0dbbe83
-  ws-opts:
-    headers:
-      host: e33xr.qzz.io
-    path: /id-amz
-- name: '[fxrj] 分享日记_83'
-  network: ws
-  port: 443
-  server: nuclear.us.kg
-  servername: nuclear.us.kg
-  tls: true
-  type: vless
-  uuid: 2bcfbfba-b446-4ad5-93ad-72af9e008f61
-  ws-opts:
-    headers:
-      host: nuclear.us.kg
-    path: /free/1.226.227.169:50001
 - name: '[fxrj] 分享日记_87'
   network: ws
   port: 443
@@ -2128,18 +1974,6 @@ proxies:
     headers:
       host: tn1r.eu.cc
     path: /id-pusat
-- name: '[fxrj] 分享日记_88'
-  network: ws
-  port: 8443
-  server: dry-snow-82af.xncncnxnnsnz.workers.dev
-  servername: dry-snow-82af.xncncnxnnsnz.workers.dev
-  tls: true
-  type: vless
-  uuid: 70bd7e36-518b-4ff7-a185-9085d220bdda
-  ws-opts:
-    headers:
-      host: dry-snow-82af.xncncnxnnsnz.workers.dev
-    path: /?ed=2560
 - name: '[fxrj] 分享日记_89'
   network: ws
   port: 443
@@ -2152,30 +1986,6 @@ proxies:
     headers:
       host: ld.235231.xyz
     path: /fp=chrome
-- name: '[fxrj] 分享日记_90'
-  network: ws
-  port: 8443
-  server: 104.24.154.5
-  servername: flow-turbo-727.deloy10120.workers.dev
-  tls: true
-  type: vless
-  uuid: bc591bd5-3fc9-9f3e-b194-939100000004
-  ws-opts:
-    headers:
-      host: flow-turbo-727.deloy10120.workers.dev
-    path: /
-- name: '[fxrj] 分享日记_91'
-  network: ws
-  port: 443
-  server: 104.16.251.179
-  servername: edge-fef90023.pages.dev
-  tls: true
-  type: vless
-  uuid: fceb3200-2516-47d2-8e28-d04ecde9427a
-  ws-opts:
-    headers:
-      host: edge-fef90023.pages.dev
-    path: /
 - name: '[fxrj] 分享日记_92'
   network: ws
   port: 443
@@ -2188,30 +1998,6 @@ proxies:
     headers:
       host: flow-vault-hiizyn.pages.dev
     path: /ws?ip=159.60.146.82:443
-- name: '[fxrj] 分享日记_93'
-  network: ws
-  port: 443
-  server: 104.18.35.30
-  servername: vltj.qzz.io
-  tls: true
-  type: vless
-  uuid: 506e4a91-1d05-5683-b84c-2113f673cb19
-  ws-opts:
-    headers:
-      host: vltj.qzz.io
-    path: /id-pusat
-- name: '[fxrj] 分享日记_94'
-  network: ws
-  port: 443
-  server: fool.com
-  servername: wallweb-4ez.pages.dev
-  tls: true
-  type: vless
-  uuid: e818a20d-9bcd-4744-9061-ca51b9c8aeea
-  ws-opts:
-    headers:
-      host: wallweb-4ez.pages.dev
-    path: /
 - name: '[fxrj] 分享日记_95'
   network: ws
   port: 443
@@ -2236,18 +2022,6 @@ proxies:
     headers:
       host: powered-by-surena.configfarsi695fd01a94fe7.workers.dev
     path: /
-- name: '[fxrj] 分享日记_97'
-  network: ws
-  port: 443
-  server: kozel.cc.cd
-  servername: kozel.cc.cd
-  tls: true
-  type: vless
-  uuid: 3b01a777-55e7-49f6-8637-d94ee69607c6
-  ws-opts:
-    headers:
-      host: kozel.cc.cd
-    path: /118.151.222.66=17317
 - name: '[fxrj] 分享日记_98'
   network: ws
   port: 443
@@ -2272,18 +2046,6 @@ proxies:
     headers:
       host: party-5cn.pages.dev
     path: /?telegram--marambashi--marambashi--marambashi--marambashi?ed=2560
-- name: '[fxrj] 分享日记_100'
-  network: ws
-  port: 8443
-  server: 104.19.32.132
-  servername: vpn-1fj.pages.dev
-  tls: true
-  type: vless
-  uuid: 2b181a3a-c001-4145-845a-5d43a43837d5
-  ws-opts:
-    headers:
-      host: vpn-1fj.pages.dev
-    path: /
 - name: '[fxrj] 分享日记_101'
   network: ws
   port: 443
@@ -2296,42 +2058,6 @@ proxies:
     headers:
       host: v1n4.11676767.xyz
     path: /pdf/out.html
-- name: '[fxrj] 分享日记_103'
-  network: ws
-  port: 443
-  server: 172.67.221.237
-  servername: xtdp.akaram-5624-cba.workers.dev
-  tls: true
-  type: vless
-  uuid: dd2525ab-e5b7-58c4-a9b4-511100000001
-  ws-opts:
-    headers:
-      host: xtdp.akaram-5624-cba.workers.dev
-    path: /
-- name: '[fxrj] 分享日记_104'
-  network: ws
-  port: 443
-  server: stf839dvvyog9d2qa4-b8z6ahgn7b7qi.pages.dev
-  servername: stf839dvvyog9d2qa4-b8z6ahgn7b7qi.pages.dev
-  tls: true
-  type: vless
-  uuid: b2f2f9f2-1864-48ea-839b-22815faff1f1
-  ws-opts:
-    headers:
-      host: stf839dvvyog9d2qa4-b8z6ahgn7b7qi.pages.dev
-    path: //
-- name: '[fxrj] 分享日记_106'
-  network: ws
-  port: 8443
-  server: 104.19.52.70
-  servername: edge-fef90023.pages.dev
-  tls: true
-  type: vless
-  uuid: fceb3200-2516-47d2-8e28-d04ecde9427a
-  ws-opts:
-    headers:
-      host: edge-fef90023.pages.dev
-    path: /fp=chrome
 - name: '[fxrj] 分享日记_107'
   network: ws
   port: 8443
@@ -2368,30 +2094,6 @@ proxies:
     headers:
       host: powered-by-surena.configfarsi695fd01a94fe7.workers.dev
     path: /
-- name: '[fxrj] 分享日记_110'
-  network: ws
-  port: 443
-  server: 162.159.152.205
-  servername: vless2-8vx.pages.dev
-  tls: true
-  type: vless
-  uuid: c98a16e4-0dc5-42f0-b3db-30f04525c123
-  ws-opts:
-    headers:
-      host: vless2-8vx.pages.dev
-    path: /
-- name: '[fxrj] 分享日记_111'
-  network: ws
-  port: 443
-  server: 104.18.32.47
-  servername: nuclear.us.kg
-  tls: true
-  type: vless
-  uuid: 2bcfbfba-b446-4ad5-93ad-72af9e008f61
-  ws-opts:
-    headers:
-      host: nuclear.us.kg
-    path: /free/1.226.227.169:50001
 - name: '[fxrj] 分享日记_112'
   network: ws
   port: 443
@@ -2404,18 +2106,6 @@ proxies:
     headers:
       host: web-app-ji3j1z.app-wuuhuw.workers.dev
     path: /api/ws
-- name: '[fxrj] 分享日记_113'
-  network: ws
-  port: 443
-  server: snowflake.com
-  servername: wallweb-4ez.pages.dev
-  tls: true
-  type: vless
-  uuid: e818a20d-9bcd-4744-9061-ca51b9c8aeea
-  ws-opts:
-    headers:
-      host: wallweb-4ez.pages.dev
-    path: /
 - name: '[fxrj] 分享日记_114'
   network: ws
   port: 443
@@ -2440,30 +2130,6 @@ proxies:
     headers:
       host: cloud-sync-3d1512-gw.maziarkish.workers.dev
     path: /11290579a72cdb4e
-- name: '[fxrj] 分享日记_116'
-  network: ws
-  port: 8443
-  server: 8.35.211.188
-  servername: vpn-1fj.pages.dev
-  tls: true
-  type: vless
-  uuid: 2b181a3a-c001-4145-845a-5d43a43837d5
-  ws-opts:
-    headers:
-      host: vpn-1fj.pages.dev
-    path: /
-- name: '[fxrj] 分享日记_117'
-  network: ws
-  port: 443
-  server: bestcf.030101.xyz
-  servername: v1n3.11676767.xyz
-  tls: true
-  type: vless
-  uuid: 5d7b401c-78fa-4254-872e-6d42bf7e75ec
-  ws-opts:
-    headers:
-      host: v1n3.11676767.xyz
-    path: /
 - name: '[fxrj] 分享日记_118'
   network: ws
   port: 443
@@ -2476,30 +2142,6 @@ proxies:
     headers:
       host: ghzo7q51sn2b5e2i1670v7dmx.pages.dev
     path: /vl/c5r0drvdsoezo90ujw3stijxlpfwzod?ed=2560
-- name: '[fxrj] 分享日记_119'
-  network: ws
-  port: 8443
-  server: 104.17.177.160
-  servername: edge-fef90023.pages.dev
-  tls: true
-  type: vless
-  uuid: fceb3200-2516-47d2-8e28-d04ecde9427a
-  ws-opts:
-    headers:
-      host: edge-fef90023.pages.dev
-    path: /fp=chrome
-- name: '[fxrj] 分享日记_120'
-  network: ws
-  port: 443
-  server: hhh-73a.pages.dev
-  servername: hhh-73a.pages.dev
-  tls: true
-  type: vless
-  uuid: 13a35482-25e7-4939-831f-4fb3b70c493a
-  ws-opts:
-    headers:
-      host: hhh-73a.pages.dev
-    path: /
 - name: '[fxrj] 分享日记_121'
   network: ws
   port: 443
@@ -2512,18 +2154,6 @@ proxies:
     headers:
       host: ld.235231.xyz
     path: /
-- name: '[fxrj] 分享日记_123'
-  network: ws
-  port: 443
-  server: www.buydomains.com
-  servername: mhoX6Xz96zGe3qv5HISuFj9B.paGeS.DEV
-  tls: true
-  type: vless
-  uuid: 4d945644-69ab-47e0-98b3-d43a6313135d
-  ws-opts:
-    headers:
-      host: mhoX6Xz96zGe3qv5HISuFj9B.paGeS.DEV
-    path: /vl/saxqikbspa3imtmzkafin?ed=2560fp=chrome
 - name: '[fxrj] 分享日记_124'
   network: ws
   port: 443
@@ -2536,18 +2166,6 @@ proxies:
     headers:
       host: worker2.peramip455.workers.dev
     path: /6q9ujms2cckaefb1
-- name: '[fxrj] 分享日记_125'
-  network: ws
-  port: 443
-  server: 172.66.47.56
-  servername: k9-85j.pages.dev
-  tls: true
-  type: vless
-  uuid: 3dc83518-4002-485e-a066-d3bbcaaa2b2e
-  ws-opts:
-    headers:
-      host: k9-85j.pages.dev
-    path: /
 - name: '[fxrj] 分享日记_126'
   network: ws
   port: 443
@@ -2584,18 +2202,6 @@ proxies:
     headers:
       host: worker3.hiyere5918.workers.dev
     path: /
-- name: '[fxrj] 分享日记_129'
-  network: ws
-  port: 443
-  server: xstack.mahanfixe.workers.dev
-  servername: xstack.mahanfixe.workers.dev
-  tls: true
-  type: vless
-  uuid: a8b1d666-d3ba-4b17-90c4-ba7514c74f78
-  ws-opts:
-    headers:
-      host: xstack.mahanfixe.workers.dev
-    path: /xiron
 - name: '[fxrj] 分享日记_130'
   network: ws
   port: 443
@@ -2632,18 +2238,6 @@ proxies:
     headers:
       host: ssj-wkg.pages.dev
     path: /
-- name: '[fxrj] 分享日记_133'
-  network: ws
-  port: 8443
-  server: 8.35.211.214
-  servername: dfdgxdf.pages.dev
-  tls: true
-  type: vless
-  uuid: 13a35482-25e7-4939-831f-4fb3b70c493a
-  ws-opts:
-    headers:
-      host: dfdgxdf.pages.dev
-    path: /
 - name: '[fxrj] 分享日记_134'
   network: ws
   port: 443
@@ -2656,18 +2250,6 @@ proxies:
     headers:
       host: v1n4.11676767.xyz
     path: /pdf/out.html
-- name: '[fxrj] 分享日记_135'
-  network: ws
-  port: 8443
-  server: 104.17.48.29
-  servername: iok990.pages.dev
-  tls: true
-  type: vless
-  uuid: 13a35482-25e7-4939-831f-4fb3b70c493a
-  ws-opts:
-    headers:
-      host: iok990.pages.dev
-    path: /
 - name: '[fxrj] 分享日记_136'
   network: ws
   port: 443
@@ -2716,18 +2298,6 @@ proxies:
     headers:
       host: worker3.harijo3330.workers.dev
     path: /hgcmkaxbrnqpzqmv
-- name: '[fxrj] 分享日记_141'
-  network: ws
-  port: 443
-  server: 27.50.48.6
-  servername: vless2-8vx.pages.dev
-  tls: true
-  type: vless
-  uuid: c98a16e4-0dc5-42f0-b3db-30f04525c123
-  ws-opts:
-    headers:
-      host: vless2-8vx.pages.dev
-    path: /fp=chrome
 - name: '[fxrj] 分享日记_142'
   network: ws
   port: 443
@@ -2739,18 +2309,6 @@ proxies:
   ws-opts:
     headers:
       host: ssj-wkg.pages.dev
-    path: /
-- name: '[fxrj] 分享日记_143'
-  network: ws
-  port: 443
-  server: couchbase.com
-  servername: wallweb-4ez.pages.dev
-  tls: true
-  type: vless
-  uuid: e818a20d-9bcd-4744-9061-ca51b9c8aeea
-  ws-opts:
-    headers:
-      host: wallweb-4ez.pages.dev
     path: /
 - name: '[fxrj] 分享日记_144'
   network: ws
@@ -2800,18 +2358,6 @@ proxies:
     headers:
       host: ssj-wkg.pages.dev
     path: /
-- name: '[fxrj] 分享日记_148'
-  network: ws
-  port: 8443
-  server: 104.16.250.250
-  servername: worker3.hemip3575.workers.dev
-  tls: true
-  type: vless
-  uuid: 531f2275-df96-46a1-be70-e654f0ed402f
-  ws-opts:
-    headers:
-      host: worker3.hemip3575.workers.dev
-    path: /
 - name: '[fxrj] 分享日记_149'
   network: ws
   port: 443
@@ -2860,30 +2406,6 @@ proxies:
     headers:
       host: 14f7f5f0.mrbl69black.pages.dev
     path: /
-- name: '[fxrj] 分享日记_153'
-  network: ws
-  port: 443
-  server: 172.66.47.123
-  servername: web-tomcat.pages.dev
-  tls: true
-  type: vless
-  uuid: 2cf94f4d-9d5b-49ca-81a3-ddc0529a2dac
-  ws-opts:
-    headers:
-      host: web-tomcat.pages.dev
-    path: /
-- name: '[fxrj] 分享日记_154'
-  network: ws
-  port: 443
-  server: 104.17.187.45
-  servername: io2.nnnr.me
-  tls: true
-  type: vless
-  uuid: 1cb47241-7a0b-4c21-85b6-b4833772487c
-  ws-opts:
-    headers:
-      host: io2.nnnr.me
-    path: /jumping/proxyip=proxyip.sg.cmliussss.net?ed=2560fp=chrome
 - name: '[fxrj] 分享日记_155'
   network: ws
   port: 8443
@@ -2908,66 +2430,6 @@ proxies:
     headers:
       host: jp3.yohototo.top
     path: /tyxyws
-- name: '[fxrj] 分享日记_157'
-  network: ws
-  port: 443
-  server: 8.39.125.64
-  servername: ahmad99hoseini.pages.dev
-  tls: true
-  type: vless
-  uuid: 51a0af77-a60c-4d9b-81a4-f50e1b38d90b
-  ws-opts:
-    headers:
-      host: ahmad99hoseini.pages.dev
-    path: /
-- name: '[fxrj] 分享日记_158'
-  network: ws
-  port: 443
-  server: web-tomcat.pages.dev
-  servername: web-tomcat.pages.dev
-  tls: true
-  type: vless
-  uuid: 2cf94f4d-9d5b-49ca-81a3-ddc0529a2dac
-  ws-opts:
-    headers:
-      host: web-tomcat.pages.dev
-    path: /
-- name: '[fxrj] 分享日记_159'
-  network: ws
-  port: 443
-  server: 172.64.147.91
-  servername: powered-by-surena.configfarsi695fce27aa549.workers.dev
-  tls: true
-  type: vless
-  uuid: 5dc15e15-f285-4a9d-959b-0e4fbdd77b63
-  ws-opts:
-    headers:
-      host: powered-by-surena.configfarsi695fce27aa549.workers.dev
-    path: /?ed
-- name: '[fxrj] 分享日记_160'
-  network: ws
-  port: 443
-  server: 104.21.93.170
-  servername: worker3.jegakey970.workers.dev
-  tls: true
-  type: vless
-  uuid: 48cfe81c-3f0b-457f-b740-fbbfc6f679aa
-  ws-opts:
-    headers:
-      host: worker3.jegakey970.workers.dev
-    path: /
-- name: '[fxrj] 分享日记_162'
-  network: ws
-  port: 8443
-  server: 162.159.135.234
-  servername: vp17.1145678.xyz
-  tls: true
-  type: vless
-  uuid: 5d7b401c-78fa-4254-872e-6d42bf7e75ec
-  ws-opts:
-    headers:
-      host: vp17.1145678.xyz
-    path: /class/toolfp=chrome
 - name: '[fxrj] 分享日记_163'
   network: ws
   port: 443
@@ -2992,18 +2454,6 @@ proxies:
     headers:
       host: cdn-edge-334a28-gw.build-svc-987d46.workers.dev
     path: /8a3c663fe6311479
-- name: '[fxrj] 分享日记_165'
-  network: ws
-  port: 443
-  server: 104.18.25.135
-  servername: wallweb-4ez.pages.dev
-  tls: true
-  type: vless
-  uuid: e818a20d-9bcd-4744-9061-ca51b9c8aeea
-  ws-opts:
-    headers:
-      host: wallweb-4ez.pages.dev
-    path: /
 - name: '[fxrj] 分享日记_166'
   network: ws
   port: 443
@@ -3040,30 +2490,6 @@ proxies:
     headers:
       host: oooyo.bi8bo.cyou
     path: /
-- name: '[fxrj] 分享日记_169'
-  network: ws
-  port: 8443
-  server: 188.114.99.137
-  servername: vp17.1145678.xyz
-  tls: true
-  type: vless
-  uuid: 5d7b401c-78fa-4254-872e-6d42bf7e75ec
-  ws-opts:
-    headers:
-      host: vp17.1145678.xyz
-    path: /class/toolfp=chrome
-- name: '[fxrj] 分享日记_170'
-  network: ws
-  port: 443
-  server: a2c.ir
-  servername: flow-turbo-727.deloy10120.workers.dev
-  tls: true
-  type: vless
-  uuid: bc591bd5-3fc9-9f3e-b194-939100000004
-  ws-opts:
-    headers:
-      host: flow-turbo-727.deloy10120.workers.dev
-    path: /
 - name: '[fxrj] 分享日记_171'
   network: ws
   port: 443
@@ -3075,18 +2501,6 @@ proxies:
   ws-opts:
     headers:
       host: proxy-1cu.pages.dev
-    path: /
-- name: '[fxrj] 分享日记_173'
-  network: ws
-  port: 8443
-  server: 104.20.62.55
-  servername: worker3.hemip3575.workers.dev
-  tls: true
-  type: vless
-  uuid: 531f2275-df96-46a1-be70-e654f0ed402f
-  ws-opts:
-    headers:
-      host: worker3.hemip3575.workers.dev
     path: /
 - name: '[fxrj] 分享日记_175'
   network: ws
@@ -3112,30 +2526,6 @@ proxies:
     headers:
       host: worker3.fotatoc62553.workers.dev
     path: /zswehufy9lc7zgdp
-- name: '[fxrj] 分享日记_178'
-  network: ws
-  port: 8443
-  server: saas.sin.fan
-  servername: vp17.1145678.xyz
-  tls: true
-  type: vless
-  uuid: 5d7b401c-78fa-4254-872e-6d42bf7e75ec
-  ws-opts:
-    headers:
-      host: vp17.1145678.xyz
-    path: /class/tool
-- name: '[fxrj] 分享日记_179'
-  network: ws
-  port: 443
-  server: 27.50.48.8
-  servername: vless2-8vx.pages.dev
-  tls: true
-  type: vless
-  uuid: c98a16e4-0dc5-42f0-b3db-30f04525c123
-  ws-opts:
-    headers:
-      host: vless2-8vx.pages.dev
-    path: /fp=chrome
 - name: '[fxrj] 分享日记_180'
   network: ws
   port: 443
@@ -3160,66 +2550,6 @@ proxies:
     headers:
       host: jp3.yohototo.top
     path: tyxyws
-- name: '[fxrj] 分享日记_182'
-  network: ws
-  port: 443
-  server: 27.50.48.13
-  servername: vless2-8vx.pages.dev
-  tls: true
-  type: vless
-  uuid: c98a16e4-0dc5-42f0-b3db-30f04525c123
-  ws-opts:
-    headers:
-      host: vless2-8vx.pages.dev
-    path: /
-- name: '[fxrj] 分享日记_184'
-  network: ws
-  port: 443
-  server: 27.50.48.102
-  servername: vless2-8vx.pages.dev
-  tls: true
-  type: vless
-  uuid: c98a16e4-0dc5-42f0-b3db-30f04525c123
-  ws-opts:
-    headers:
-      host: vless2-8vx.pages.dev
-    path: /
-- name: '[fxrj] 分享日记_186'
-  network: ws
-  port: 443
-  server: 104.19.144.212
-  servername: vless2-8vx.pages.dev
-  tls: true
-  type: vless
-  uuid: c98a16e4-0dc5-42f0-b3db-30f04525c123
-  ws-opts:
-    headers:
-      host: vless2-8vx.pages.dev
-    path: /
-- name: '[fxrj] 分享日记_188'
-  network: ws
-  port: 443
-  server: 27.50.49.104
-  servername: vless2-8vx.pages.dev
-  tls: true
-  type: vless
-  uuid: c98a16e4-0dc5-42f0-b3db-30f04525c123
-  ws-opts:
-    headers:
-      host: vless2-8vx.pages.dev
-    path: /
-- name: '[fxrj] 分享日记_189'
-  network: ws
-  port: 443
-  server: 104.17.189.171
-  servername: vless2-8vx.pages.dev
-  tls: true
-  type: vless
-  uuid: c98a16e4-0dc5-42f0-b3db-30f04525c123
-  ws-opts:
-    headers:
-      host: vless2-8vx.pages.dev
-    path: /
 - name: '[fxrj] 分享日记_190'
   network: ws
   port: 443
@@ -3316,18 +2646,6 @@ proxies:
     headers:
       host: jp3.yohototo.top
     path: /tyxyws
-- name: '[fxrj] 分享日记_199'
-  network: ws
-  port: 443
-  server: mybb.com
-  servername: rAyAn-007.nAsTaRaN.DpDnS.OrG
-  tls: true
-  type: vless
-  uuid: aebe5a70-0ca3-46ce-8208-8b5bab1346ce
-  ws-opts:
-    headers:
-      host: rAyAn-007.nAsTaRaN.DpDnS.OrG
-    path: /?ed=2560
 - name: '[fxrj] 分享日记_200'
   network: ws
   port: 443
@@ -3364,18 +2682,6 @@ proxies:
     headers:
       host: jp3.yohototo.top
     path: /tyxyws
-- name: '[fxrj] 分享日记_208'
-  network: ws
-  port: 2053
-  server: 104.17.140.24
-  servername: tvvtvtv.pages.dev
-  tls: true
-  type: vless
-  uuid: 13a35482-25e7-4939-831f-4fb3b70c493a
-  ws-opts:
-    headers:
-      host: tvvtvtv.pages.dev
-    path: /
 - name: '[fxrj] 分享日记_213'
   network: ws
   port: 443
@@ -3388,18 +2694,6 @@ proxies:
     headers:
       host: worker3.fonep7558.workers.dev
     path: /fvy1gd1e5fxkmn08
-- name: '[fxrj] 分享日记_216'
-  network: ws
-  port: 2087
-  server: 172.67.74.177
-  servername: ns4t32a2zc38o0on-ghqgwsswrh4mqda.pages.dev
-  tls: true
-  type: vless
-  uuid: 51a0af77-a60c-4d9b-81a4-f50e1b38d90b
-  ws-opts:
-    headers:
-      host: ns4t32a2zc38o0on-ghqgwsswrh4mqda.pages.dev
-    path: /
 - name: '[fxrj] 分享日记_219'
   network: ws
   port: 443
@@ -3412,54 +2706,6 @@ proxies:
     headers:
       host: jp3.yohototo.top
     path: /tyxyws
-- name: '[fxrj] 分享日记_220'
-  network: ws
-  port: 2087
-  server: 104.19.42.239
-  servername: iok.yunn.me
-  tls: true
-  type: vless
-  uuid: 1cb47241-7a0b-4c21-85b6-b4833772487c
-  ws-opts:
-    headers:
-      host: iok.yunn.me
-    path: /info/document/proxyip=proxyip.us.cmliussss.net?ed=2560
-- name: '[fxrj] 分享日记_226'
-  network: ws
-  port: 443
-  server: 172.64.146.111
-  servername: mhox6xz96zge3qv5hisufj9b.pages.dev
-  tls: true
-  type: vless
-  uuid: 4d945644-69ab-47e0-98b3-d43a6313135d
-  ws-opts:
-    headers:
-      host: mhox6xz96zge3qv5hisufj9b.pages.dev
-    path: /vl/saxqikbspa3imtmzkafin?ed=2560
-- name: '[fxrj] 分享日记_228'
-  network: ws
-  port: 443
-  server: cdn1.salamfox.ir
-  servername: cdn1.salamfox.ir
-  tls: true
-  type: vless
-  uuid: 5eae7479-a9e0-46e7-af35-0bf270fcf92b
-  ws-opts:
-    headers:
-      host: cdn1.salamfox.ir
-    path: /5eae7479-a9e0-46e7-af35-0bf270fcf92b
-- name: '[fxrj] 分享日记_230'
-  network: ws
-  port: 2096
-  server: 172.64.146.39
-  servername: dfdgxdf.pages.dev
-  tls: true
-  type: vless
-  uuid: 13a35482-25e7-4939-831f-4fb3b70c493a
-  ws-opts:
-    headers:
-      host: dfdgxdf.pages.dev
-    path: /
 - name: '[fxrj] 分享日记_231'
   network: ws
   port: 443
@@ -3484,30 +2730,6 @@ proxies:
     headers:
       host: fu.baiproxy.us.ci
     path: /?ed=2560
-- name: '[fxrj] 分享日记_239'
-  network: ws
-  port: 2083
-  server: 104.16.218.131
-  servername: tvvtvtv.pages.dev
-  tls: true
-  type: vless
-  uuid: 13a35482-25e7-4939-831f-4fb3b70c493a
-  ws-opts:
-    headers:
-      host: tvvtvtv.pages.dev
-    path: /
-- name: '[fxrj] 分享日记_240'
-  network: ws
-  port: 443
-  server: 104.168.152.26
-  servername: cf-1rm.pages.dev
-  tls: true
-  type: vless
-  uuid: 5e610f80-fc6a-479d-8621-b672355b96a1
-  ws-opts:
-    headers:
-      host: cf-1rm.pages.dev
-    path: /
 - name: '[fxrj] 分享日记_243'
   network: ws
   port: 2053
@@ -3580,18 +2802,6 @@ proxies:
     headers:
       host: wallweb-av6.pages.dev
     path: /
-- name: '[fxrj] 分享日记_273'
-  network: ws
-  port: 443
-  server: 95.179.140.212
-  servername: cc20i5h7zc50yf204nto2kaw6dw6pn7l.pages.dev
-  tls: true
-  type: vless
-  uuid: 51a0af77-a60c-4d9b-81a4-f50e1b38d90b
-  ws-opts:
-    headers:
-      host: cc20i5h7zc50yf204nto2kaw6dw6pn7l.pages.dev
-    path: /
 - flow: xtls-rprx-vision
   name: '[fxrj] 分享日记_275'
   network: tcp
@@ -3625,18 +2835,6 @@ proxies:
     headers:
       host: v6-95o.pages.dev
     path: /
-- name: '[fxrj] 分享日记_292'
-  network: ws
-  port: 443
-  server: 194.87.71.141
-  servername: cf-1rm.pages.dev
-  tls: true
-  type: vless
-  uuid: 5e610f80-fc6a-479d-8621-b672355b96a1
-  ws-opts:
-    headers:
-      host: cf-1rm.pages.dev
-    path: /flow=-udp443
 - name: '[fxrj] 分享日记_299'
   network: ws
   port: 443
@@ -3661,18 +2859,6 @@ proxies:
     headers:
       host: v1n4.11676767.xyz
     path: /pdf/out.htmlfp=chrome
-- name: '[fxrj] 分享日记_307'
-  network: ws
-  port: 443
-  server: 91.149.233.78
-  servername: vf3uymn6bu20313tqlfvws58mnqrhxxi.pages.dev
-  tls: true
-  type: vless
-  uuid: 51a0af77-a60c-4d9b-81a4-f50e1b38d90b
-  ws-opts:
-    headers:
-      host: vf3uymn6bu20313tqlfvws58mnqrhxxi.pages.dev
-    path: /
 - name: '[fxrj] 分享日记_314'
   network: ws
   port: 443
@@ -3685,18 +2871,6 @@ proxies:
     headers:
       host: jp3.yohototo.top
     path: /tyxyws
-- name: '[fxrj] 分享日记_329'
-  network: ws
-  port: 443
-  server: 185.175.58.196
-  servername: v5-4b5.pages.dev
-  tls: true
-  type: vless
-  uuid: bf14dc50-e9f2-49fd-8642-620446edeafb
-  ws-opts:
-    headers:
-      host: v5-4b5.pages.dev
-    path: /
 - name: '[fxrj] 分享日记_341'
   network: ws
   port: 443
@@ -3709,18 +2883,6 @@ proxies:
     headers:
       host: vlso5.1d.mom
     path: /socks5=888:888
-- name: '[fxrj] 分享日记_348'
-  network: ws
-  port: 443
-  server: 66.151.43.131
-  servername: xinlove.pages.dev
-  tls: true
-  type: vless
-  uuid: 62b94836-6a13-433f-958c-f40362e9c272
-  ws-opts:
-    headers:
-      host: xinlove.pages.dev
-    path: /proxyip=147.90.229.229,147.90.229.226,146.185.156.65,2.56.212.172,81.22.132.136,188.226.164.231,188.226.171.114,77.83.85.158
 - name: '[fxrj] 分享日记_353'
   network: ws
   port: 443
@@ -3733,18 +2895,6 @@ proxies:
     headers:
       host: jp3.yohototo.top
     path: /tyxyws
-- name: '[fxrj] 分享日记_358'
-  network: ws
-  port: 443
-  server: 172.67.76.35
-  servername: jghj-4yv.pages.dev
-  tls: true
-  type: vless
-  uuid: 13a35482-25e7-4939-831f-4fb3b70c493a
-  ws-opts:
-    headers:
-      host: jghj-4yv.pages.dev
-    path: /redirect.html/proxyip=proxyip.us.cmliussss.net
 - name: '[fxrj] 分享日记_367'
   network: ws
   port: 443
@@ -3781,14 +2931,6 @@ proxies:
     headers:
       host: vlso5.1d.mom
     path: /
-- name: '[fxrj] 分享日记_385'
-  network: tcp
-  port: 443
-  server: tt.hysenvedio.top
-  servername: tt.hysenvedio.top
-  tls: true
-  type: vless
-  uuid: 3fa19440-0e1f-468d-ba4b-fcc5f08d4573
 - name: '[fxrj] 分享日记_393'
   network: ws
   port: 443
@@ -3921,18 +3063,6 @@ proxies:
     headers:
       host: jp3.yohototo.top
     path: /tyxyws
-- name: '[fxrj] 分享日记_463'
-  network: ws
-  port: 2087
-  server: 104.17.140.132
-  servername: tvvtvtv.pages.dev
-  tls: true
-  type: vless
-  uuid: 13a35482-25e7-4939-831f-4fb3b70c493a
-  ws-opts:
-    headers:
-      host: tvvtvtv.pages.dev
-    path: /
 - name: '[fxrj] 分享日记_468'
   network: ws
   port: 443
@@ -3945,54 +3075,6 @@ proxies:
     headers:
       host: vp4.1145678.xyz
     path: /wenku/comics
-- name: '[fxrj] 分享日记_476'
-  network: ws
-  port: 2096
-  server: 104.18.47.140
-  servername: rainfall0705.cc.cd
-  tls: true
-  type: vless
-  uuid: 341832cc-ba98-425b-8225-b3db621a0da3
-  ws-opts:
-    headers:
-      host: rainfall0705.cc.cd
-    path: /
-- name: '[fxrj] 分享日记_486'
-  network: ws
-  port: 443
-  server: uk1.connectsuite.org
-  servername: uk1.connectsuite.org
-  tls: true
-  type: vless
-  uuid: fda89998-7e9a-4494-857a-cd0d00661b58
-  ws-opts:
-    headers:
-      host: uk1.connectsuite.org
-    path: /cdn-cgi/ws
-- name: '[fxrj] 分享日记_491'
-  network: ws
-  port: 443
-  server: 154.9.227.100
-  servername: uk1.connectsuite.org
-  tls: true
-  type: vless
-  uuid: fda89998-7e9a-4494-857a-cd0d00661b58
-  ws-opts:
-    headers:
-      host: uk1.connectsuite.org
-    path: /cdn-cgi/ws
-- name: '[fxrj] 分享日记_492'
-  network: ws
-  port: 443
-  server: 51.20.160.11
-  servername: uk1.connectsuite.org
-  tls: true
-  type: vless
-  uuid: fda89998-7e9a-4494-857a-cd0d00661b58
-  ws-opts:
-    headers:
-      host: uk1.connectsuite.org
-    path: /cdn-cgi/ws
 - name: '[fxrj] 分享日记_494'
   network: ws
   port: 8443
@@ -4005,63 +3087,6 @@ proxies:
     headers:
       host: aio.eth0.dpdns.org
     path: /aioproxybot/94.23.144.99-2053
-- name: '[fxrj] 分享日记_495'
-  network: ws
-  port: 443
-  server: 87.117.205.16
-  servername: uk1.connectsuite.org
-  tls: true
-  type: vless
-  uuid: fda89998-7e9a-4494-857a-cd0d00661b58
-  ws-opts:
-    headers:
-      host: uk1.connectsuite.org
-    path: /cdn-cgi/ws
-- name: '[fxrj] 分享日记_496'
-  network: ws
-  port: 443
-  server: 194.147.173.117
-  servername: uk1.connectsuite.org
-  tls: true
-  type: vless
-  uuid: fda89998-7e9a-4494-857a-cd0d00661b58
-  ws-opts:
-    headers:
-      host: uk1.connectsuite.org
-    path: /cdn-cgi/ws
-- name: '[fxrj] 分享日记_498'
-  network: ws
-  port: 443
-  server: 91.196.163.185
-  servername: uk1.connectsuite.org
-  tls: true
-  type: vless
-  uuid: fda89998-7e9a-4494-857a-cd0d00661b58
-  ws-opts:
-    headers:
-      host: uk1.connectsuite.org
-    path: /cdn-cgi/ws
-- name: '[fxrj] 分享日记_499'
-  network: ws
-  port: 443
-  server: 51.38.71.147
-  servername: uk1.connectsuite.org
-  tls: true
-  type: vless
-  uuid: fda89998-7e9a-4494-857a-cd0d00661b58
-  ws-opts:
-    headers:
-      host: uk1.connectsuite.org
-    path: /cdn-cgi/ws
-- name: '[fxrj] 分享日记_505'
-  network: tcp
-  password: F3NzMNuYnG7akU2mSlBY
-  port: 8443
-  server: 193.123.160.109
-  skip-cert-verify: true
-  sni: www.microsoft.com
-  type: trojan
-  udp: true
 - name: '[fxrj] 分享日记_506'
   network: tcp
   password: UX82473651
@@ -4196,13 +3221,6 @@ proxies:
   tls: true
   type: http
   udp: true
-- name: '[jcnode] 🇳🇱荷兰NL001 2.16MB/s中性 TG@jcnode'
-  port: 443
-  server: 185.246.153.28
-  skip-cert-verify: true
-  sni: 4a8c2906c96058315dffbc2b0e7ff19b-0c66a58858a795df.apache-iv.com
-  tls: true
-  type: http
 - name: '[jcnode] 🇺🇸美国US005 2.05MB/s中性 TG@jcnode'
   password: None
   port: 443
@@ -4221,14 +3239,6 @@ proxies:
   tls: true
   type: http
   udp: true
-- name: '[jcnode] 🇳🇱荷兰NL002 1.94MB/s中性 TG@jcnode'
-  password: 'null'
-  port: 443
-  server: 185.246.153.28
-  skip-cert-verify: true
-  tls: true
-  type: http
-  username: 'null'
 - name: '[jcnode] 🇳🇱荷兰NL003 1.94MB/s危险 TG@jcnode'
   port: 9002
   server: 84.17.47.147
@@ -4426,13 +3436,6 @@ proxies:
   tls: true
   type: http
   udp: true
-- name: '[jcnode] 🇫🇷法国FR001 1.81MB/s中性 TG@jcnode'
-  port: 443
-  server: 103.82.101.44
-  skip-cert-verify: true
-  sni: f3a61d8406d537345747f99f8a281007-3f754ed5da1bba09.apache-iv.com
-  tls: true
-  type: http
 - name: '[jcnode] 🇺🇸美国US042 1.81MB/s中性 TG@jcnode'
   port: 443
   server: tzoa.fun
@@ -5066,21 +4069,6 @@ proxies:
   type: http
   udp: true
   username: ''
-- name: '[jcnode] 🇫🇷法国FR004 1.33MB/s中性 TG@jcnode'
-  port: 443
-  server: 103.82.101.43
-  skip-cert-verify: true
-  sni: 76d1d3ecadca44efa2339867d7dfc9a1-8e928736d0f8dbdc.apache-iv.com
-  tls: true
-  type: http
-- name: '[jcnode] 🇳🇱荷兰NL037 1.32MB/s中性 TG@jcnode'
-  password: 'null'
-  port: 443
-  server: 185.140.209.235
-  skip-cert-verify: true
-  tls: true
-  type: http
-  username: 'null'
 - name: '[jcnode] 🇷🇴罗马尼亚RO031 1.3MB/s危险 TG@jcnode'
   password: None
   port: 9002
@@ -5168,13 +4156,6 @@ proxies:
   skip-cert-verify: true
   tls: true
   type: http
-- name: '[jcnode] 🇳🇱荷兰NL053 0.42MB/s中性 TG@jcnode'
-  port: 443
-  server: 185.140.209.235
-  skip-cert-verify: true
-  sni: 482c8436a1f7c908b48a1757abb5dd79-ce85c45206570905.apache-iv.com
-  tls: true
-  type: http
 - delay: 2665
   name: '[jcnode] 🇹🇼台湾TW001 测速未知 TG@jcnode'
   password: exaxgqkKkd0TAMrCxeonWg==
@@ -5205,13 +4186,6 @@ proxies:
   port: 1090
   server: 121.169.46.116
   type: socks5
-- name: '[jcnode] 🇳🇱荷兰NL055 测速未知中性 TG@jcnode'
-  port: 443
-  server: 185.246.153.42
-  skip-cert-verify: true
-  sni: 482c8436a1f7c908b48a1757abb5dd79-3791fb4df2db250b.apache-iv.com
-  tls: true
-  type: http
 - name: '[jcnode] 🇵🇱波兰PL003 测速未知中性 TG@jcnode'
   port: 443
   server: 151.115.54.133
@@ -5502,6 +4476,13 @@ proxies:
   type: http
   udp: true
   username: 'null'
+- name: '[jcnode] 🇺🇸美国US243 测速未知 TG@jcnode'
+  password: test123
+  port: 1080
+  server: 104.168.249.36
+  skip-cert-verify: true
+  type: socks5
+  username: test123
 - name: '[jcnode] 🇩🇪德国DE040 测速未知中性 TG@jcnode'
   password: e4b72b531a2d10900519
   port: 443
@@ -5680,80 +4661,6 @@ proxies:
   type: vless
   udp: true
   uuid: e9a26cdb-9557-4575-971b-49ce16f905ac
-- name: '[yudou] 美国(yudou99.com 玉豆分享) (3)'
-  network: ws
-  port: 443
-  server: cf.3666888.xyz
-  servername: cf-1rm.pages.dev
-  skip-cert-verify: false
-  sni: cf-1rm.pages.dev
-  tls: true
-  type: vless
-  udp: true
-  uuid: 5e610f80-fc6a-479d-8621-b672355b96a1
-  ws-opts:
-    headers:
-      Host: cf-1rm.pages.dev
-    path: /fp=chrome
-- name: '[yudou] 美国(yudou99.com 玉豆分享) (5)'
-  network: ws
-  password: e7TTceggMwUMg+aFN:F4
-  port: 443
-  server: 172.66.47.18
-  servername: APkD964o1oghlTghHt0L0Of.pAgeS.Dev
-  skip-cert-verify: false
-  sni: APkD964o1oghlTghHt0L0Of.pAgeS.Dev
-  tls: true
-  type: trojan
-  udp: true
-  ws-opts:
-    path: /tr/SIeRkg2QvR2Zcpu0SeEMow?ed=2560
-- name: '[yudou] 美国(yudou99.com 玉豆分享) (7)'
-  network: ws
-  port: 2087
-  server: 172.67.163.209
-  servername: alphefedo7865.pages.dev
-  skip-cert-verify: false
-  sni: alphefedo7865.pages.dev
-  tls: true
-  type: vless
-  udp: true
-  uuid: 51a0af77-a60c-4d9b-81a4-f50e1b38d90b
-  ws-opts:
-    headers:
-      Host: alphefedo7865.pages.dev
-    path: /
-- client-fingerprint: chrome
-  name: '[yudou] 美国(yudou99.com 玉豆分享) (8)'
-  network: ws
-  port: 443
-  server: 188.164.248.110
-  servername: imanvipreserved.pages.dev
-  skip-cert-verify: false
-  sni: imanvipreserved.pages.dev
-  tls: true
-  type: vless
-  udp: true
-  uuid: 13134515-adc7-404b-8d2a-f9ad99e8dcbd
-  ws-opts:
-    headers:
-      Host: imanvipreserved.pages.dev
-    path: /
-- name: '[yudou] 美国(yudou99.com 玉豆分享) (9)'
-  network: ws
-  port: 443
-  server: 188.114.97.6
-  servername: quiz.int.vidio.com.ex33r.eu.cc
-  skip-cert-verify: false
-  sni: quiz.int.vidio.com.ex33r.eu.cc
-  tls: true
-  type: vless
-  udp: true
-  uuid: 63ec2a82-e47c-4782-a89e-9aca2baf17ef
-  ws-opts:
-    headers:
-      Host: quiz.int.vidio.com.ex33r.eu.cc
-    path: /id-pusat
 - cipher: aes-256-gcm
   name: '[yudou] 美国(yudou99.com 玉豆分享) (10)'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
@@ -5763,134 +4670,6 @@ proxies:
   tls: false
   type: ss
   udp: true
-- client-fingerprint: chrome
-  name: '[yudou] 美国(yudou99.com 玉豆分享) (11)'
-  network: ws
-  port: 2083
-  server: 172.67.74.177
-  servername: edge.yzkvm.top
-  skip-cert-verify: false
-  sni: edge.yzkvm.top
-  tls: true
-  type: vless
-  udp: true
-  uuid: bba95b1f-f48c-454b-897b-a6c6bc307df1
-  ws-opts:
-    headers:
-      Host: edge.yzkvm.top
-    path: /
-- client-fingerprint: chrome
-  name: '[yudou] 美国(yudou99.com 玉豆分享) (12)'
-  network: ws
-  port: 2087
-  server: 8.35.211.73
-  servername: d39333476.pages.dev
-  skip-cert-verify: false
-  sni: d39333476.pages.dev
-  tls: true
-  type: vless
-  udp: true
-  uuid: 9f534ac4-3c58-4a16-8b74-13dff09a0cf1
-  ws-opts:
-    headers:
-      Host: d39333476.pages.dev
-    path: /resource
-- alpn:
-  - http/1.1
-  client-fingerprint: chrome
-  name: '[yudou] 美国(yudou99.com 玉豆分享) (13)'
-  network: ws
-  password: vP!XvZBNdw.e*ddSgmH!
-  port: 2096
-  server: 104.19.9.47
-  servername: N0Q4xprJ2d4X4pRCQ29l8JkcZd0.paGES.DeV
-  skip-cert-verify: false
-  sni: N0Q4xprJ2d4X4pRCQ29l8JkcZd0.paGES.DeV
-  tls: true
-  type: trojan
-  udp: true
-  ws-opts:
-    path: /tr/lqCTAonDgcErIZylZuNyy?ed=2560
-- alpn:
-  - http/1.1
-  client-fingerprint: chrome
-  name: '[yudou] 美国(yudou99.com 玉豆分享) (15)'
-  network: ws
-  password: vP!XvZBNdw.e*ddSgmH!
-  port: 2096
-  server: 188.114.96.3
-  servername: n0q4XPrJ2D4X4PRCQ29L8JKCZd0.pAGES.dev
-  skip-cert-verify: false
-  sni: n0q4XPrJ2D4X4PRCQ29L8JKCZd0.pAGES.dev
-  tls: true
-  type: trojan
-  udp: true
-  ws-opts:
-    path: /tr/ZFttmjSqvda5ohOQ?ed=2560
-- name: '[yudou] 美国(yudou99.com 玉豆分享) (16)'
-  network: ws
-  port: 443
-  server: 188.114.97.6
-  servername: dfsuporte.garena.com.ex33r.eu.cc
-  skip-cert-verify: false
-  sni: dfsuporte.garena.com.ex33r.eu.cc
-  tls: true
-  type: vless
-  udp: true
-  uuid: 4bde8d55-d91c-45e9-9b36-e6448a194527
-  ws-opts:
-    headers:
-      Host: dfsuporte.garena.com.ex33r.eu.cc
-    path: /sg-amz
-- alpn:
-  - http/1.1
-  client-fingerprint: chrome
-  name: '[yudou] 美国(yudou99.com 玉豆分享) (18)'
-  network: ws
-  password: 790c6741-ea40-4af2-99e5-8eaf193d8acc
-  port: 8443
-  server: 108.62.160.192
-  servername: wEb-50b051-Fd1a77.KInGneT7dMN.Biz.id
-  skip-cert-verify: false
-  sni: wEb-50b051-Fd1a77.KInGneT7dMN.Biz.id
-  tls: true
-  type: trojan
-  udp: true
-  ws-opts:
-    path: /tr/xgIpW572ghv1vWk0aW9?ed=2560
-- alpn:
-  - http/1.1
-  client-fingerprint: unsafe
-  name: '[yudou] 美国(yudou99.com 玉豆分享) (20)'
-  network: ws
-  port: 443
-  server: 104.21.33.59
-  servername: pv3x6al7mq4uucu7c-w1ou505zc55wmf.pages.dev
-  skip-cert-verify: false
-  sni: pv3x6al7mq4uucu7c-w1ou505zc55wmf.pages.dev
-  tls: true
-  type: vless
-  udp: true
-  uuid: 433740ea-3d53-43bf-8887-a90af78ae753
-  ws-opts:
-    headers:
-      Host: pv3x6al7mq4uucu7c-w1ou505zc55wmf.pages.dev
-    path: /vl/KSPdmco70dfoXFS292o2Nv6yPt?ed=2560
-- name: '[yudou] 美国(yudou99.com 玉豆分享) (21)'
-  network: ws
-  port: 443
-  server: 188.114.97.6
-  servername: pmpmppm.pages.dev
-  skip-cert-verify: false
-  sni: pmpmppm.pages.dev
-  tls: true
-  type: vless
-  udp: true
-  uuid: 87c467e9-f0af-4b03-8fbd-65fd375d3a26
-  ws-opts:
-    headers:
-      Host: pmpmppm.pages.dev
-    path: /?ed=2048
 - alterId: 0
   cipher: auto
   name: '[yudou] 新加坡(yudou99.com 玉豆分享)'
@@ -5903,24 +4682,6 @@ proxies:
   type: vmess
   udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alpn:
-  - http/1.1
-  client-fingerprint: chrome
-  name: '[yudou] 美国(yudou99.com 玉豆分享) (24)'
-  network: ws
-  port: 443
-  server: 130.17.13.115
-  servername: app-base-njw3ky.pages.dev
-  skip-cert-verify: false
-  sni: app-base-njw3ky.pages.dev
-  tls: true
-  type: vless
-  udp: true
-  uuid: 92e8d9dc-8e3b-4f81-a278-d18c6bf1b962
-  ws-opts:
-    headers:
-      Host: app-base-njw3ky.pages.dev
-    path: /ws?ip=130.17.13.115:443
 - alterId: 0
   cipher: auto
   name: '[yudou] 美国(yudou99.com 玉豆分享) (25)'
@@ -5933,22 +4694,6 @@ proxies:
   type: vmess
   udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- client-fingerprint: chrome
-  name: '[yudou] 德国(yudou99.com 玉豆分享)'
-  network: ws
-  port: 443
-  server: 159.195.248.130
-  servername: tvvtvtv.pages.dev
-  skip-cert-verify: false
-  sni: tvvtvtv.pages.dev
-  tls: true
-  type: vless
-  udp: true
-  uuid: 13a35482-25e7-4939-831f-4fb3b70c493a
-  ws-opts:
-    headers:
-      Host: tvvtvtv.pages.dev
-    path: /
 - alterId: 0
   cipher: auto
   client-fingerprint: chrome
@@ -6103,6 +4848,19 @@ proxies:
   type: vmess
   udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- name: '[yudou] 美国(yudou99.com 玉豆分享) (54)'
+  network: ws
+  port: 443
+  server: relieved-alexia-voice-google-7eb68f94.koyeb.app
+  servername: relieved-alexia-voice-google-7eb68f94.koyeb.app
+  skip-cert-verify: false
+  sni: relieved-alexia-voice-google-7eb68f94.koyeb.app
+  tls: true
+  type: vless
+  udp: true
+  uuid: 640943ce-18c9-4136-bc26-edd525292e1a
+  ws-opts:
+    path: /vless
 proxy-groups:
 - name: 节点选择
   type: select
@@ -6116,13 +4874,11 @@ proxy-groups:
   - '[85la] qilan.de | GB 286553 | 2.1MB/S HOST'
   - '[85la] qilan.de | US VMESS 2383222 | 16.2MB/S HOST'
   - '[85la] qilan.de | US VMESS 1336899 | 4.0MB/S HOST'
-  - '[85la] qilan.de | US VMESS 26063 | 22.3MB/S HOST'
   - '[85la] qilan.de | US 933012 | 11.4MB/S HOST'
   - '[85la] qilan.de | US 249844 | 1.8MB/S HOST'
   - '[85la] qilan.de | NL HYSTERIA2 3738987 | 33.5MB/S HOST'
   - '[85la] qilan.de | NL 277439 | 2.0MB/S HOST'
   - '[85la] qilan.de | US VMESS 7632 | 40.1MB/S HOST'
-  - '[85la] qilan.de | IN VMESS 286791 | 40.1MB/S CORP'
   - '[85la] qilan.de | CA VMESS 3155844 | 5.7MB/S MOB'
   - '[85la] qilan.de | GB 408965 | 2.1MB/S HOST'
   - '[85la] qilan.de | US 1083595 | 2.5MB/S HOST'
@@ -6147,7 +4903,6 @@ proxy-groups:
   - '[85la] qilan.de | GB 280369 | 2.0MB/S HOST'
   - '[85la] qilan.de | US 299793 | 2.5MB/S HOST'
   - '[85la] qilan.de | CH VLESS 3770873 | 2.2MB/S HOST'
-  - '[85la] qilan.de | US VMESS 62555 | 2.8MB/S HOST'
   - '[85la] qilan.de | US VLESS 1320974 | 4.0MB/S HOST'
   - '[85la] qilan.de | US VLESS 1320902 | 2.1MB/S HOST'
   - '[85la] qilan.de | GB 286281 | 2.3MB/S HOST'
@@ -6169,7 +4924,6 @@ proxy-groups:
   - '[85la] qilan.de | GB 286232 | 2.3MB/S HOST'
   - '[85la] qilan.de | US VMESS 469076 | 4.2MB/S HOST'
   - '[85la] qilan.de | IL VLESS 1607482 | 4.1MB/S HOST'
-  - '[85la] qilan.de | KZ VMESS 3530368 | 4.0MB/S HOST'
   - '[85la] qilan.de | GB 287163 | 2.2MB/S HOST'
   - '[85la] qilan.de | NL 302221 | 1.9MB/S HOST'
   - '[85la] qilan.de | CA 3624479 | 3.6MB/S HOST'
@@ -6230,9 +4984,9 @@ proxy-groups:
   - '[datiya] 🇸🇬 新加坡4'
   - '[datiya] 🇺🇸 美国4'
   - '[fxrj] 分享日记_1'
-  - '[fxrj] 分享日记_2'
   - '[fxrj] 分享日记_3'
   - '[fxrj] 分享日记_5'
+  - '[fxrj] 分享日记_6'
   - '[fxrj] 分享日记_7'
   - '[fxrj] 分享日记_8'
   - '[fxrj] 分享日记_9'
@@ -6251,12 +5005,12 @@ proxy-groups:
   - '[fxrj] 分享日记_24'
   - '[fxrj] 分享日记_25'
   - '[fxrj] 分享日记_26'
+  - '[fxrj] 分享日记_27'
   - '[fxrj] 分享日记_28'
   - '[fxrj] 分享日记_29'
   - '[fxrj] 分享日记_30'
   - '[fxrj] 分享日记_31'
   - '[fxrj] 分享日记_32'
-  - '[fxrj] 分享日记_33'
   - '[fxrj] 分享日记_34'
   - '[fxrj] 分享日记_35'
   - '[fxrj] 分享日记_36'
@@ -6270,7 +5024,6 @@ proxy-groups:
   - '[fxrj] 分享日记_46'
   - '[fxrj] 分享日记_47'
   - '[fxrj] 分享日记_48'
-  - '[fxrj] 分享日记_49'
   - '[fxrj] 分享日记_50'
   - '[fxrj] 分享日记_52'
   - '[fxrj] 分享日记_53'
@@ -6281,110 +5034,61 @@ proxy-groups:
   - '[fxrj] 分享日记_58'
   - '[fxrj] 分享日记_59'
   - '[fxrj] 分享日记_60'
-  - '[fxrj] 分享日记_66'
+  - '[fxrj] 分享日记_64'
+  - '[fxrj] 分享日记_65'
   - '[fxrj] 分享日记_67'
-  - '[fxrj] 分享日记_68'
-  - '[fxrj] 分享日记_70'
-  - '[fxrj] 分享日记_72'
   - '[fxrj] 分享日记_75'
-  - '[fxrj] 分享日记_76'
   - '[fxrj] 分享日记_77'
-  - '[fxrj] 分享日记_80'
   - '[fxrj] 分享日记_81'
-  - '[fxrj] 分享日记_82'
-  - '[fxrj] 分享日记_83'
   - '[fxrj] 分享日记_87'
-  - '[fxrj] 分享日记_88'
   - '[fxrj] 分享日记_89'
-  - '[fxrj] 分享日记_90'
-  - '[fxrj] 分享日记_91'
   - '[fxrj] 分享日记_92'
-  - '[fxrj] 分享日记_93'
-  - '[fxrj] 分享日记_94'
   - '[fxrj] 分享日记_95'
   - '[fxrj] 分享日记_96'
-  - '[fxrj] 分享日记_97'
   - '[fxrj] 分享日记_98'
   - '[fxrj] 分享日记_99'
-  - '[fxrj] 分享日记_100'
   - '[fxrj] 分享日记_101'
-  - '[fxrj] 分享日记_103'
-  - '[fxrj] 分享日记_104'
-  - '[fxrj] 分享日记_106'
   - '[fxrj] 分享日记_107'
   - '[fxrj] 分享日记_108'
   - '[fxrj] 分享日记_109'
-  - '[fxrj] 分享日记_110'
-  - '[fxrj] 分享日记_111'
   - '[fxrj] 分享日记_112'
-  - '[fxrj] 分享日记_113'
   - '[fxrj] 分享日记_114'
   - '[fxrj] 分享日记_115'
-  - '[fxrj] 分享日记_116'
-  - '[fxrj] 分享日记_117'
   - '[fxrj] 分享日记_118'
-  - '[fxrj] 分享日记_119'
-  - '[fxrj] 分享日记_120'
   - '[fxrj] 分享日记_121'
-  - '[fxrj] 分享日记_123'
   - '[fxrj] 分享日记_124'
-  - '[fxrj] 分享日记_125'
   - '[fxrj] 分享日记_126'
   - '[fxrj] 分享日记_127'
   - '[fxrj] 分享日记_128'
-  - '[fxrj] 分享日记_129'
   - '[fxrj] 分享日记_130'
   - '[fxrj] 分享日记_131'
   - '[fxrj] 分享日记_132'
-  - '[fxrj] 分享日记_133'
   - '[fxrj] 分享日记_134'
-  - '[fxrj] 分享日记_135'
   - '[fxrj] 分享日记_136'
   - '[fxrj] 分享日记_137'
   - '[fxrj] 分享日记_139'
   - '[fxrj] 分享日记_140'
-  - '[fxrj] 分享日记_141'
   - '[fxrj] 分享日记_142'
-  - '[fxrj] 分享日记_143'
   - '[fxrj] 分享日记_144'
   - '[fxrj] 分享日记_145'
   - '[fxrj] 分享日记_146'
   - '[fxrj] 分享日记_147'
-  - '[fxrj] 分享日记_148'
   - '[fxrj] 分享日记_149'
   - '[fxrj] 分享日记_150'
   - '[fxrj] 分享日记_151'
   - '[fxrj] 分享日记_152'
-  - '[fxrj] 分享日记_153'
-  - '[fxrj] 分享日记_154'
   - '[fxrj] 分享日记_155'
   - '[fxrj] 分享日记_156'
-  - '[fxrj] 分享日记_157'
-  - '[fxrj] 分享日记_158'
-  - '[fxrj] 分享日记_159'
-  - '[fxrj] 分享日记_160'
-  - '[fxrj] 分享日记_162'
   - '[fxrj] 分享日记_163'
   - '[fxrj] 分享日记_164'
-  - '[fxrj] 分享日记_165'
   - '[fxrj] 分享日记_166'
   - '[fxrj] 分享日记_167'
   - '[fxrj] 分享日记_168'
-  - '[fxrj] 分享日记_169'
-  - '[fxrj] 分享日记_170'
   - '[fxrj] 分享日记_171'
-  - '[fxrj] 分享日记_173'
   - '[fxrj] 分享日记_175'
   - '[fxrj] 分享日记_177'
-  - '[fxrj] 分享日记_178'
-  - '[fxrj] 分享日记_179'
   - '[fxrj] 分享日记_180'
   - '[fxrj] 分享日记_181'
-  - '[fxrj] 分享日记_182'
-  - '[fxrj] 分享日记_184'
-  - '[fxrj] 分享日记_186'
-  - '[fxrj] 分享日记_188'
-  - '[fxrj] 分享日记_189'
   - '[fxrj] 分享日记_190'
   - '[fxrj] 分享日记_191'
   - '[fxrj] 分享日记_192'
@@ -6393,46 +5097,30 @@ proxy-groups:
   - '[fxrj] 分享日记_196'
   - '[fxrj] 分享日记_197'
   - '[fxrj] 分享日记_198'
-  - '[fxrj] 分享日记_199'
   - '[fxrj] 分享日记_200'
   - '[fxrj] 分享日记_205'
   - '[fxrj] 分享日记_206'
-  - '[fxrj] 分享日记_208'
   - '[fxrj] 分享日记_213'
-  - '[fxrj] 分享日记_216'
   - '[fxrj] 分享日记_219'
-  - '[fxrj] 分享日记_220'
-  - '[fxrj] 分享日记_226'
-  - '[fxrj] 分享日记_228'
-  - '[fxrj] 分享日记_230'
   - '[fxrj] 分享日记_231'
   - '[fxrj] 分享日记_233'
-  - '[fxrj] 分享日记_239'
-  - '[fxrj] 分享日记_240'
   - '[fxrj] 分享日记_243'
   - '[fxrj] 分享日记_252'
   - '[fxrj] 分享日记_253'
   - '[fxrj] 分享日记_258'
   - '[fxrj] 分享日记_259'
   - '[fxrj] 分享日记_264'
-  - '[fxrj] 分享日记_273'
   - '[fxrj] 分享日记_275'
   - '[fxrj] 分享日记_280'
   - '[fxrj] 分享日记_281'
-  - '[fxrj] 分享日记_292'
   - '[fxrj] 分享日记_299'
   - '[fxrj] 分享日记_303'
-  - '[fxrj] 分享日记_307'
   - '[fxrj] 分享日记_314'
-  - '[fxrj] 分享日记_329'
   - '[fxrj] 分享日记_341'
-  - '[fxrj] 分享日记_348'
   - '[fxrj] 分享日记_353'
-  - '[fxrj] 分享日记_358'
   - '[fxrj] 分享日记_367'
   - '[fxrj] 分享日记_381'
   - '[fxrj] 分享日记_383'
-  - '[fxrj] 分享日记_385'
   - '[fxrj] 分享日记_393'
   - '[fxrj] 分享日记_394'
   - '[fxrj] 分享日记_396'
@@ -6444,18 +5132,8 @@ proxy-groups:
   - '[fxrj] 分享日记_439'
   - '[fxrj] 分享日记_443'
   - '[fxrj] 分享日记_454'
-  - '[fxrj] 分享日记_463'
   - '[fxrj] 分享日记_468'
-  - '[fxrj] 分享日记_476'
-  - '[fxrj] 分享日记_486'
-  - '[fxrj] 分享日记_491'
-  - '[fxrj] 分享日记_492'
   - '[fxrj] 分享日记_494'
-  - '[fxrj] 分享日记_495'
-  - '[fxrj] 分享日记_496'
-  - '[fxrj] 分享日记_498'
-  - '[fxrj] 分享日记_499'
-  - '[fxrj] 分享日记_505'
   - '[fxrj] 分享日记_506'
   - '[fxrj] 分享日记_509'
   - '[fxrj] 分享日记_510'
@@ -6471,10 +5149,8 @@ proxy-groups:
   - '[fxrj] 分享日记_520'
   - '[fxrj] 分享日记_522'
   - '[jcnode] 🇯🇵日本JP008 2.42MB/s纯净 TG@jcnode'
-  - '[jcnode] 🇳🇱荷兰NL001 2.16MB/s中性 TG@jcnode'
   - '[jcnode] 🇺🇸美国US005 2.05MB/s中性 TG@jcnode'
   - '[jcnode] 🇷🇴罗马尼亚RO001 1.96MB/s危险 TG@jcnode'
-  - '[jcnode] 🇳🇱荷兰NL002 1.94MB/s中性 TG@jcnode'
   - '[jcnode] 🇳🇱荷兰NL003 1.94MB/s危险 TG@jcnode'
   - '[jcnode] 🇳🇱荷兰NL004 1.93MB/s危险 TG@jcnode'
   - '[jcnode] 🇳🇱荷兰NL005 1.92MB/s危险 TG@jcnode'
@@ -6499,7 +5175,6 @@ proxy-groups:
   - '[jcnode] 🇯🇵日本JP016 1.81MB/s纯净 TG@jcnode'
   - '[jcnode] 🇺🇸美国US040 1.81MB/s危险 TG@jcnode'
   - '[jcnode] 🇺🇸美国US041 1.81MB/s危险 TG@jcnode'
-  - '[jcnode] 🇫🇷法国FR001 1.81MB/s中性 TG@jcnode'
   - '[jcnode] 🇺🇸美国US042 1.81MB/s中性 TG@jcnode'
   - '[jcnode] 🇺🇸美国US043 1.81MB/s危险 TG@jcnode'
   - '[jcnode] 🇺🇸美国US045 1.8MB/s危险 TG@jcnode'
@@ -6577,8 +5252,6 @@ proxy-groups:
   - '[jcnode] 🇵🇱波兰PL001 1.43MB/s中性 TG@jcnode'
   - '[jcnode] 🇺🇸美国US160 1.36MB/s危险 TG@jcnode'
   - '[jcnode] 🇷🇴罗马尼亚RO027 1.36MB/s危险 TG@jcnode'
-  - '[jcnode] 🇫🇷法国FR004 1.33MB/s中性 TG@jcnode'
-  - '[jcnode] 🇳🇱荷兰NL037 1.32MB/s中性 TG@jcnode'
   - '[jcnode] 🇷🇴罗马尼亚RO031 1.3MB/s危险 TG@jcnode'
   - '[jcnode] 🇷🇴罗马尼亚RO032 1.28MB/s危险 TG@jcnode'
   - '[jcnode] 🇳🇱荷兰NL040 1.26MB/s危险 TG@jcnode'
@@ -6590,12 +5263,10 @@ proxy-groups:
   - '[jcnode] 🇳🇱荷兰NL048 0.89MB/s中性 TG@jcnode'
   - '[jcnode] 🇷🇴罗马尼亚RO047 0.63MB/s危险 TG@jcnode'
   - '[jcnode] 🇫🇷法国FR010 0.53MB/s中性 TG@jcnode'
-  - '[jcnode] 🇳🇱荷兰NL053 0.42MB/s中性 TG@jcnode'
   - '[jcnode] 🇹🇼台湾TW001 测速未知 TG@jcnode'
   - '[jcnode] 🇭🇰香港HK004 测速未知纯净 TG@jcnode'
   - '[jcnode] 🇭🇰香港HK005 测速未知纯净 TG@jcnode'
   - '[jcnode] 🇰🇷韩国KR004 测速未知危险 TG@jcnode'
-  - '[jcnode] 🇳🇱荷兰NL055 测速未知中性 TG@jcnode'
   - '[jcnode] 🇵🇱波兰PL003 测速未知中性 TG@jcnode'
   - '[jcnode] 🇺🇸美国US194 测速未知危险 TG@jcnode'
   - '[jcnode] 🇺🇸美国US195 测速未知中性 TG@jcnode'
@@ -6633,6 +5304,7 @@ proxy-groups:
   - '[jcnode] 🇲🇽墨西哥MX003 测速未知中性 TG@jcnode'
   - '[jcnode] 🇷🇴罗马尼亚RO088 测速未知危险 TG@jcnode'
   - '[jcnode] 🇷🇴罗马尼亚RO090 测速未知危险 TG@jcnode'
+  - '[jcnode] 🇺🇸美国US243 测速未知 TG@jcnode'
   - '[jcnode] 🇩🇪德国DE040 测速未知中性 TG@jcnode'
   - '[jcnode] 🇷🇴罗马尼亚RO091 测速未知危险 TG@jcnode'
   - '[jcnode] 🇷🇴罗马尼亚RO094 测速未知危险 TG@jcnode'
@@ -6648,24 +5320,9 @@ proxy-groups:
   - '[xqkxw] 加拿大  YouTube@小青科学网_1'
   - '[xqkxw] 瑞典  YouTube@小青科学网_3'
   - '[xqkxw] 美国  YouTube@小青科学网_30'
-  - '[yudou] 美国(yudou99.com 玉豆分享) (3)'
-  - '[yudou] 美国(yudou99.com 玉豆分享) (5)'
-  - '[yudou] 美国(yudou99.com 玉豆分享) (7)'
-  - '[yudou] 美国(yudou99.com 玉豆分享) (8)'
-  - '[yudou] 美国(yudou99.com 玉豆分享) (9)'
   - '[yudou] 美国(yudou99.com 玉豆分享) (10)'
-  - '[yudou] 美国(yudou99.com 玉豆分享) (11)'
-  - '[yudou] 美国(yudou99.com 玉豆分享) (12)'
-  - '[yudou] 美国(yudou99.com 玉豆分享) (13)'
-  - '[yudou] 美国(yudou99.com 玉豆分享) (15)'
-  - '[yudou] 美国(yudou99.com 玉豆分享) (16)'
-  - '[yudou] 美国(yudou99.com 玉豆分享) (18)'
-  - '[yudou] 美国(yudou99.com 玉豆分享) (20)'
-  - '[yudou] 美国(yudou99.com 玉豆分享) (21)'
   - '[yudou] 新加坡(yudou99.com 玉豆分享)'
-  - '[yudou] 美国(yudou99.com 玉豆分享) (24)'
   - '[yudou] 美国(yudou99.com 玉豆分享) (25)'
-  - '[yudou] 德国(yudou99.com 玉豆分享)'
   - '[yudou] 美国(yudou99.com 玉豆分享) (27)'
   - '[yudou] 美国(yudou99.com 玉豆分享) (29)'
   - '[yudou] 美国(yudou99.com 玉豆分享) (32)'
@@ -6677,5 +5334,6 @@ proxy-groups:
   - '[yudou] 乌克兰(yudou99.com 玉豆分享) (5)'
   - '[yudou] 美国(yudou99.com 玉豆分享) (47)'
   - '[yudou] 英国(yudou99.com 玉豆分享) (3)'
+  - '[yudou] 美国(yudou99.com 玉豆分享) (54)'
 rules:
 - MATCH,节点选择
