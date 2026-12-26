@@ -3544,30 +3544,6 @@ proxies:
     v2ray-http-upgrade: false
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: '[datiya] 🇭🇰 香港2'
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: pXPZwv2ozs6qlhDc_yQ6cQRHnSLEitYW999qyD3-qHM
-    short-id: c6b71ca78e0b8edf
-  server: 191.223.39.246
-  servername: www.17173.com
-  skip-cert-verify: true
-  tfo: false
-  tls: true
-  type: vless
-  udp: true
-  uuid: 6115a219-1b32-4217-bbc3-af026fbac5af
-- name: '[datiya] 🇭🇰 香港'
-  password: dd2f6b2f-2813-4670-8019-dc557bec628e
-  port: 36778
-  server: 177.2.20.83
-  skip-cert-verify: true
-  sni: www.lamer.com
-  type: trojan
-  udp: true
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
   name: '[datiya] 🇸🇬 新加坡'
   network: tcp
   port: 443
@@ -3584,41 +3560,41 @@ proxies:
   uuid: 10bdeec5-e1b6-4a31-9e03-2061b8268317
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: '[datiya] 🇰🇷 韩国'
+  name: '[datiya] 🇯🇵 日本6'
   network: tcp
   port: 443
   reality-opts:
-    public-key: e1beBiMjrdapDLRqDbOpKDFxJNMc6PsK4jCTNlfIOwU
-    short-id: bd4d01addd9e9d51
-  server: 107.149.126.16
+    public-key: L2PXlm7SPJfrbtRYr_AFKBurqhnI3K8HCRa9udBgcxw
+    short-id: 6fe1b8edbe2e29e7
+  server: 172.81.96.29
   servername: www.17173.com
   skip-cert-verify: true
   tfo: false
   tls: true
   type: vless
   udp: true
-  uuid: 239ae7ba-9151-49c4-adc8-db3176cf54c6
+  uuid: bea9bffa-cac4-495a-9e69-ac29a4271b45
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: '[datiya] 🇲🇾 马来西亚'
+  name: '[datiya] 🇭🇰 香港'
   network: tcp
   port: 443
   reality-opts:
-    public-key: v9ps4FHYtHJtJTYOdiNHhtUvllNkLVLKOnGidDvvlh4
-    short-id: 8bf0455972fa9141
-  server: 104.233.251.175
+    public-key: pXPZwv2ozs6qlhDc_yQ6cQRHnSLEitYW999qyD3-qHM
+    short-id: c6b71ca78e0b8edf
+  server: 191.223.39.79
   servername: www.17173.com
   skip-cert-verify: true
   tfo: false
   tls: true
   type: vless
   udp: true
-  uuid: f5c27034-2bb1-4ed4-852f-807376286b78
+  uuid: a406f62a-d043-4660-8ea2-4501462e8032
 - alterId: 0
   cipher: auto
-  name: '[datiya] 🇺🇸 美国4'
-  port: 1270
-  server: 176.116.35.17
+  name: '[datiya] 🇸🇬 新加坡 2'
+  port: 11371
+  server: 91.124.168.6
   servername: xmfhlpy.com
   skip-cert-verify: true
   tls: true
@@ -3626,12 +3602,63 @@ proxies:
   udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - cipher: aes-256-gcm
-  name: '[datiya] 🇺🇸 美国5'
+  name: '[datiya] 🇸🇬 新加坡2'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 216.122.186.45
+  server: 91.124.168.9
   type: ss
   udp: true
+- client-fingerprint: random
+  flow: xtls-rprx-vision
+  name: '[datiya] 🇸🇬 新加坡3'
+  network: tcp
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  server: 91.124.168.7
+  servername: cloudflare.com
+  skip-cert-verify: true
+  tfo: false
+  tls: true
+  type: vless
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+- alterId: 0
+  cipher: auto
+  name: '[datiya] 🇺🇸 美国4'
+  port: 11371
+  server: 188.208.49.15
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- name: '[datiya] 🇺🇸 美国5'
+  password: fa44af33-4a12-4967-838a-23cbf2c1b21f
+  port: 22301
+  server: 38.106.19.247
+  skip-cert-verify: true
+  sni: qwec35.sadmartini.com
+  type: trojan
+  udp: true
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: '[datiya] 🇺🇸 美国6'
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: -qa2Za31RKcgj6UhFXJAycyZlgZv1MTk813TKCajSnU
+    short-id: 757dc37bbfc27a79
+  server: 137.175.6.35
+  servername: www.apple.com
+  skip-cert-verify: true
+  tfo: false
+  tls: true
+  type: vless
+  udp: true
+  uuid: b499719d-ce72-4ffc-afb8-dfef20a971fc
 - alterId: '0'
   cipher: auto
   name: '[fxrj] 分享日记_1'
@@ -17407,6 +17434,27 @@ proxies:
   udp: true
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   xudp: true
+- alterId: '0'
+  cipher: auto
+  name: '[qfzyfx] 青枫资源分享@QFZYFX 🇺🇸US_167|797KB/s|GPT⁺-US|YT-GB|NF-US|D+-US|GM-GB|41%'
+  network: tcp
+  packet-encoding: xudp
+  port: 1270
+  server: 176.116.35.17
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  xudp: true
+- cipher: aes-256-gcm
+  name: '[qfzyfx] 青枫资源分享@QFZYFX 🇺🇸US_168|2.0MB/s|GPT⁺-US|YT-US|NF-US|GM-US|48%'
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 216.122.186.45
+  type: ss
+  udp: true
 - client-fingerprint: random
   encryption: none
   flow: xtls-rprx-vision
@@ -18694,32 +18742,6 @@ proxies:
     path: /asd65265a
 - client-fingerprint: random
   flow: xtls-rprx-vision
-  name: '[xqkxw] 新加坡  YouTube@小青科学网'
-  port: 52014
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  server: 91.124.168.7
-  servername: cloudflare.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: '[xqkxw] 美国  YouTube@小青科学网_109'
-  port: 443
-  reality-opts:
-    public-key: -qa2Za31RKcgj6UhFXJAycyZlgZv1MTk813TKCajSnU
-    short-id: 757dc37bbfc27a79
-  server: 137.175.6.35
-  servername: www.apple.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: b499719d-ce72-4ffc-afb8-dfef20a971fc
-- client-fingerprint: random
-  flow: xtls-rprx-vision
   name: '[xqkxw] 英国  YouTube@小青科学网'
   port: 52014
   reality-opts:
@@ -18895,19 +18917,6 @@ proxies:
   type: vless
   udp: true
   uuid: 3736a333-65ab-4d59-a7c8-6f2023b4c930
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: '[xqkxw] 日本  YouTube@小青科学网_2'
-  port: 443
-  reality-opts:
-    public-key: L2PXlm7SPJfrbtRYr_AFKBurqhnI3K8HCRa9udBgcxw
-    short-id: 6fe1b8edbe2e29e7
-  server: 172.81.96.29
-  servername: www.17173.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: bea9bffa-cac4-495a-9e69-ac29a4271b45
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
   name: '[xqkxw] 波兰  YouTube@小青科学网'
@@ -21613,19 +21622,6 @@ proxies:
 - alterId: 0
   cipher: auto
   client-fingerprint: chrome
-  name: '[yudou] 美国(yudou99.com 玉豆分享) (63)'
-  port: 11371
-  server: 188.208.49.15
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-  sni: xmfhlpy.com
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  client-fingerprint: chrome
   name: '[yudou] 美国(yudou99.com 玉豆分享) (64)'
   port: 1270
   server: 68.67.199.44
@@ -21987,21 +21983,6 @@ proxies:
   type: vless
   udp: true
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: '[zyfxs] 🇭🇰_香港_youtube@资源分享师_04'
-  port: 443
-  reality-opts:
-    public-key: pXPZwv2ozs6qlhDc_yQ6cQRHnSLEitYW999qyD3-qHM
-    short-id: c6b71ca78e0b8edf
-  server: 191.223.39.79
-  servername: www.17173.com
-  skip-cert-verify: false
-  sni: www.17173.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: a406f62a-d043-4660-8ea2-4501462e8032
 - cipher: chacha20-ietf-poly1305
   name: '[zyfxs] 🇸🇬_新加坡_youtube@资源分享师_09'
   password: 7e68e32f-8015-4f37-9082-70e8b0b58043
@@ -22027,18 +22008,6 @@ proxies:
     headers:
       Host: node.139611.xyz
     path: /vless-ws
-- alterId: 0
-  cipher: auto
-  name: '[zyfxs] 🇸🇬_新加坡_youtube@资源分享师_15'
-  port: 11371
-  server: 91.124.168.6
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-  sni: xmfhlpy.com
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
   name: '[zyfxs] 🇸🇬_新加坡_youtube@资源分享师_18'
@@ -22127,15 +22096,6 @@ proxies:
   type: vless
   udp: true
   uuid: ced310d4-b55a-484a-a048-7d5151347c55
-- cipher: aes-256-gcm
-  name: '[zyfxs] 🇸🇬_新加坡_youtube@资源分享师_43'
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 91.124.168.9
-  skip-cert-verify: false
-  tls: false
-  type: ss
-  udp: true
 - alterId: 0
   cipher: auto
   name: '[zyfxs] 🇸🇬_新加坡_youtube@资源分享师_45'
@@ -22964,13 +22924,15 @@ proxy-groups:
   - '[datiya] 🇯🇵 日本2'
   - '[datiya] 🇯🇵 日本5'
   - '[datiya] 🇯🇵 日本'
-  - '[datiya] 🇭🇰 香港2'
-  - '[datiya] 🇭🇰 香港'
   - '[datiya] 🇸🇬 新加坡'
-  - '[datiya] 🇰🇷 韩国'
-  - '[datiya] 🇲🇾 马来西亚'
+  - '[datiya] 🇯🇵 日本6'
+  - '[datiya] 🇭🇰 香港'
+  - '[datiya] 🇸🇬 新加坡 2'
+  - '[datiya] 🇸🇬 新加坡2'
+  - '[datiya] 🇸🇬 新加坡3'
   - '[datiya] 🇺🇸 美国4'
   - '[datiya] 🇺🇸 美国5'
+  - '[datiya] 🇺🇸 美国6'
   - '[fxrj] 分享日记_1'
   - '[fxrj] 分享日记_2'
   - '[fxrj] 分享日记_3'
@@ -24151,6 +24113,8 @@ proxy-groups:
   - '[qfzyfx] 青枫资源分享@QFZYFX 🇺🇸US_165|1.3MB/s|GPT⁺-US|YT-US|NF-US|GM-US|0%'
   - '[qfzyfx] 青枫资源分享@QFZYFX 🇺🇸US_166|1.4MB/s|GPT⁺-US|YT-US|NF-US|GM-US|75%'
   - '[qfzyfx] 青枫资源分享@QFZYFX 🇩🇪DE_39|186KB/s|GPT⁺-DE|YT-IN|NF-AT|GM-IN|67%'
+  - '[qfzyfx] 青枫资源分享@QFZYFX 🇺🇸US_167|797KB/s|GPT⁺-US|YT-GB|NF-US|D+-US|GM-GB|41%'
+  - '[qfzyfx] 青枫资源分享@QFZYFX 🇺🇸US_168|2.0MB/s|GPT⁺-US|YT-US|NF-US|GM-US|48%'
   - '[qfzyfx] 青枫资源分享@QFZYFX 🇳🇱NL_8|468KB/s|GPT⁺-NL|NF-NL|GM-NL|55%'
   - '[qfzyfx] 青枫资源分享@QFZYFX 🇺🇸US_169|359KB/s|GPT⁺-US|YT-US|NF-US|GM-US|0%'
   - '[qfzyfx] 青枫资源分享@QFZYFX 🇺🇸US_170|2.1MB/s|GPT⁺-US|YT-US|NF-US|D+-US|GM-US|83%'
@@ -24221,8 +24185,6 @@ proxy-groups:
   - '[xqkxw] 菲律宾  YouTube@小青科学网'
   - '[xqkxw] 美国  YouTube@小青科学网_300'
   - '[xqkxw] 美国  YouTube@小青科学网_28'
-  - '[xqkxw] 新加坡  YouTube@小青科学网'
-  - '[xqkxw] 美国  YouTube@小青科学网_109'
   - '[xqkxw] 英国  YouTube@小青科学网'
   - '[xqkxw] 新加坡  YouTube@小青科学网_1'
   - '[xqkxw] 美国  YouTube@小青科学网_14'
@@ -24237,7 +24199,6 @@ proxy-groups:
   - '[xqkxw] 美国  YouTube@小青科学网_186'
   - '[xqkxw] 美国  YouTube@小青科学网_190'
   - '[xqkxw] 土耳其  YouTube@小青科学网'
-  - '[xqkxw] 日本  YouTube@小青科学网_2'
   - '[xqkxw] 波兰  YouTube@小青科学网'
   - '[xqkxw] 美国  YouTube@小青科学网_191'
   - '[xqkxw] 美国  YouTube@小青科学网_194'
@@ -24458,7 +24419,6 @@ proxy-groups:
   - '[yudou] 美国(yudou99.com 玉豆分享) (56)'
   - '[yudou] 美国(yudou99.com 玉豆分享) (57)'
   - '[yudou] 德国(yudou99.com 玉豆分享) (2)'
-  - '[yudou] 美国(yudou99.com 玉豆分享) (63)'
   - '[yudou] 美国(yudou99.com 玉豆分享) (64)'
   - '[yudou] 美国(yudou99.com 玉豆分享) (65)'
   - '[yudou] 德国(yudou99.com 玉豆分享) (3)'
@@ -24487,10 +24447,8 @@ proxy-groups:
   - '[yudou] 俄罗斯(yudou99.com 玉豆分享) (4)'
   - '[zyfxs] 🇸🇪_瑞典_youtube@资源分享师_01'
   - '[zyfxs] 🇺🇸_美国_youtube@资源分享师_02'
-  - '[zyfxs] 🇭🇰_香港_youtube@资源分享师_04'
   - '[zyfxs] 🇸🇬_新加坡_youtube@资源分享师_09'
   - '[zyfxs] youtube@资源分享师_13'
-  - '[zyfxs] 🇸🇬_新加坡_youtube@资源分享师_15'
   - '[zyfxs] 🇸🇬_新加坡_youtube@资源分享师_18'
   - '[zyfxs] 🇧🇷_巴西_youtube@资源分享师_20'
   - '[zyfxs] 🇧🇷_巴西_youtube@资源分享师_26'
@@ -24498,7 +24456,6 @@ proxy-groups:
   - '[zyfxs] 🇧🇷_巴西_youtube@资源分享师_33'
   - '[zyfxs] 🇧🇷_巴西_youtube@资源分享师_39'
   - '[zyfxs] 🇸🇬_新加坡_youtube@资源分享师_42'
-  - '[zyfxs] 🇸🇬_新加坡_youtube@资源分享师_43'
   - '[zyfxs] 🇸🇬_新加坡_youtube@资源分享师_45'
   - '[zyfxs] 🇩🇪_德国_youtube@资源分享师_51'
   - '[zyfxs] 🇸🇬_新加坡_youtube@资源分享师_52'
