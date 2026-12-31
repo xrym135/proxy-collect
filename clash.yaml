@@ -3355,26 +3355,6 @@ proxies:
   type: hysteria
   up: '11'
 - client-fingerprint: chrome
-  name: '[datiya] 🇯🇵 日本3'
-  network: ws
-  port: 443
-  reality-opts:
-    public-key: k0o_QkU2gSE5m1a6tWbkkZ-Z28GTj30UHW8cHWCulzU
-    short-id: db1a5f5e
-  server: 139.162.91.182
-  servername: itunes.apple.com
-  skip-cert-verify: true
-  tfo: false
-  tls: true
-  type: vless
-  udp: true
-  uuid: b4ec7f6b-b41e-4018-9f76-19204e138db9
-  ws-opts:
-    headers:
-      Host: itunes.apple.com
-    path: /ws
-    v2ray-http-upgrade: false
-- client-fingerprint: chrome
   name: '[datiya] 🇺🇸 美国'
   network: ws
   port: 443
@@ -3394,30 +3374,6 @@ proxies:
       Host: itunes.apple.com
     path: /ws
     v2ray-http-upgrade: false
-- name: '[datiya] 🇺🇸 美国5'
-  password: fa44af33-4a12-4967-838a-23cbf2c1b21f
-  port: 22301
-  server: 38.106.19.247
-  skip-cert-verify: true
-  sni: qwec35.sadmartini.com
-  type: trojan
-  udp: true
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: '[datiya] 🇩🇪 德国2'
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: 5i36yRZcBsvvqZgslhSdChRsbW-SVxwA4UEC-_5eKDc
-    short-id: ed01ae834922b965
-  server: 47.254.173.61
-  servername: www.ubuntu.com
-  skip-cert-verify: true
-  tfo: false
-  tls: true
-  type: vless
-  udp: true
-  uuid: 47ac34ba-cbf3-42c0-8c36-8d43bab5df6a
 - client-fingerprint: chrome
   name: '[datiya] 🇺🇸 美国3'
   network: ws
@@ -3439,204 +3395,6 @@ proxies:
     path: /ws
     v2ray-http-upgrade: false
 - client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: '[datiya] 🇨🇦 加拿大'
-  network: tcp
-  port: 34038
-  server: prem-n1.go-cdn.dev
-  servername: prem.pythoncdn.com
-  skip-cert-verify: true
-  tfo: false
-  tls: true
-  type: vless
-  udp: true
-  uuid: E236E279-7C1B-4A20-9AD6-DA0E067D0122
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: '[datiya] 🇺🇸 美国1'
-  network: tcp
-  port: 34038
-  server: prem-n1.go-cdn.dev
-  servername: prem.pythoncdn.com
-  skip-cert-verify: true
-  tfo: false
-  tls: true
-  type: vless
-  udp: true
-  uuid: E236E279-7C1B-4A20-9AD6-DA0E067D0391
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: '[datiya] 🇯🇵 日本2'
-  network: tcp
-  port: 34038
-  server: prem-n1.go-cdn.dev
-  servername: prem.pythoncdn.com
-  skip-cert-verify: true
-  tfo: false
-  tls: true
-  type: vless
-  udp: true
-  uuid: E236E279-7C1B-4A20-9AD6-DA0E067D0491
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: '[datiya] 🇭🇰 香港2'
-  network: tcp
-  port: 34038
-  server: prem-n1.go-cdn.dev
-  servername: prem.pythoncdn.com
-  skip-cert-verify: true
-  tfo: false
-  tls: true
-  type: vless
-  udp: true
-  uuid: E236E279-7C1B-4A20-9AD6-DA0E067D0495
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: '[datiya] 🇯🇵 日本1'
-  network: tcp
-  port: 34038
-  server: prem-n1.go-cdn.dev
-  servername: prem.pythoncdn.com
-  skip-cert-verify: true
-  tfo: false
-  tls: true
-  type: vless
-  udp: true
-  uuid: E236E279-7C1B-4A20-9AD6-DA0E067D0586
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: '[datiya] 🇹🇼 台湾'
-  network: tcp
-  port: 34038
-  server: prem-n1.go-cdn.dev
-  servername: prem.pythoncdn.com
-  skip-cert-verify: true
-  tfo: false
-  tls: true
-  type: vless
-  udp: true
-  uuid: E236E279-7C1B-4A20-9AD6-DA0E067D0556
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: '[datiya] 🇷🇺 俄罗斯'
-  network: tcp
-  port: 34038
-  server: prem-n1.go-cdn.dev
-  servername: prem.pythoncdn.com
-  skip-cert-verify: true
-  tfo: false
-  tls: true
-  type: vless
-  udp: true
-  uuid: E236E279-7C1B-4A20-9AD6-DA0E067D0223
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: '[datiya] 🇸🇬 新加坡'
-  network: tcp
-  port: 34038
-  server: prem-n1.go-cdn.dev
-  servername: prem.pythoncdn.com
-  skip-cert-verify: true
-  tfo: false
-  tls: true
-  type: vless
-  udp: true
-  uuid: E236E279-7C1B-4A20-9AD6-DA0E067D0082
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: '[datiya] 🇻🇳 越南'
-  network: tcp
-  port: 34038
-  server: prem-n1.go-cdn.dev
-  servername: prem.pythoncdn.com
-  skip-cert-verify: true
-  tfo: false
-  tls: true
-  type: vless
-  udp: true
-  uuid: E236E279-7C1B-4A20-9AD6-DA0E067D0616
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: '[datiya] 🇭🇰 香港'
-  network: tcp
-  port: 34038
-  server: prem-n1.go-cdn.dev
-  servername: prem.pythoncdn.com
-  skip-cert-verify: true
-  tfo: false
-  tls: true
-  type: vless
-  udp: true
-  uuid: E236E279-7C1B-4A20-9AD6-DA0E067D0282
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: '[datiya] 🇬🇧 英国'
-  network: tcp
-  port: 34038
-  server: prem-n1.go-cdn.dev
-  servername: prem.pythoncdn.com
-  skip-cert-verify: true
-  tfo: false
-  tls: true
-  type: vless
-  udp: true
-  uuid: E236E279-7C1B-4A20-9AD6-DA0E067D0566
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: '[datiya] 🇫🇷 法国'
-  network: tcp
-  port: 34038
-  server: prem-n1.go-cdn.dev
-  servername: prem.pythoncdn.com
-  skip-cert-verify: true
-  tfo: false
-  tls: true
-  type: vless
-  udp: true
-  uuid: E236E279-7C1B-4A20-9AD6-DA0E067D0289
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: '[datiya] 🇩🇪 德国'
-  network: tcp
-  port: 34038
-  server: prem-n1.go-cdn.dev
-  servername: prem.pythoncdn.com
-  skip-cert-verify: true
-  tfo: false
-  tls: true
-  type: vless
-  udp: true
-  uuid: E236E279-7C1B-4A20-9AD6-DA0E067D0633
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: '[datiya] 🇰🇷 韩国'
-  network: tcp
-  port: 34038
-  server: prem-n1.go-cdn.dev
-  servername: prem.pythoncdn.com
-  skip-cert-verify: true
-  tfo: false
-  tls: true
-  type: vless
-  udp: true
-  uuid: E236E279-7C1B-4A20-9AD6-DA0E067D0592
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: '[datiya] 🇭🇰 香港3'
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: pXPZwv2ozs6qlhDc_yQ6cQRHnSLEitYW999qyD3-qHM
-    short-id: c6b71ca78e0b8edf
-  server: 191.223.39.187
-  servername: www.17173.com
-  skip-cert-verify: true
-  tfo: false
-  tls: true
-  type: vless
-  udp: true
-  uuid: afad8e36-5e33-4bc3-85c9-ae5d56d38fb7
-- client-fingerprint: chrome
   name: '[datiya] 🇯🇵 日本4'
   network: ws
   port: 443
@@ -3657,40 +3415,241 @@ proxies:
     path: /ws
     v2ray-http-upgrade: false
 - client-fingerprint: chrome
-  flow: xtls-rprx-vision
+  name: '[datiya] 🇯🇵 日本'
+  network: ws
+  port: 443
+  reality-opts:
+    public-key: T2AKMLLTuRYbJaUIpWOY3DXxUAZlHFttUtmtce_jdz4
+    short-id: debe61d6
+  server: 45.76.207.73
+  servername: itunes.apple.com
+  skip-cert-verify: true
+  tfo: false
+  tls: true
+  type: vless
+  udp: true
+  uuid: 3783733f-8317-4d34-bee1-c600ce1033e5
+  ws-opts:
+    headers:
+      Host: itunes.apple.com
+    path: /ws
+    v2ray-http-upgrade: false
+- client-fingerprint: chrome
+  name: '[datiya] 🇯🇵 日本1'
+  network: ws
+  port: 443
+  reality-opts:
+    public-key: GUZMbNjLmGwdtMOqcPguwv5ccpd-dHnEcvGFCmxjP1A
+    short-id: 9dde1fdb
+  server: 45.76.100.165
+  servername: itunes.apple.com
+  skip-cert-verify: true
+  tfo: false
+  tls: true
+  type: vless
+  udp: true
+  uuid: 53427844-5ef5-4030-abbf-ec359c61e81d
+  ws-opts:
+    headers:
+      Host: itunes.apple.com
+    path: /ws
+    v2ray-http-upgrade: false
+- client-fingerprint: chrome
+  name: '[datiya] 🇯🇵 日本2'
+  network: ws
+  port: 443
+  reality-opts:
+    public-key: k0o_QkU2gSE5m1a6tWbkkZ-Z28GTj30UHW8cHWCulzU
+    short-id: db1a5f5e
+  server: 139.162.91.182
+  servername: itunes.apple.com
+  skip-cert-verify: true
+  tfo: false
+  tls: true
+  type: vless
+  udp: true
+  uuid: b4ec7f6b-b41e-4018-9f76-19204e138db9
+  ws-opts:
+    headers:
+      Host: itunes.apple.com
+    path: /ws
+    v2ray-http-upgrade: false
+- client-fingerprint: chrome
+  name: '[datiya] 🇯🇵 日本3'
+  network: ws
+  port: 443
+  reality-opts:
+    public-key: n9FxdAN2dj1T8ClBd79XEraxi_i9_KJuP-c89IAfujY
+    short-id: d41fc650
+  server: 139.162.90.40
+  servername: itunes.apple.com
+  skip-cert-verify: true
+  tfo: false
+  tls: true
+  type: vless
+  udp: true
+  uuid: 11e7d5a9-f018-45e7-8596-40310de58605
+  ws-opts:
+    headers:
+      Host: itunes.apple.com
+    path: /ws
+    v2ray-http-upgrade: false
+- client-fingerprint: chrome
   name: '[datiya] 🇯🇵 日本5'
+  network: ws
+  port: 443
+  reality-opts:
+    public-key: ywZYALW85Ptx3MYoTUlwzJgClBnr4T-HyQfFpO-qmHU
+    short-id: 02c57647
+  server: 139.162.116.131
+  servername: itunes.apple.com
+  skip-cert-verify: true
+  tfo: false
+  tls: true
+  type: vless
+  udp: true
+  uuid: 97fd035c-1158-47f4-bc36-3f90f4e907fd
+  ws-opts:
+    headers:
+      Host: itunes.apple.com
+    path: /ws
+    v2ray-http-upgrade: false
+- cipher: chacha20-ietf-poly1305
+  name: '[datiya] 🇩🇪 德国'
+  password: gAw6IR1oWX52SIqv3kQJPl3pOWcBI-Z20F3YpXYsADo
+  port: 443
+  server: a-3f5364904830.cuivert.ir
+  type: ss
+  udp: true
+- client-fingerprint: chrome
+  name: '[datiya] 🇺🇸 美国1'
+  network: ws
+  port: 443
+  reality-opts:
+    public-key: sFwTyRmivLEnFqKEqqmyP_tYCvPF86g1NEjTiVZFyQg
+    short-id: d9624900
+  server: 172.235.58.87
+  servername: itunes.apple.com
+  skip-cert-verify: true
+  tfo: false
+  tls: true
+  type: vless
+  udp: true
+  uuid: 6df7893d-5ea1-4f88-80ef-d95c7e19f319
+  ws-opts:
+    headers:
+      Host: itunes.apple.com
+    path: /ws
+    v2ray-http-upgrade: false
+- name: '[datiya] 🇩🇪 德国2'
+  network: tcp
+  port: 2080
+  server: 2a01:4f8:1c1b:1635::1
+  skip-cert-verify: true
+  tfo: false
+  tls: false
+  type: vless
+  udp: true
+  uuid: e2532983-7b0e-4210-d4a3-0c1984648fec
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: '[datiya] 🇭🇰 香港'
   network: tcp
   port: 443
   reality-opts:
-    public-key: bV_aPGlygkKzS8pTeDnO5wMSKYyPPwMD-2onTzzFj2Y
-    short-id: 8cba9f8699227340
-  server: 107.148.1.50
+    public-key: pXPZwv2ozs6qlhDc_yQ6cQRHnSLEitYW999qyD3-qHM
+    short-id: c6b71ca78e0b8edf
+  server: 191.223.39.187
   servername: www.17173.com
   skip-cert-verify: true
   tfo: false
   tls: true
   type: vless
   udp: true
-  uuid: dd9e8ec4-fa5e-426e-99e9-ee3f873cb2cc
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
+  uuid: f64f5c6c-33bc-4009-b6de-981407bc2289
+- client-fingerprint: firefox
+  name: '[datiya] 🇭🇰 香港2'
+  network: ws
+  port: 443
+  server: 104.17.182.135
+  servername: firefly04.pages.dev
+  skip-cert-verify: true
+  tfo: false
+  tls: true
+  type: vless
+  udp: true
+  uuid: 3ff2178b-ac5f-481c-b579-4552afc79399
+  ws-opts:
+    headers:
+      Host: firefly04.pages.dev
+    path: /FireflyIsTrue
+    v2ray-http-upgrade: false
+- client-fingerprint: firefox
   name: '[datiya] 🇰🇷 韩国2'
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: e1beBiMjrdapDLRqDbOpKDFxJNMc6PsK4jCTNlfIOwU
-    short-id: bd4d01addd9e9d51
-  server: 107.149.126.51
-  servername: www.17173.com
+  network: ws
+  port: 37020
+  server: 124.57.36.207
+  servername: firefly-free-nodes.pages.dev
   skip-cert-verify: true
   tfo: false
   tls: true
   type: vless
   udp: true
-  uuid: cd5bb976-aef8-4bf5-8561-53c5fb7ab6c5
+  uuid: d9863405-25e6-4359-8fe4-2d7856c3fb1c
+  ws-opts:
+    headers:
+      Host: firefly-free-nodes.pages.dev
+    path: /
+    v2ray-http-upgrade: false
+- client-fingerprint: firefox
+  name: '[datiya] 🇰🇷 韩国'
+  network: ws
+  port: 58337
+  server: 152.67.211.114
+  servername: firefly-free-nodes-91k.pages.dev
+  skip-cert-verify: true
+  tfo: false
+  tls: true
+  type: vless
+  udp: true
+  uuid: 92ab1244-9730-48d4-a899-2eb0619bd04f
+  ws-opts:
+    headers:
+      Host: firefly-free-nodes-91k.pages.dev
+    path: /
+    v2ray-http-upgrade: false
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: '[datiya] 🇸🇬 新加坡2'
+  name: '[datiya] 🇹🇼 台湾'
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: k-AA9X2MUfS1okFJce-5Cxv8FR3Jg0WwCpM8rs8Ul1M
+    short-id: 664f6c2dcbea3b3d
+  server: 104.192.82.52
+  servername: www.apple.com
+  skip-cert-verify: true
+  tfo: false
+  tls: true
+  type: vless
+  udp: true
+  uuid: 2cccbfc5-d9d6-42e9-9174-ed8854bef1be
+- name: '[datiya] 🇹🇼 台湾2'
+  network: ws
+  password: a8a9664f-4d98-49bd-8c61-be1d2af257e1
+  port: 443
+  server: zephyr-tw1.bpca2026.top
+  skip-cert-verify: true
+  sni: zephyr-tw1.bpca2026.top
+  type: trojan
+  udp: true
+  ws-opts:
+    headers:
+      Host: zephyr-tw1.bpca2026.top
+    path: /images
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: '[datiya] 🇸🇬 新加坡'
   network: tcp
   port: 443
   reality-opts:
@@ -3703,51 +3662,40 @@ proxies:
   tls: true
   type: vless
   udp: true
-  uuid: ecf94f91-d273-44d6-aa61-b57b67668141
-- name: '[datiya] 🇸🇬 新加坡3'
-  network: ws
-  port: 20499
-  server: 129.150.32.12
-  skip-cert-verify: true
-  tfo: false
-  tls: false
-  type: vless
-  udp: true
-  uuid: 6e1af121-e1a6-4970-8c03-541c89b02d95
-  ws-opts:
-    headers:
-      Host: 129.150.32.12
-    path: /
-    v2ray-http-upgrade: false
-- name: '[datiya] 🇹🇼 台湾2'
-  network: ws
-  password: 9efd3f19-c7cb-4fa9-8d66-0598043597dc
-  port: 443
-  server: zhilegelian444.bpca2026.top
-  skip-cert-verify: true
-  sni: zhilegelian444.bpca2026.top
-  type: trojan
-  udp: true
-  ws-opts:
-    headers:
-      Host: zhilegelian444.bpca2026.top
-    path: /images
+  uuid: 8f296f33-0652-42ac-aaa3-a44966f3b782
 - client-fingerprint: firefox
-  name: '[datiya] 🇺🇸 美国4'
+  name: '[datiya] 🇺🇸 美国5'
   network: ws
   port: 443
-  server: 151.101.1.242
-  servername: anecdotal-part.video-streams.org
+  server: 47.77.185.194
+  servername: firefly-free-nodes-91k.pages.dev
   skip-cert-verify: true
   tfo: false
   tls: true
   type: vless
   udp: true
-  uuid: d2285863-72f2-4ba5-8046-21f5066877ab
+  uuid: 92ab1244-9730-48d4-a899-2eb0619bd04f
   ws-opts:
     headers:
-      Host: anecdotal-part.video-streams.org
-    path: /ws
+      Host: firefly-free-nodes-91k.pages.dev
+    path: /
+    v2ray-http-upgrade: false
+- client-fingerprint: firefox
+  name: '[datiya] 🇯🇵 日本6'
+  network: ws
+  port: 15039
+  server: 152.69.201.51
+  servername: firefly-free-nodes.pages.dev
+  skip-cert-verify: true
+  tfo: false
+  tls: true
+  type: vless
+  udp: true
+  uuid: d9863405-25e6-4359-8fe4-2d7856c3fb1c
+  ws-opts:
+    headers:
+      Host: firefly-free-nodes.pages.dev
+    path: /
     v2ray-http-upgrade: false
 - alterId: 0
   cipher: auto
@@ -6920,6 +6868,16 @@ proxies:
   type: vless
   udp: true
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+- name: '[fxrj] 分享日记_296'
+  network: ws
+  port: 20499
+  server: 129.150.32.12
+  servername: 129.150.32.12
+  tls: false
+  type: vless
+  uuid: 6e1af121-e1a6-4970-8c03-541c89b02d95
+  ws-opts:
+    path: /
 - name: '[fxrj] 分享日记_297'
   network: ws
   port: 45119
@@ -14219,13 +14177,6 @@ proxies:
   type: http
   udp: true
   username: ''
-- cipher: chacha20-ietf-poly1305
-  name: '[qfzyfx] 青枫资源分享@QFZYFX 🇳🇱NL_7|162KB/s|GPT⁺-NL|YT-US|NF-DE|D+-NL|0%'
-  password: gAw6IR1oWX52SIqv3kQJPl3pOWcBI-Z20F3YpXYsADo
-  port: 443
-  server: a-3f5364904830.cuivert.ir
-  type: ss
-  udp: true
 - alterId: '0'
   cipher: auto
   name: '[qfzyfx] 青枫资源分享@QFZYFX 🇮🇹IT_2|195KB/s|GPT⁺-IT|YT-US|NF-IT|0%'
@@ -15130,16 +15081,6 @@ proxies:
   server: 3.75.222.203
   type: ss
   udp: true
-- encryption: none
-  name: '[qfzyfx] 青枫资源分享@QFZYFX 🇩🇪DE_24|138KB/s|GPT⁺-DE|YT-US|NF-DE|100%'
-  network: tcp
-  packet-encoding: xudp
-  port: 2080
-  server: 2a01:4f8:1c1b:1635::1
-  type: vless
-  udp: true
-  uuid: e2532983-7b0e-4210-d4a3-0c1984648fec
-  xudp: true
 - client-fingerprint: chrome
   encryption: none
   name: '[qfzyfx] 青枫资源分享@QFZYFX 🇯🇵JP_35|219KB/s|GPT⁺-JP|YT-JP|NF-JP|D+-JP|GM-JP|6%'
@@ -20544,33 +20485,26 @@ proxy-groups:
   - '[cfmeme] 🇺🇸_US_美国_IPV4 (17)'
   - '[cfmeme] 🇺🇸_US_美国_IPV4 (18)'
   - '[cfmeme] 🇺🇸_US_美国_IPV4 (19)'
-  - '[datiya] 🇯🇵 日本3'
   - '[datiya] 🇺🇸 美国'
-  - '[datiya] 🇺🇸 美国5'
-  - '[datiya] 🇩🇪 德国2'
   - '[datiya] 🇺🇸 美国3'
-  - '[datiya] 🇨🇦 加拿大'
-  - '[datiya] 🇺🇸 美国1'
-  - '[datiya] 🇯🇵 日本2'
-  - '[datiya] 🇭🇰 香港2'
-  - '[datiya] 🇯🇵 日本1'
-  - '[datiya] 🇹🇼 台湾'
-  - '[datiya] 🇷🇺 俄罗斯'
-  - '[datiya] 🇸🇬 新加坡'
-  - '[datiya] 🇻🇳 越南'
-  - '[datiya] 🇭🇰 香港'
-  - '[datiya] 🇬🇧 英国'
-  - '[datiya] 🇫🇷 法国'
-  - '[datiya] 🇩🇪 德国'
-  - '[datiya] 🇰🇷 韩国'
-  - '[datiya] 🇭🇰 香港3'
   - '[datiya] 🇯🇵 日本4'
+  - '[datiya] 🇯🇵 日本'
+  - '[datiya] 🇯🇵 日本1'
+  - '[datiya] 🇯🇵 日本2'
+  - '[datiya] 🇯🇵 日本3'
   - '[datiya] 🇯🇵 日本5'
+  - '[datiya] 🇩🇪 德国'
+  - '[datiya] 🇺🇸 美国1'
+  - '[datiya] 🇩🇪 德国2'
+  - '[datiya] 🇭🇰 香港'
+  - '[datiya] 🇭🇰 香港2'
   - '[datiya] 🇰🇷 韩国2'
-  - '[datiya] 🇸🇬 新加坡2'
-  - '[datiya] 🇸🇬 新加坡3'
+  - '[datiya] 🇰🇷 韩国'
+  - '[datiya] 🇹🇼 台湾'
   - '[datiya] 🇹🇼 台湾2'
-  - '[datiya] 🇺🇸 美国4'
+  - '[datiya] 🇸🇬 新加坡'
+  - '[datiya] 🇺🇸 美国5'
+  - '[datiya] 🇯🇵 日本6'
   - '[fxrj] 分享日记_1'
   - '[fxrj] 分享日记_2'
   - '[fxrj] 分享日记_3'
@@ -20853,6 +20787,7 @@ proxy-groups:
   - '[fxrj] 分享日记_293'
   - '[fxrj] 分享日记_294'
   - '[fxrj] 分享日记_295'
+  - '[fxrj] 分享日记_296'
   - '[fxrj] 分享日记_297'
   - '[fxrj] 分享日记_298'
   - '[fxrj] 分享日记_300'
@@ -21478,7 +21413,6 @@ proxy-groups:
   - '[qfzyfx] 青枫资源分享@QFZYFX 🇯🇵JP_23|534KB/s|GPT-JP|YT-JP|NF-JP|D+-JP|GM-JP|6%'
   - '[qfzyfx] 青枫资源分享@QFZYFX 🇵🇭PH_1|175KB/s|GPT⁺-PH|YT-US|NF-HK|D+-PH|GM-US|0%'
   - '[qfzyfx] 青枫资源分享@QFZYFX 🇸🇬SG_28|674KB/s|GPT⁺-SG|YT-SG|NF-SG|D+-SG|GM-SG|0%'
-  - '[qfzyfx] 青枫资源分享@QFZYFX 🇳🇱NL_7|162KB/s|GPT⁺-NL|YT-US|NF-DE|D+-NL|0%'
   - '[qfzyfx] 青枫资源分享@QFZYFX 🇮🇹IT_2|195KB/s|GPT⁺-IT|YT-US|NF-IT|0%'
   - '[qfzyfx] 青枫资源分享@QFZYFX 🇫🇮FI_1|317KB/s|GPT⁺-FI|YT-US|NF-PL|8%'
   - '[qfzyfx] 青枫资源分享@QFZYFX 🇺🇸US_27|190KB/s|GPT⁺-US|YT-US|NF-US|GM-US|57%'
@@ -21548,7 +21482,6 @@ proxy-groups:
   - '[qfzyfx] 青枫资源分享@QFZYFX 🇩🇪DE_21|338KB/s|GPT⁺-DE|YT-DE|NF-DE|8%'
   - '[qfzyfx] 青枫资源分享@QFZYFX 🇩🇪DE_22|511KB/s|GPT⁺-DE|YT-DE|NF-DE|6%'
   - '[qfzyfx] 青枫资源分享@QFZYFX 🇩🇪DE_23|468KB/s|GPT⁺-DE|YT-US|NF-HU|27%'
-  - '[qfzyfx] 青枫资源分享@QFZYFX 🇩🇪DE_24|138KB/s|GPT⁺-DE|YT-US|NF-DE|100%'
   - '[qfzyfx] 青枫资源分享@QFZYFX 🇯🇵JP_35|219KB/s|GPT⁺-JP|YT-JP|NF-JP|D+-JP|GM-JP|6%'
   - '[qfzyfx] 青枫资源分享@QFZYFX 🇯🇵JP_36|180KB/s|GPT⁺-JP|YT-JP|NF-JP|D+-JP|GM-JP|6%'
   - '[qfzyfx] 青枫资源分享@QFZYFX 🇯🇵JP_37|468KB/s|GPT⁺-JP|YT-JP|NF-JP|D+-JP|GM-JP|6%'
