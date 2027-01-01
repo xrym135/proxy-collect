@@ -19405,806 +19405,800 @@ proxies:
     headers:
       Host: shazam.wbciran.com
     path: /usiHjIz
-- cipher: chacha20-ietf-poly1305
-  name: '[zyfxs] 🇭🇰_香港_youtube@资源分享师_01'
-  password: '428873705822'
-  port: 30341
-  server: 34.150.88.71
+- cipher: 2022-blake3-chacha20-poly1305
+  name: '[zyfxs] 🇬🇧_英国_youtube@资源分享师_08'
+  password: Cg2Dw4OhdBZhqbeO9ZTA3g/Gk/AvsrYZGhAJeGnQIx4=
+  port: 443
+  server: 18.171.185.102
   skip-cert-verify: false
   tls: false
   type: ss
   udp: true
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: '[zyfxs] 🇯🇵_日本_youtube@资源分享师_02'
-  port: 443
-  reality-opts:
-    public-key: bV_aPGlygkKzS8pTeDnO5wMSKYyPPwMD-2onTzzFj2Y
-    short-id: 8cba9f8699227340
-  server: 107.148.1.50
-  servername: www.17173.com
-  skip-cert-verify: false
-  sni: www.17173.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: d9ea0c5c-87d9-4975-84de-fd999eacd4c3
-- alterId: 0
-  cipher: auto
-  name: '[zyfxs] 🇯🇵_日本_youtube@资源分享师_03'
-  network: ws
-  port: 80
-  server: 8.211.163.140
-  servername: realname.chinatelecomhk.com
-  skip-cert-verify: false
-  sni: realname.chinatelecomhk.com
-  tls: false
-  type: vmess
-  udp: true
-  uuid: f0d3987f-84f5-417d-95ad-2a2f3df2a00c
-  ws-opts:
-    headers:
-      Host: realname.chinatelecomhk.com
-    path: /spn.html
-- cipher: chacha20-ietf-poly1305
-  name: '[zyfxs] 🇹🇼_台湾_youtube@资源分享师_04'
-  password: '428873705822'
-  port: 30341
-  server: 35.221.149.53
-  skip-cert-verify: false
-  tls: false
-  type: ss
-  udp: true
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: '[zyfxs] 🇺🇸_美国_youtube@资源分享师_05'
-  port: 443
-  reality-opts:
-    public-key: k-AA9X2MUfS1okFJce-5Cxv8FR3Jg0WwCpM8rs8Ul1M
-    short-id: 664f6c2dcbea3b3d
-  server: 104.192.82.52
-  servername: www.apple.com
-  skip-cert-verify: false
-  sni: www.apple.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: f7a7f0a5-b321-4572-9e76-12d733d294fc
-- cipher: aes-256-gcm
-  name: '[zyfxs] 🇯🇵_日本_youtube@资源分享师_06'
-  password: '123456'
-  port: 5555
-  server: 8.216.7.48
-  skip-cert-verify: false
-  tls: false
-  type: ss
-  udp: true
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: '[zyfxs] 🇸🇬_新加坡_youtube@资源分享师_08'
-  port: 443
-  reality-opts:
-    public-key: 8-mXzYkKz20Ky5o_BWYYvFDBiFn6jPgG37dJ9A8c51g
-    short-id: d775f62d2182fd20
-  server: 107.149.188.208
-  servername: www.17173.com
-  skip-cert-verify: false
-  sni: www.17173.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: cd5bb976-aef8-4bf5-8561-53c5fb7ab6c5
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: '[zyfxs] 🇸🇬_新加坡_youtube@资源分享师_09'
-  port: 443
-  reality-opts:
-    public-key: 8-mXzYkKz20Ky5o_BWYYvFDBiFn6jPgG37dJ9A8c51g
-    short-id: d775f62d2182fd20
-  server: 107.149.188.208
-  servername: www.17173.com
-  skip-cert-verify: false
-  sni: www.17173.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 176717a3-604f-4ff4-85f6-f01c6a6442b1
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: '[zyfxs] 🇰🇷_韩国_youtube@资源分享师_10'
-  port: 443
-  reality-opts:
-    public-key: e1beBiMjrdapDLRqDbOpKDFxJNMc6PsK4jCTNlfIOwU
-    short-id: bd4d01addd9e9d51
-  server: 107.149.126.51
-  servername: www.17173.com
-  skip-cert-verify: false
-  sni: www.17173.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 1b1f21d8-33ec-45c5-8337-d17fc2803ed8
-- alterId: 0
-  cipher: auto
-  name: '[zyfxs] 🇺🇸_美国_youtube@资源分享师_11'
-  network: ws
-  port: 8080
-  server: 107.149.185.250
-  skip-cert-verify: false
-  tls: false
-  type: vmess
-  udp: true
-  uuid: 65a370e8-0b7b-484d-8a46-a81288eed513
-  ws-opts:
-    path: /vmess
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: '[zyfxs] 🇭🇰_香港_youtube@资源分享师_14'
-  port: 443
-  reality-opts:
-    public-key: pXPZwv2ozs6qlhDc_yQ6cQRHnSLEitYW999qyD3-qHM
-    short-id: c6b71ca78e0b8edf
-  server: 191.223.39.187
-  servername: www.17173.com
-  skip-cert-verify: false
-  sni: www.17173.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 940fe5ca-aabe-476b-8670-1eb50ceb325e
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: '[zyfxs] 🇰🇷_韩国_youtube@资源分享师_16'
-  port: 443
-  reality-opts:
-    public-key: e1beBiMjrdapDLRqDbOpKDFxJNMc6PsK4jCTNlfIOwU
-    short-id: bd4d01addd9e9d51
-  server: 107.149.126.51
-  servername: www.17173.com
-  skip-cert-verify: false
-  sni: www.17173.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: e13ff430-227d-4a6b-b890-20a0851699b9
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: '[zyfxs] 🇭🇰_香港_youtube@资源分享师_17'
-  port: 443
-  reality-opts:
-    public-key: pXPZwv2ozs6qlhDc_yQ6cQRHnSLEitYW999qyD3-qHM
-    short-id: c6b71ca78e0b8edf
-  server: 191.223.39.187
-  servername: www.17173.com
-  skip-cert-verify: false
-  sni: www.17173.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: dcb2afb4-fae5-4dd9-85bc-121308a2cf9f
-- cipher: chacha20-ietf-poly1305
-  name: '[zyfxs] 🇺🇸_美国_youtube@资源分享师_18'
-  password: '428873705822'
-  port: 30341
-  server: 50.116.9.24
-  skip-cert-verify: false
-  tls: false
-  type: ss
-  udp: true
-- client-fingerprint: chrome
-  name: '[zyfxs] youtube@资源分享师_19'
-  network: ws
-  port: 443
-  server: 190.93.244.121
-  servername: s4.subs.ccwu.cc
-  skip-cert-verify: false
-  sni: s4.subs.ccwu.cc
-  tls: true
-  type: vless
-  udp: true
-  uuid: 448315de-a8f9-40f1-af49-d62237101c32
-  ws-opts:
-    headers:
-      Host: s4.subs.ccwu.cc
-    path: /
-- client-fingerprint: chrome
-  name: '[zyfxs] youtube@资源分享师_20'
-  network: ws
-  port: 443
-  server: 190.93.245.102
-  servername: s4.subs.ccwu.cc
-  skip-cert-verify: false
-  sni: s4.subs.ccwu.cc
-  tls: true
-  type: vless
-  udp: true
-  uuid: 448315de-a8f9-40f1-af49-d62237101c32
-  ws-opts:
-    headers:
-      Host: s4.subs.ccwu.cc
-    path: /
-- alterId: 0
-  cipher: auto
-  name: '[zyfxs] 🇩🇪_德国_youtube@资源分享师_24'
-  port: 443
-  server: 188.40.20.154
-  skip-cert-verify: false
-  tls: false
-  type: vmess
-  udp: true
-  uuid: e265efc4-9000-4167-9641-151bf3876f2d
-- alpn:
-  - h2
-  - http/1.1
-  client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: '[zyfxs] 🇩🇪_德国_youtube@资源分享师_28'
-  port: 443
-  server: 1565446e5c.xorvia.ir
-  servername: static.65.198.233.167.clients.your-server.de
-  skip-cert-verify: false
-  sni: static.65.198.233.167.clients.your-server.de
-  tls: true
-  type: vless
-  udp: true
-  uuid: 1e475b26-16d7-4436-85b2-de3c2da4f35e
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: '[zyfxs] 🇺🇸_美国_youtube@资源分享师_29'
+  name: '[zyfxs] 🇺🇸_美国_youtube@资源分享师_09'
   port: 443
   reality-opts:
     public-key: -qa2Za31RKcgj6UhFXJAycyZlgZv1MTk813TKCajSnU
     short-id: 757dc37bbfc27a79
-  server: 137.175.6.37
+  server: 137.175.6.38
   servername: www.apple.com
   skip-cert-verify: false
   sni: www.apple.com
   tls: true
   type: vless
   udp: true
-  uuid: 33a6a8db-3e3d-4b9c-8a3a-6f2048d432fe
-- name: '[zyfxs] youtube@资源分享师_30'
+  uuid: f3661e7d-d2d1-407d-b498-a9bdc1be6623
+- cipher: chacha20-ietf-poly1305
+  name: '[zyfxs] 🇺🇸_美国_youtube@资源分享师_12'
+  password: 52d94ade1836ec4024f7b6abb6765a00
+  port: 1443
+  server: a-12def5266318.auivert.ir
+  skip-cert-verify: false
+  tls: false
+  type: ss
+  udp: true
+- client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  name: '[zyfxs] 🇷🇴_罗马尼亚_youtube@资源分享师_16'
+  port: 443
+  reality-opts:
+    public-key: O9yxLy77NJhH6PTE3WpGepSfyHFrZ2lodsQ4hgJ6mWE
+    short-id: 15a718e184b318cd
+  server: 194.242.46.101
+  servername: buchacloud.msemse.ru
+  skip-cert-verify: false
+  sni: buchacloud.msemse.ru
+  tls: true
+  type: vless
+  udp: true
+  uuid: 06285b43-b428-4512-9e49-715154406d4a
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: '[zyfxs] 🇯🇵_日本_youtube@资源分享师_20'
+  port: 443
+  reality-opts:
+    public-key: PSZE2TrEOaMG-k4h-Q7k3891yIn0FY8BOedBnscnPC8
+    short-id: 0a8659461d
+  server: cst2423asjhdwgajas.0816bet.top
+  servername: e-business.co.jp
+  skip-cert-verify: false
+  sni: e-business.co.jp
+  tls: true
+  type: vless
+  udp: true
+  uuid: 0656dfce-6bdc-4dec-8c0b-c4a1291678e6
+- client-fingerprint: chrome
+  name: '[zyfxs] 🇺🇸_美国_youtube@资源分享师_21'
   network: ws
   port: 443
-  server: www.zzh9.cc.cd
-  servername: www.zzh9.cc.cd
+  server: lassos-valves.cdn-content.com
+  servername: lassos-valves.cdn-content.com
   skip-cert-verify: false
-  sni: www.zzh9.cc.cd
+  sni: lassos-valves.cdn-content.com
   tls: true
   type: vless
   udp: true
-  uuid: cf2f070b-5bac-4fed-8e93-73b29eae513f
+  uuid: d748c258-43ab-4cc4-9b1f-eadec763d87f
   ws-opts:
     headers:
-      Host: www.zzh9.cc.cd
-    path: /fp=chrome
-- cipher: 2022-blake3-chacha20-poly1305
-  name: '[zyfxs] 🇮🇪_爱尔兰_youtube@资源分享师_33'
-  password: N1nfdDhh6qR5gkgv/z+AB0rU2t3zkKDM2vSWQ2kK4aU=
-  port: 443
-  server: 34.254.180.71
-  skip-cert-verify: false
-  tls: false
-  type: ss
-  udp: true
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: '[zyfxs] 🇨🇳_中国_youtube@资源分享师_34'
-  port: 18888
-  reality-opts:
-    public-key: KbakJaLyzaa20yog2wkWcVgQFfV8o8s3eP9kNKeQihM
-  server: 124.220.176.85
-  servername: www.amd.com
-  skip-cert-verify: false
-  sni: www.amd.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 0658f6fa-4d2c-4487-b331-9a8167f061ae
-- cipher: 2022-blake3-chacha20-poly1305
-  name: '[zyfxs] 🇮🇪_爱尔兰_youtube@资源分享师_38'
-  password: F8RbwGAB7T3tkcZPq4fATcDuJvvyUCK/FhXyZCk2Vus=
-  port: 443
-  server: 108.130.118.204
-  skip-cert-verify: false
-  tls: false
-  type: ss
-  udp: true
-- alterId: 0
-  cipher: auto
-  name: '[zyfxs] 🇩🇪_德国_youtube@资源分享师_41'
-  port: 1270
-  server: 64.204.147.62
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-  sni: xmfhlpy.com
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- cipher: 2022-blake3-chacha20-poly1305
-  name: '[zyfxs] 🇩🇪_德国_youtube@资源分享师_55'
-  password: qwIky5VjCT9N0Kg0XC2SV/oE4LLmoj2JgA679xSahxI=
-  port: 443
-  server: 47.87.178.216
-  skip-cert-verify: false
-  tls: false
-  type: ss
-  udp: true
-- cipher: 2022-blake3-chacha20-poly1305
-  name: '[zyfxs] 🇩🇪_德国_youtube@资源分享师_57'
-  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
-  port: 443
-  server: 8.209.96.89
-  skip-cert-verify: false
-  tls: false
-  type: ss
-  udp: true
-- cipher: 2022-blake3-chacha20-poly1305
-  name: '[zyfxs] 🇩🇪_德国_youtube@资源分享师_59'
-  password: qwIky5VjCT9N0Kg0XC2SV/oE4LLmoj2JgA679xSahxI=
-  port: 443
-  server: 47.87.184.200
-  skip-cert-verify: false
-  tls: false
-  type: ss
-  udp: true
-- cipher: 2022-blake3-chacha20-poly1305
-  name: '[zyfxs] 🇩🇪_德国_youtube@资源分享师_60'
-  password: qwIky5VjCT9N0Kg0XC2SV/oE4LLmoj2JgA679xSahxI=
-  port: 443
-  server: 8.211.125.42
-  skip-cert-verify: false
-  tls: false
-  type: ss
-  udp: true
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: '[zyfxs] 🇺🇸_美国_youtube@资源分享师_64'
-  port: 443
-  reality-opts:
-    public-key: XZVFWDs8_LVsmAsqRQxosqasifEKa7ckuc_7V6r9kkU
-    short-id: 3da6a1221cab7b2f
-  server: 62.146.230.40
-  servername: www.ubuntu.com
-  skip-cert-verify: false
-  sni: www.ubuntu.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: e36f1245-150f-41bb-a3ec-01c662c98994
-- client-fingerprint: chrome
-  grpc-opts:
-    grpc-service-name: neth3grpc128590114c
-  name: '[zyfxs] 🇩🇪_德国_youtube@资源分享师_65'
-  network: grpc
-  port: 36443
-  reality-opts:
-    public-key: DaC3Kt07WNn8M7WRvTGptRbC2O2XfsTavFOkv6rB3D8
-    short-id: c8e26d0e14f37e82
-  server: 64.188.91.137
-  servername: nlne57.skiki.pro
-  skip-cert-verify: false
-  sni: nlne57.skiki.pro
-  tls: true
-  type: vless
-  udp: true
-  uuid: f9f26b6f-f237-46f6-9eab-fc348c913f4f
-- cipher: 2022-blake3-chacha20-poly1305
-  name: '[zyfxs] 🇩🇪_德国_youtube@资源分享师_69'
-  password: qwIky5VjCT9N0Kg0XC2SV/oE4LLmoj2JgA679xSahxI=
-  port: 443
-  server: 47.87.184.38
-  skip-cert-verify: false
-  tls: false
-  type: ss
-  udp: true
-- cipher: 2022-blake3-chacha20-poly1305
-  name: '[zyfxs] 🇩🇪_德国_youtube@资源分享师_71'
-  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
-  port: 443
-  server: 8.211.48.66
-  skip-cert-verify: false
-  tls: false
-  type: ss
-  udp: true
-- client-fingerprint: android
-  grpc-opts:
-    grpc-service-name: buratino
-  name: '[zyfxs] 🇷🇺_俄罗斯_youtube@资源分享师_73'
-  network: grpc
-  port: 459
-  server: 72.56.247.88
-  servername: s12.24buratino.ru
-  skip-cert-verify: false
-  sni: s12.24buratino.ru
-  tls: true
-  type: vless
-  udp: true
-  uuid: e71b1e0e-914b-4924-9c31-c9eb83b43512
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: '[zyfxs] 🇳🇱_荷兰_youtube@资源分享师_74'
+      Host: lassos-valves.cdn-content.com
+    path: /ws
+- name: '[zyfxs] 🇩🇪_德国_youtube@资源分享师_23'
+  network: ws
   port: 8443
-  reality-opts:
-    public-key: nalACuCZjV1sZx7QOH6yAIDio8mFI0FgVKYQvQHBKS4
-    short-id: fb3a5f2d4ca346ed
-  server: 195.63.139.79
-  servername: books.blog-forme.ru
+  server: 178.104.227.104
+  servername: m230c.y04g.fkj.s9.edui.bbroot.com
   skip-cert-verify: false
-  sni: books.blog-forme.ru
+  sni: m230c.y04g.fkj.s9.edui.bbroot.com
   tls: true
   type: vless
   udp: true
-  uuid: 9acefc01-f649-42f8-a09e-9d62414f140b
+  uuid: f3dbaf82-6151-ea0c-5fca-9baaff1ffbcb
+  ws-opts:
+    headers:
+      Host: m230c.y04g.fkj.s9.edui.bbroot.com
+    path: /pg/li8571-f86256e9bb5299f2
 - client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: '[zyfxs] 🇵🇱_波兰_youtube@资源分享师_76'
-  port: 7890
-  reality-opts:
-    public-key: jGmjU0vrRXCnIwn0rVatYKf5ihWZhMvqidp2ceY1QAM
-    short-id: 8c01e365
-  server: 151.115.96.109
-  servername: autha.com
+  name: '[zyfxs] 🇺🇸_美国_youtube@资源分享师_26'
+  network: ws
+  port: 443
+  server: fleetest-surfboard.video-streams.org
+  servername: fleetest-surfboard.video-streams.org
   skip-cert-verify: false
-  sni: autha.com
+  sni: fleetest-surfboard.video-streams.org
   tls: true
   type: vless
   udp: true
-  uuid: 859b7d71-a9fc-4234-8e03-42eb876a170a
+  uuid: a9164450-b2ab-4d03-b27e-5fbac973fd66
+  ws-opts:
+    headers:
+      Host: fleetest-surfboard.video-streams.org
+    path: /ws
+- name: '[zyfxs] 🇩🇪_德国_youtube@资源分享师_28'
+  network: ws
+  port: 8443
+  server: 178.104.176.97
+  servername: m230c.y04g.fkj.s9.edui.bbroot.com
+  skip-cert-verify: false
+  sni: m230c.y04g.fkj.s9.edui.bbroot.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: f3dbaf82-6151-ea0c-5fca-9baaff1ffbcb
+  ws-opts:
+    headers:
+      Host: m230c.y04g.fkj.s9.edui.bbroot.com
+    path: /pg/li8571-f86256e9bb5299f2
+- client-fingerprint: chrome
+  name: '[zyfxs] 🇺🇸_美国_youtube@资源分享师_31'
+  network: ws
+  port: 443
+  server: joyfuller-altruists.quick-cdn.net
+  servername: joyfuller-altruists.quick-cdn.net
+  skip-cert-verify: false
+  sni: joyfuller-altruists.quick-cdn.net
+  tls: true
+  type: vless
+  udp: true
+  uuid: c186f641-08a0-4749-89e8-a7b62c340652
+  ws-opts:
+    headers:
+      Host: joyfuller-altruists.quick-cdn.net
+    path: /ws
+- client-fingerprint: chrome
+  name: '[zyfxs] 🇺🇸_美国_youtube@资源分享师_32'
+  network: ws
+  port: 443
+  server: lassos-valves.cdn-content.com
+  servername: lassos-valves.cdn-content.com
+  skip-cert-verify: false
+  sni: lassos-valves.cdn-content.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 27d0ba21-bacd-49d3-a05e-67f4e4a7c60a
+  ws-opts:
+    headers:
+      Host: lassos-valves.cdn-content.com
+    path: /ws
+- cipher: chacha20-ietf-poly1305
+  name: '[zyfxs] 🇭🇰_香港_youtube@资源分享师_33'
+  password: '429057462395'
+  port: 30354
+  server: 34.92.102.222
+  skip-cert-verify: false
+  tls: false
+  type: ss
+  udp: true
 - client-fingerprint: firefox
   flow: xtls-rprx-vision
-  name: '[zyfxs] 🇺🇸_美国_youtube@资源分享师_80'
+  name: '[zyfxs] 🇩🇪_德国_youtube@资源分享师_34'
   port: 443
   reality-opts:
-    public-key: p2EglrQp-8eb4DTjpQQmt7NDMV1nq6O4-gzEHuWSlik
-    short-id: 1e58d6d449e22949
-  server: 48.102.246.83
-  servername: watch.step2freedom.com
+    public-key: 5BLrUp466bsSIpboNRvJ9NUco_LNqefrby3jnf7Y13Q
+    short-id: 5f7ef86779404373
+  server: 171.22.119.36
+  servername: de2.autoparts244.net
   skip-cert-verify: false
-  sni: watch.step2freedom.com
+  sni: de2.autoparts244.net
   tls: true
   type: vless
   udp: true
-  uuid: 22b84ed8-729d-4adf-9eda-034a3a695451
+  uuid: f6644fe1-9626-421b-8d8b-e315f9d41e9c
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: '[zyfxs] 🇰🇷_韩国_youtube@资源分享师_37'
+  port: 443
+  reality-opts:
+    public-key: e1beBiMjrdapDLRqDbOpKDFxJNMc6PsK4jCTNlfIOwU
+    short-id: bd4d01addd9e9d51
+  server: 107.149.126.51
+  servername: www.17173.com
+  skip-cert-verify: false
+  sni: www.17173.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 33984032-d0a4-43b4-95bf-2e9ae639b1ff
+- client-fingerprint: chrome
+  name: '[zyfxs] 🇺🇸_美国_youtube@资源分享师_40'
+  network: ws
+  port: 443
+  server: ridding-dreary.video-streams.org
+  servername: ridding-dreary.video-streams.org
+  skip-cert-verify: false
+  sni: ridding-dreary.video-streams.org
+  tls: true
+  type: vless
+  udp: true
+  uuid: 709f3411-7ec4-4de0-bbf3-18916787aacc
+  ws-opts:
+    headers:
+      Host: ridding-dreary.video-streams.org
+    path: /ws
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: '[zyfxs] 🇹🇷_土耳其_youtube@资源分享师_41'
+  port: 443
+  reality-opts:
+    public-key: 6dc3iKXilOQpA_JFrKlk5-CsFjSmOm_5p0kSQcO9qi4
+  server: sawyers-debrief.sports-streams.org
+  servername: lockheart.info
+  skip-cert-verify: false
+  sni: lockheart.info
+  tls: true
+  type: vless
+  udp: true
+  uuid: 709f3411-7ec4-4de0-bbf3-18916787aacc
+- client-fingerprint: chrome
+  name: '[zyfxs] 🇺🇸_美国_youtube@资源分享师_42'
+  network: ws
+  port: 443
+  server: guessable-turnpikes.cdn-content.com
+  servername: guessable-turnpikes.cdn-content.com
+  skip-cert-verify: false
+  sni: guessable-turnpikes.cdn-content.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: a9164450-b2ab-4d03-b27e-5fbac973fd66
+  ws-opts:
+    headers:
+      Host: guessable-turnpikes.cdn-content.com
+    path: /ws
+- client-fingerprint: chrome
+  name: '[zyfxs] 🇺🇸_美国_youtube@资源分享师_44'
+  network: ws
+  port: 443
+  server: lassos-valves.cdn-content.com
+  servername: lassos-valves.cdn-content.com
+  skip-cert-verify: false
+  sni: lassos-valves.cdn-content.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: cc7b9377-5d03-47a3-84fc-75d4bd0d6ea4
+  ws-opts:
+    headers:
+      Host: lassos-valves.cdn-content.com
+    path: /ws
+- client-fingerprint: chrome
+  name: '[zyfxs] 🇺🇸_美国_youtube@资源分享师_46'
+  network: ws
+  port: 443
+  server: guessable-turnpikes.cdn-content.com
+  servername: guessable-turnpikes.cdn-content.com
+  skip-cert-verify: false
+  sni: guessable-turnpikes.cdn-content.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: d748c258-43ab-4cc4-9b1f-eadec763d87f
+  ws-opts:
+    headers:
+      Host: guessable-turnpikes.cdn-content.com
+    path: /ws
+- client-fingerprint: chrome
+  name: '[zyfxs] 🇺🇸_美国_youtube@资源分享师_48'
+  network: ws
+  port: 443
+  server: ridding-dreary.video-streams.org
+  servername: ridding-dreary.video-streams.org
+  skip-cert-verify: false
+  sni: ridding-dreary.video-streams.org
+  tls: true
+  type: vless
+  udp: true
+  uuid: c186f641-08a0-4749-89e8-a7b62c340652
+  ws-opts:
+    headers:
+      Host: ridding-dreary.video-streams.org
+    path: /ws
+- client-fingerprint: chrome
+  name: '[zyfxs] 🇺🇸_美国_youtube@资源分享师_49'
+  network: ws
+  port: 443
+  server: fleetest-surfboard.video-streams.org
+  servername: fleetest-surfboard.video-streams.org
+  skip-cert-verify: false
+  sni: fleetest-surfboard.video-streams.org
+  tls: true
+  type: vless
+  udp: true
+  uuid: a3e7e2d6-dc33-4215-8e99-193babba4b75
+  ws-opts:
+    headers:
+      Host: fleetest-surfboard.video-streams.org
+    path: /ws
+- name: '[zyfxs] 🇺🇸_美国_youtube@资源分享师_50'
+  network: ws
+  port: 443
+  server: 103.11.76.162
+  servername: 80wpx.8who.e02.0l.edui.bbroot.com
+  skip-cert-verify: false
+  sni: 80wpx.8who.e02.0l.edui.bbroot.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: f3dbaf82-6151-ea0c-5fca-9baaff1ffbcb
+  ws-opts:
+    headers:
+      Host: 80wpx.8who.e02.0l.edui.bbroot.com
+    path: /pg/li8571-f86256e9bb5299f2
+- cipher: chacha20-ietf-poly1305
+  name: '[zyfxs] 🇺🇸_美国_youtube@资源分享师_51'
+  password: '429057462395'
+  port: 30354
+  server: 172.235.61.98
+  skip-cert-verify: false
+  tls: false
+  type: ss
+  udp: true
+- cipher: chacha20-ietf-poly1305
+  name: '[zyfxs] 🇸🇬_新加坡_youtube@资源分享师_52'
+  password: '429057462395'
+  port: 30354
+  server: 139.162.62.242
+  skip-cert-verify: false
+  tls: false
+  type: ss
+  udp: true
+- client-fingerprint: firefox
+  name: '[zyfxs] 🇳🇱_荷兰_youtube@资源分享师_56'
+  port: 443
+  reality-opts:
+    public-key: oazeMWo_lIaz0vLo2S6it1rBCangfIW6Rw3c3O-LAAo
+    short-id: 1fd40b10222db7e5
+  server: 84.75.64.238
+  servername: 3642abt.pl4.fernpath.top
+  skip-cert-verify: false
+  sni: 3642abt.pl4.fernpath.top
+  tls: true
+  type: vless
+  udp: true
+  uuid: 2572194e-39b2-4c45-a0a5-a29d3fb4c722
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: '[zyfxs] 🇹🇷_土耳其_youtube@资源分享师_58'
+  port: 443
+  reality-opts:
+    public-key: 6dc3iKXilOQpA_JFrKlk5-CsFjSmOm_5p0kSQcO9qi4
+  server: sawyers-debrief.sports-streams.org
+  servername: www.worldoftanks.asia
+  skip-cert-verify: false
+  sni: www.worldoftanks.asia
+  tls: true
+  type: vless
+  udp: true
+  uuid: a9164450-b2ab-4d03-b27e-5fbac973fd66
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: '[zyfxs] 🇹🇷_土耳其_youtube@资源分享师_59'
+  port: 443
+  reality-opts:
+    public-key: 6dc3iKXilOQpA_JFrKlk5-CsFjSmOm_5p0kSQcO9qi4
+  server: 87.120.106.173
+  servername: www.worldoftanks.asia
+  skip-cert-verify: false
+  sni: www.worldoftanks.asia
+  tls: true
+  type: vless
+  udp: true
+  uuid: a9164450-b2ab-4d03-b27e-5fbac973fd66
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: '[zyfxs] 🇹🇷_土耳其_youtube@资源分享师_62'
+  port: 443
+  reality-opts:
+    public-key: 6dc3iKXilOQpA_JFrKlk5-CsFjSmOm_5p0kSQcO9qi4
+  server: sawyers-debrief.sports-streams.org
+  servername: www.worldoftanks.eu
+  skip-cert-verify: false
+  sni: www.worldoftanks.eu
+  tls: true
+  type: vless
+  udp: true
+  uuid: cc7b9377-5d03-47a3-84fc-75d4bd0d6ea4
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: '[zyfxs] 🇹🇷_土耳其_youtube@资源分享师_63'
+  port: 443
+  reality-opts:
+    public-key: 6dc3iKXilOQpA_JFrKlk5-CsFjSmOm_5p0kSQcO9qi4
+  server: 87.120.106.173
+  servername: www.worldoftanks.eu
+  skip-cert-verify: false
+  sni: www.worldoftanks.eu
+  tls: true
+  type: vless
+  udp: true
+  uuid: cc7b9377-5d03-47a3-84fc-75d4bd0d6ea4
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: '[zyfxs] 🇹🇷_土耳其_youtube@资源分享师_65'
+  port: 443
+  reality-opts:
+    public-key: 6dc3iKXilOQpA_JFrKlk5-CsFjSmOm_5p0kSQcO9qi4
+  server: sawyers-debrief.sports-streams.org
+  servername: gofuture.games
+  skip-cert-verify: false
+  sni: gofuture.games
+  tls: true
+  type: vless
+  udp: true
+  uuid: d748c258-43ab-4cc4-9b1f-eadec763d87f
+- client-fingerprint: chrome
+  name: '[zyfxs] 🇺🇸_美国_youtube@资源分享师_66'
+  network: ws
+  port: 443
+  server: 13.33.53.41
+  servername: wet.edgesim.site
+  skip-cert-verify: false
+  sni: wet.edgesim.site
+  tls: true
+  type: vless
+  udp: true
+  uuid: 81c00a21-0f6f-4de0-949c-2a119f7f1635
+  ws-opts:
+    headers:
+      Host: wet.edgesim.site
+    path: /
+- client-fingerprint: chrome
+  name: '[zyfxs] 🇺🇸_美国_youtube@资源分享师_73'
+  network: ws
+  port: 443
+  server: fleetest-surfboard.video-streams.org
+  servername: fleetest-surfboard.video-streams.org
+  skip-cert-verify: false
+  sni: fleetest-surfboard.video-streams.org
+  tls: true
+  type: vless
+  udp: true
+  uuid: 27d0ba21-bacd-49d3-a05e-67f4e4a7c60a
+  ws-opts:
+    headers:
+      Host: fleetest-surfboard.video-streams.org
+    path: /ws
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: '[zyfxs] 🇹🇷_土耳其_youtube@资源分享师_74'
+  port: 443
+  reality-opts:
+    public-key: 6dc3iKXilOQpA_JFrKlk5-CsFjSmOm_5p0kSQcO9qi4
+  server: sawyers-debrief.sports-streams.org
+  servername: rss.worldoftanks.com
+  skip-cert-verify: false
+  sni: rss.worldoftanks.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 27d0ba21-bacd-49d3-a05e-67f4e4a7c60a
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: '[zyfxs] 🇹🇷_土耳其_youtube@资源分享师_75'
+  port: 443
+  reality-opts:
+    public-key: 6dc3iKXilOQpA_JFrKlk5-CsFjSmOm_5p0kSQcO9qi4
+  server: 87.120.106.173
+  servername: rss.worldoftanks.com
+  skip-cert-verify: false
+  sni: rss.worldoftanks.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 27d0ba21-bacd-49d3-a05e-67f4e4a7c60a
+- cipher: chacha20-ietf-poly1305
+  name: '[zyfxs] 🇩🇪_德国_youtube@资源分享师_76'
+  password: '429057462395'
+  port: 30354
+  server: 45.79.250.16
+  skip-cert-verify: false
+  tls: false
+  type: ss
+  udp: true
+- cipher: chacha20-ietf-poly1305
+  name: '[zyfxs] 🇹🇼_台湾_youtube@资源分享师_77'
+  password: '429057462395'
+  port: 30354
+  server: 35.236.163.56
+  skip-cert-verify: false
+  tls: false
+  type: ss
+  udp: true
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: '[zyfxs] 🇩🇪_德国_youtube@资源分享师_78'
+  port: 3939
+  reality-opts:
+    public-key: dnnN66V_xqEbGoG5P8E_Zqk3TaZt2lM4SI9N7Ana7FA
+    short-id: d9a2600fdecd7be2
+  server: zibanabz.jonsonvip.ir
+  servername: ai.android
+  skip-cert-verify: false
+  sni: ai.android
+  tls: true
+  type: vless
+  udp: true
+  uuid: 91f2eed2-8764-4838-b5e1-1ab74a669ea6
+- alpn:
+  - h2
+  - http/1.1
+  client-fingerprint: firefox
+  name: '[zyfxs] 🇷🇺_俄罗斯_youtube@资源分享师_79'
+  network: ws
+  port: 443
+  server: 82.148.239.211
+  servername: de10-ru.node.aleque-cdn.net
+  skip-cert-verify: false
+  sni: de10-ru.node.aleque-cdn.net
+  tls: true
+  type: vless
+  udp: true
+  uuid: bbc9327b-666a-42c2-b6df-0e41f4ca2322
+  ws-opts:
+    headers:
+      Host: de10-ru.node.aleque-cdn.net
+    path: /entry/aleque/de10
 - cipher: 2022-blake3-chacha20-poly1305
-  name: '[zyfxs] 🇩🇪_德国_youtube@资源分享师_82'
+  name: '[zyfxs] 🇩🇪_德国_youtube@资源分享师_80'
   password: qwIky5VjCT9N0Kg0XC2SV/oE4LLmoj2JgA679xSahxI=
   port: 443
-  server: 47.87.179.3
-  skip-cert-verify: false
-  tls: false
-  type: ss
-  udp: true
-- cipher: 2022-blake3-chacha20-poly1305
-  name: '[zyfxs] 🇩🇪_德国_youtube@资源分享师_84'
-  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
-  port: 443
-  server: 8.211.61.230
-  skip-cert-verify: false
-  tls: false
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: '[zyfxs] 🇯🇵_日本_youtube@资源分享师_89'
-  password: Asd1234567@
-  port: 443
-  server: 43.130.226.85
+  server: 47.87.182.67
   skip-cert-verify: false
   tls: false
   type: ss
   udp: true
 - client-fingerprint: chrome
+  name: '[zyfxs] 🇺🇸_美国_youtube@资源分享师_85'
+  network: ws
+  port: 443
+  server: fleetest-surfboard.video-streams.org
+  servername: fleetest-surfboard.video-streams.org
+  skip-cert-verify: false
+  sni: fleetest-surfboard.video-streams.org
+  tls: true
+  type: vless
+  udp: true
+  uuid: 403db40a-4371-4131-8a78-c38599104841
+  ws-opts:
+    headers:
+      Host: fleetest-surfboard.video-streams.org
+    path: /ws
+- client-fingerprint: chrome
   flow: xtls-rprx-vision
+  name: '[zyfxs] 🇹🇷_土耳其_youtube@资源分享师_87'
+  port: 443
+  reality-opts:
+    public-key: 6dc3iKXilOQpA_JFrKlk5-CsFjSmOm_5p0kSQcO9qi4
+  server: sawyers-debrief.sports-streams.org
+  servername: rss.worldoftanks.eu
+  skip-cert-verify: false
+  sni: rss.worldoftanks.eu
+  tls: true
+  type: vless
+  udp: true
+  uuid: 403db40a-4371-4131-8a78-c38599104841
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: '[zyfxs] 🇺🇸_美国_youtube@资源分享师_88'
+  port: 443
+  reality-opts:
+    public-key: 6dc3iKXilOQpA_JFrKlk5-CsFjSmOm_5p0kSQcO9qi4
+  server: 82.97.206.123
+  servername: www.samsung.com
+  skip-cert-verify: false
+  sni: www.samsung.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 403db40a-4371-4131-8a78-c38599104841
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: '[zyfxs] 🇹🇷_土耳其_youtube@资源分享师_89'
+  port: 443
+  reality-opts:
+    public-key: 6dc3iKXilOQpA_JFrKlk5-CsFjSmOm_5p0kSQcO9qi4
+  server: 87.120.106.173
+  servername: rss.worldoftanks.eu
+  skip-cert-verify: false
+  sni: rss.worldoftanks.eu
+  tls: true
+  type: vless
+  udp: true
+  uuid: 403db40a-4371-4131-8a78-c38599104841
+- client-fingerprint: chrome
   name: '[zyfxs] 🇺🇸_美国_youtube@资源分享师_90'
-  port: 443
-  reality-opts:
-    public-key: -qa2Za31RKcgj6UhFXJAycyZlgZv1MTk813TKCajSnU
-    short-id: 757dc37bbfc27a79
-  server: 137.175.6.37
-  servername: www.apple.com
-  skip-cert-verify: false
-  sni: www.apple.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 0a034113-6615-4dd2-bdd0-03b4624bf3d3
-- client-fingerprint: firefox
-  flow: xtls-rprx-vision
-  name: '[zyfxs] 🇷🇺_俄罗斯_youtube@资源分享师_92'
-  port: 443
-  reality-opts:
-    public-key: QQZQVGy8uV4JSgPJ6a8jA56bptsSifntKDJjhSvOl2I
-    short-id: 197e9c7abe
-  server: 89.19.222.242
-  servername: musicboss.eu
-  skip-cert-verify: false
-  sni: musicboss.eu
-  tls: true
-  type: vless
-  udp: true
-  uuid: 47ca4852-2813-41f8-bc08-64e768d353a5
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: '[zyfxs] 🇦🇹_奥地利_youtube@资源分享师_96'
-  port: 443
-  reality-opts:
-    public-key: TTD2h-hUhD39pZfEOQtAjsTTR1LpN9034M2QjDSi8yE
-    short-id: 569eb4ca6edbd45f
-  server: de2.lalibobi.online
-  servername: rheinmode.rtxownerez.com
-  skip-cert-verify: false
-  sni: rheinmode.rtxownerez.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 7e0bf8a1-f160-419a-bdb9-a6d3fd6431fa
-- alpn:
-  - http/1.1
-  client-fingerprint: chrome
-  name: '[zyfxs] 🇸🇰_斯洛伐克_youtube@资源分享师_101'
   network: ws
   port: 443
-  server: gc.honeycdn.org
-  servername: gc-ws.honeybestshop.net
+  server: joyfuller-altruists.quick-cdn.net
+  servername: joyfuller-altruists.quick-cdn.net
   skip-cert-verify: false
-  sni: gc-ws.honeybestshop.net
+  sni: joyfuller-altruists.quick-cdn.net
   tls: true
   type: vless
   udp: true
-  uuid: 358e7bc9-9de1-4906-bdab-396c77e32d0a
+  uuid: 84749c4e-5ea4-46a6-9889-e2c27c5ac40c
   ws-opts:
     headers:
-      Host: gc-ws.honeybestshop.net
-    path: /2974715056e0
-- alterId: 0
-  cipher: auto
-  name: '[zyfxs] 🇸🇪_瑞典_youtube@资源分享师_104'
-  port: 37703
-  server: ttse.sublinkplas.ir
-  skip-cert-verify: false
-  tls: false
-  type: vmess
-  udp: true
-  uuid: 4cfde5b5-6548-4801-b6a1-b7b4b1059185
+      Host: joyfuller-altruists.quick-cdn.net
+    path: /ws
 - client-fingerprint: chrome
-  name: '[zyfxs] 🇳🇱_荷兰_youtube@资源分享师_106'
-  port: 35947
-  reality-opts:
-    public-key: l4cAcRonDBsZYKfKpJ4Th5ixqtzfWoO-P7zqg05HaQ0
-    short-id: d480ba37937d80e2
-  server: 48.102.40.143
-  servername: www.cloudflare.com
-  skip-cert-verify: false
-  sni: www.cloudflare.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 4e291c34-0645-4d87-bcd5-65e87a3c9e66
-- alpn:
-  - h2
-  - http/1.1
-  client-fingerprint: chrome
-  name: '[zyfxs] 🇳🇱_荷兰_youtube@资源分享师_108'
-  port: 443
-  server: amer.4x0.ir
-  servername: amer.4x0.ir
-  skip-cert-verify: false
-  sni: amer.4x0.ir
-  tls: true
-  type: vless
-  udp: true
-  uuid: ec1ad754-4ac8-4ed2-af70-2994fa95b1ea
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: '[zyfxs] 🇯🇵_日本_youtube@资源分享师_109'
-  port: 443
-  reality-opts:
-    public-key: L2PXlm7SPJfrbtRYr_AFKBurqhnI3K8HCRa9udBgcxw
-    short-id: 6fe1b8edbe2e29e7
-  server: 172.81.96.14
-  servername: www.17173.com
-  skip-cert-verify: false
-  sni: www.17173.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 1b1f21d8-33ec-45c5-8337-d17fc2803ed8
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: '[zyfxs] 🇺🇸_美国_youtube@资源分享师_110'
-  port: 2298
-  reality-opts:
-    public-key: vg3cqgYLLla-tIFMqeLoGn5p4b5POmS4x5sPSBToHE8
-    short-id: ded48887dd6ed070
-  server: 103.41.7.33
-  servername: www.apple.com
-  skip-cert-verify: false
-  sni: www.apple.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 47e5a966-f2a3-4dd2-a335-77e581bb3bfe
-- alterId: 0
-  cipher: auto
-  name: '[zyfxs] youtube@资源分享师_111'
+  name: '[zyfxs] 🇺🇸_美国_youtube@资源分享师_91'
   network: ws
   port: 443
-  server: threaded-load-baptist-alot.trycloudflare.com
-  servername: threaded-load-baptist-alot.trycloudflare.com
+  server: ridding-dreary.video-streams.org
+  servername: ridding-dreary.video-streams.org
   skip-cert-verify: false
-  sni: threaded-load-baptist-alot.trycloudflare.com
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 2a4d24bf-367a-4951-bfe6-50c7a0bdb5ea
-  ws-opts:
-    headers:
-      Host: threaded-load-baptist-alot.trycloudflare.com
-    path: /2a4d24bf-367a-4951-bfe6-50c7a0bdb5ea-vm
-- alterId: 0
-  cipher: auto
-  name: '[zyfxs] 🇦🇪_阿拉伯联合酋长国_youtube@资源分享师_112'
-  port: 25833
-  server: ir.sanich.loc.cc
-  skip-cert-verify: false
-  tls: false
-  type: vmess
-  udp: true
-  uuid: 38c5f7a1-c8bf-423f-b817-efb9b4f65180
-- alpn:
-  - h2
-  - http/1.1
-  client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: '[zyfxs] 🇮🇷_伊朗_youtube@资源分享师_113'
-  port: 2083
-  server: tr1.preghost.ir
-  servername: tr.darkvpn.info
-  skip-cert-verify: false
-  sni: tr.darkvpn.info
+  sni: ridding-dreary.video-streams.org
   tls: true
   type: vless
   udp: true
-  uuid: 92255cf4-7abf-4b2d-90d7-259aaf97f70e
-- alpn:
-  - h2
-  - http/1.1
-  client-fingerprint: chrome
+  uuid: 84749c4e-5ea4-46a6-9889-e2c27c5ac40c
+  ws-opts:
+    headers:
+      Host: ridding-dreary.video-streams.org
+    path: /ws
+- client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: '[zyfxs] 🇮🇷_伊朗_youtube@资源分享师_124'
+  name: '[zyfxs] 🇹🇷_土耳其_youtube@资源分享师_94'
   port: 443
-  server: nl1.preghost.ir
-  servername: nl.darkvpn.info
+  reality-opts:
+    public-key: 6dc3iKXilOQpA_JFrKlk5-CsFjSmOm_5p0kSQcO9qi4
+  server: sawyers-debrief.sports-streams.org
+  servername: worldoftanks.com
   skip-cert-verify: false
-  sni: nl.darkvpn.info
+  sni: worldoftanks.com
   tls: true
   type: vless
   udp: true
-  uuid: 08989ab2-c244-4a33-853d-90223bed7aee
+  uuid: 84749c4e-5ea4-46a6-9889-e2c27c5ac40c
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: '[zyfxs] 🇵🇱_波兰_youtube@资源分享师_126'
-  port: 7362
+  name: '[zyfxs] 🇹🇷_土耳其_youtube@资源分享师_95'
+  port: 443
   reality-opts:
-    public-key: jGmjU0vrRXCnIwn0rVatYKf5ihWZhMvqidp2ceY1QAM
-    short-id: 8c01e365
-  server: 151.115.90.20
-  servername: sitvh.info
+    public-key: 6dc3iKXilOQpA_JFrKlk5-CsFjSmOm_5p0kSQcO9qi4
+  server: 87.120.106.173
+  servername: worldoftanks.com
   skip-cert-verify: false
-  sni: sitvh.info
+  sni: worldoftanks.com
   tls: true
   type: vless
   udp: true
-  uuid: 859b7d71-a9fc-4234-8e03-42eb876a170a
+  uuid: 84749c4e-5ea4-46a6-9889-e2c27c5ac40c
 - client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: '[zyfxs] 🇵🇱_波兰_youtube@资源分享师_127'
-  port: 7382
-  reality-opts:
-    public-key: jGmjU0vrRXCnIwn0rVatYKf5ihWZhMvqidp2ceY1QAM
-    short-id: 8c01e365
-  server: 151.115.89.179
-  servername: nonhr.info
-  skip-cert-verify: false
-  sni: nonhr.info
-  tls: true
-  type: vless
-  udp: true
-  uuid: 859b7d71-a9fc-4234-8e03-42eb876a170a
-- alterId: 0
-  cipher: auto
-  name: '[zyfxs] 🇯🇵_日本_youtube@资源分享师_133'
-  network: ws
-  port: 9443
-  server: jp1.spread-dev.com
-  servername: jp1.spread-dev.com
-  skip-cert-verify: false
-  sni: jp1.spread-dev.com
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 67e61483-73a1-404f-b52a-0879985e92a5
-  ws-opts:
-    headers:
-      Host: jp1.spread-dev.com
-    path: /18dbbfa4a/
-- client-fingerprint: chrome
-  name: '[zyfxs] 🇵🇱_波兰_youtube@资源分享师_138'
+  name: '[zyfxs] 🇺🇸_美国_youtube@资源分享师_96'
   network: ws
   port: 443
-  server: 217.12.207.246
-  servername: shazam.wbciran.com
+  server: lassos-valves.cdn-content.com
+  servername: lassos-valves.cdn-content.com
   skip-cert-verify: false
-  sni: shazam.wbciran.com
+  sni: lassos-valves.cdn-content.com
   tls: true
   type: vless
   udp: true
-  uuid: b538377e-c372-414d-bd02-becfed21852f
+  uuid: a9866ea0-ca39-45d7-9031-1581aa7d323a
   ws-opts:
     headers:
-      Host: shazam.wbciran.com
-    path: /u7HtaBd
+      Host: lassos-valves.cdn-content.com
+    path: /ws
 - client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: '[zyfxs] 🇯🇵_日本_youtube@资源分享师_143'
-  port: 29105
-  reality-opts:
-    public-key: o1D-9s7_1YruUbZCI-n-Js0ajm8tRhg7Z7OY0UOlKDg
-    short-id: c6c33208
-  server: o5cwa1mge.szf-7jzjeznleuxj-node.552213.xyz
-  servername: makona.is
+  name: '[zyfxs] 🇺🇸_美国_youtube@资源分享师_97'
+  network: ws
+  port: 443
+  server: guessable-turnpikes.cdn-content.com
+  servername: guessable-turnpikes.cdn-content.com
   skip-cert-verify: false
-  sni: makona.is
+  sni: guessable-turnpikes.cdn-content.com
   tls: true
   type: vless
   udp: true
-  uuid: a7c5d30b-ce9b-4e34-b5cb-66f8308790ef
+  uuid: a9866ea0-ca39-45d7-9031-1581aa7d323a
+  ws-opts:
+    headers:
+      Host: guessable-turnpikes.cdn-content.com
+    path: /ws
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: '[zyfxs] 🇧🇷_巴西_youtube@资源分享师_148'
+  name: '[zyfxs] 🇺🇸_美国_youtube@资源分享师_98'
   port: 443
   reality-opts:
-    public-key: N4ym-y5_K6P6Uza5pW9G7EORhpWce4glDJ_T4uI72BI
-    short-id: 6e2db02bd362b772
-  server: 151.243.137.69
-  servername: www.ubuntu.com
+    public-key: 6dc3iKXilOQpA_JFrKlk5-CsFjSmOm_5p0kSQcO9qi4
+  server: hostelers-vocatives.freevideochats.org
+  servername: eslfast.com
   skip-cert-verify: false
-  sni: www.ubuntu.com
+  sni: eslfast.com
   tls: true
   type: vless
   udp: true
-  uuid: 93cd0a98-d0f4-4d4b-87af-e026bdf3d131
+  uuid: a9866ea0-ca39-45d7-9031-1581aa7d323a
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: '[zyfxs] 🇭🇰_香港_youtube@资源分享师_150'
-  port: 29105
-  reality-opts:
-    public-key: o1D-9s7_1YruUbZCI-n-Js0ajm8tRhg7Z7OY0UOlKDg
-    short-id: c6c33208
-  server: bw9sh7z3e.szf-7jzjeznleuxj-node.552213.xyz
-  servername: makona.is
-  skip-cert-verify: false
-  sni: makona.is
-  tls: true
-  type: vless
-  udp: true
-  uuid: a7c5d30b-ce9b-4e34-b5cb-66f8308790ef
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: '[zyfxs] 🇯🇵_日本_youtube@资源分享师_153'
+  name: '[zyfxs] 🇺🇸_美国_youtube@资源分享师_99'
   port: 443
   reality-opts:
-    public-key: bV_aPGlygkKzS8pTeDnO5wMSKYyPPwMD-2onTzzFj2Y
-    short-id: 8cba9f8699227340
-  server: 107.148.1.50
-  servername: www.17173.com
+    public-key: 6dc3iKXilOQpA_JFrKlk5-CsFjSmOm_5p0kSQcO9qi4
+  server: 82.97.206.123
+  servername: eslfast.com
   skip-cert-verify: false
-  sni: www.17173.com
+  sni: eslfast.com
   tls: true
   type: vless
   udp: true
-  uuid: a72441ad-0e7c-4159-9552-c6d72e677ca9
+  uuid: a9866ea0-ca39-45d7-9031-1581aa7d323a
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: '[zyfxs] 🇹🇷_土耳其_youtube@资源分享师_100'
+  port: 443
+  reality-opts:
+    public-key: 6dc3iKXilOQpA_JFrKlk5-CsFjSmOm_5p0kSQcO9qi4
+  server: 87.120.106.173
+  servername: worldoftanks.asia
+  skip-cert-verify: false
+  sni: worldoftanks.asia
+  tls: true
+  type: vless
+  udp: true
+  uuid: a9866ea0-ca39-45d7-9031-1581aa7d323a
+- client-fingerprint: chrome
+  name: '[zyfxs] 🇺🇸_美国_youtube@资源分享师_101'
+  network: ws
+  port: 443
+  server: fleetest-surfboard.video-streams.org
+  servername: fleetest-surfboard.video-streams.org
+  skip-cert-verify: false
+  sni: fleetest-surfboard.video-streams.org
+  tls: true
+  type: vless
+  udp: true
+  uuid: 54c41a92-0570-4b94-a423-c1346d3a7354
+  ws-opts:
+    headers:
+      Host: fleetest-surfboard.video-streams.org
+    path: /ws
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: '[zyfxs] 🇺🇸_美国_youtube@资源分享师_102'
+  port: 443
+  reality-opts:
+    public-key: 6dc3iKXilOQpA_JFrKlk5-CsFjSmOm_5p0kSQcO9qi4
+  server: hostelers-vocatives.freevideochats.org
+  servername: rss.worldoftanks.com
+  skip-cert-verify: false
+  sni: rss.worldoftanks.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 54c41a92-0570-4b94-a423-c1346d3a7354
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: '[zyfxs] 🇹🇷_土耳其_youtube@资源分享师_103'
+  port: 443
+  reality-opts:
+    public-key: 6dc3iKXilOQpA_JFrKlk5-CsFjSmOm_5p0kSQcO9qi4
+  server: sawyers-debrief.sports-streams.org
+  servername: www.gr-cdn.com
+  skip-cert-verify: false
+  sni: www.gr-cdn.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 54c41a92-0570-4b94-a423-c1346d3a7354
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: '[zyfxs] 🇹🇷_土耳其_youtube@资源分享师_104'
+  port: 443
+  reality-opts:
+    public-key: 6dc3iKXilOQpA_JFrKlk5-CsFjSmOm_5p0kSQcO9qi4
+  server: 87.120.106.173
+  servername: www.gr-cdn.com
+  skip-cert-verify: false
+  sni: www.gr-cdn.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 54c41a92-0570-4b94-a423-c1346d3a7354
 proxy-groups:
 - name: 节点选择
   type: select
@@ -21799,65 +21793,61 @@ proxy-groups:
   - '[yudou] 俄罗斯(yudou99.com 玉豆分享) (4)'
   - '[yudou] 荷兰(yudou99.com 玉豆分享) (6)'
   - '[yudou] 波兰(yudou99.com 玉豆分享) (5)'
-  - '[zyfxs] 🇭🇰_香港_youtube@资源分享师_01'
-  - '[zyfxs] 🇯🇵_日本_youtube@资源分享师_02'
-  - '[zyfxs] 🇯🇵_日本_youtube@资源分享师_03'
-  - '[zyfxs] 🇹🇼_台湾_youtube@资源分享师_04'
-  - '[zyfxs] 🇺🇸_美国_youtube@资源分享师_05'
-  - '[zyfxs] 🇯🇵_日本_youtube@资源分享师_06'
-  - '[zyfxs] 🇸🇬_新加坡_youtube@资源分享师_08'
-  - '[zyfxs] 🇸🇬_新加坡_youtube@资源分享师_09'
-  - '[zyfxs] 🇰🇷_韩国_youtube@资源分享师_10'
-  - '[zyfxs] 🇺🇸_美国_youtube@资源分享师_11'
-  - '[zyfxs] 🇭🇰_香港_youtube@资源分享师_14'
-  - '[zyfxs] 🇰🇷_韩国_youtube@资源分享师_16'
-  - '[zyfxs] 🇭🇰_香港_youtube@资源分享师_17'
-  - '[zyfxs] 🇺🇸_美国_youtube@资源分享师_18'
-  - '[zyfxs] youtube@资源分享师_19'
-  - '[zyfxs] youtube@资源分享师_20'
-  - '[zyfxs] 🇩🇪_德国_youtube@资源分享师_24'
+  - '[zyfxs] 🇬🇧_英国_youtube@资源分享师_08'
+  - '[zyfxs] 🇺🇸_美国_youtube@资源分享师_09'
+  - '[zyfxs] 🇺🇸_美国_youtube@资源分享师_12'
+  - '[zyfxs] 🇷🇴_罗马尼亚_youtube@资源分享师_16'
+  - '[zyfxs] 🇯🇵_日本_youtube@资源分享师_20'
+  - '[zyfxs] 🇺🇸_美国_youtube@资源分享师_21'
+  - '[zyfxs] 🇩🇪_德国_youtube@资源分享师_23'
+  - '[zyfxs] 🇺🇸_美国_youtube@资源分享师_26'
   - '[zyfxs] 🇩🇪_德国_youtube@资源分享师_28'
-  - '[zyfxs] 🇺🇸_美国_youtube@资源分享师_29'
-  - '[zyfxs] youtube@资源分享师_30'
-  - '[zyfxs] 🇮🇪_爱尔兰_youtube@资源分享师_33'
-  - '[zyfxs] 🇨🇳_中国_youtube@资源分享师_34'
-  - '[zyfxs] 🇮🇪_爱尔兰_youtube@资源分享师_38'
-  - '[zyfxs] 🇩🇪_德国_youtube@资源分享师_41'
-  - '[zyfxs] 🇩🇪_德国_youtube@资源分享师_55'
-  - '[zyfxs] 🇩🇪_德国_youtube@资源分享师_57'
-  - '[zyfxs] 🇩🇪_德国_youtube@资源分享师_59'
-  - '[zyfxs] 🇩🇪_德国_youtube@资源分享师_60'
-  - '[zyfxs] 🇺🇸_美国_youtube@资源分享师_64'
-  - '[zyfxs] 🇩🇪_德国_youtube@资源分享师_65'
-  - '[zyfxs] 🇩🇪_德国_youtube@资源分享师_69'
-  - '[zyfxs] 🇩🇪_德国_youtube@资源分享师_71'
-  - '[zyfxs] 🇷🇺_俄罗斯_youtube@资源分享师_73'
-  - '[zyfxs] 🇳🇱_荷兰_youtube@资源分享师_74'
-  - '[zyfxs] 🇵🇱_波兰_youtube@资源分享师_76'
-  - '[zyfxs] 🇺🇸_美国_youtube@资源分享师_80'
-  - '[zyfxs] 🇩🇪_德国_youtube@资源分享师_82'
-  - '[zyfxs] 🇩🇪_德国_youtube@资源分享师_84'
-  - '[zyfxs] 🇯🇵_日本_youtube@资源分享师_89'
+  - '[zyfxs] 🇺🇸_美国_youtube@资源分享师_31'
+  - '[zyfxs] 🇺🇸_美国_youtube@资源分享师_32'
+  - '[zyfxs] 🇭🇰_香港_youtube@资源分享师_33'
+  - '[zyfxs] 🇩🇪_德国_youtube@资源分享师_34'
+  - '[zyfxs] 🇰🇷_韩国_youtube@资源分享师_37'
+  - '[zyfxs] 🇺🇸_美国_youtube@资源分享师_40'
+  - '[zyfxs] 🇹🇷_土耳其_youtube@资源分享师_41'
+  - '[zyfxs] 🇺🇸_美国_youtube@资源分享师_42'
+  - '[zyfxs] 🇺🇸_美国_youtube@资源分享师_44'
+  - '[zyfxs] 🇺🇸_美国_youtube@资源分享师_46'
+  - '[zyfxs] 🇺🇸_美国_youtube@资源分享师_48'
+  - '[zyfxs] 🇺🇸_美国_youtube@资源分享师_49'
+  - '[zyfxs] 🇺🇸_美国_youtube@资源分享师_50'
+  - '[zyfxs] 🇺🇸_美国_youtube@资源分享师_51'
+  - '[zyfxs] 🇸🇬_新加坡_youtube@资源分享师_52'
+  - '[zyfxs] 🇳🇱_荷兰_youtube@资源分享师_56'
+  - '[zyfxs] 🇹🇷_土耳其_youtube@资源分享师_58'
+  - '[zyfxs] 🇹🇷_土耳其_youtube@资源分享师_59'
+  - '[zyfxs] 🇹🇷_土耳其_youtube@资源分享师_62'
+  - '[zyfxs] 🇹🇷_土耳其_youtube@资源分享师_63'
+  - '[zyfxs] 🇹🇷_土耳其_youtube@资源分享师_65'
+  - '[zyfxs] 🇺🇸_美国_youtube@资源分享师_66'
+  - '[zyfxs] 🇺🇸_美国_youtube@资源分享师_73'
+  - '[zyfxs] 🇹🇷_土耳其_youtube@资源分享师_74'
+  - '[zyfxs] 🇹🇷_土耳其_youtube@资源分享师_75'
+  - '[zyfxs] 🇩🇪_德国_youtube@资源分享师_76'
+  - '[zyfxs] 🇹🇼_台湾_youtube@资源分享师_77'
+  - '[zyfxs] 🇩🇪_德国_youtube@资源分享师_78'
+  - '[zyfxs] 🇷🇺_俄罗斯_youtube@资源分享师_79'
+  - '[zyfxs] 🇩🇪_德国_youtube@资源分享师_80'
+  - '[zyfxs] 🇺🇸_美国_youtube@资源分享师_85'
+  - '[zyfxs] 🇹🇷_土耳其_youtube@资源分享师_87'
+  - '[zyfxs] 🇺🇸_美国_youtube@资源分享师_88'
+  - '[zyfxs] 🇹🇷_土耳其_youtube@资源分享师_89'
   - '[zyfxs] 🇺🇸_美国_youtube@资源分享师_90'
-  - '[zyfxs] 🇷🇺_俄罗斯_youtube@资源分享师_92'
-  - '[zyfxs] 🇦🇹_奥地利_youtube@资源分享师_96'
-  - '[zyfxs] 🇸🇰_斯洛伐克_youtube@资源分享师_101'
-  - '[zyfxs] 🇸🇪_瑞典_youtube@资源分享师_104'
-  - '[zyfxs] 🇳🇱_荷兰_youtube@资源分享师_106'
-  - '[zyfxs] 🇳🇱_荷兰_youtube@资源分享师_108'
-  - '[zyfxs] 🇯🇵_日本_youtube@资源分享师_109'
-  - '[zyfxs] 🇺🇸_美国_youtube@资源分享师_110'
-  - '[zyfxs] youtube@资源分享师_111'
-  - '[zyfxs] 🇦🇪_阿拉伯联合酋长国_youtube@资源分享师_112'
-  - '[zyfxs] 🇮🇷_伊朗_youtube@资源分享师_113'
-  - '[zyfxs] 🇮🇷_伊朗_youtube@资源分享师_124'
-  - '[zyfxs] 🇵🇱_波兰_youtube@资源分享师_126'
-  - '[zyfxs] 🇵🇱_波兰_youtube@资源分享师_127'
-  - '[zyfxs] 🇯🇵_日本_youtube@资源分享师_133'
-  - '[zyfxs] 🇵🇱_波兰_youtube@资源分享师_138'
-  - '[zyfxs] 🇯🇵_日本_youtube@资源分享师_143'
-  - '[zyfxs] 🇧🇷_巴西_youtube@资源分享师_148'
-  - '[zyfxs] 🇭🇰_香港_youtube@资源分享师_150'
-  - '[zyfxs] 🇯🇵_日本_youtube@资源分享师_153'
+  - '[zyfxs] 🇺🇸_美国_youtube@资源分享师_91'
+  - '[zyfxs] 🇹🇷_土耳其_youtube@资源分享师_94'
+  - '[zyfxs] 🇹🇷_土耳其_youtube@资源分享师_95'
+  - '[zyfxs] 🇺🇸_美国_youtube@资源分享师_96'
+  - '[zyfxs] 🇺🇸_美国_youtube@资源分享师_97'
+  - '[zyfxs] 🇺🇸_美国_youtube@资源分享师_98'
+  - '[zyfxs] 🇺🇸_美国_youtube@资源分享师_99'
+  - '[zyfxs] 🇹🇷_土耳其_youtube@资源分享师_100'
+  - '[zyfxs] 🇺🇸_美国_youtube@资源分享师_101'
+  - '[zyfxs] 🇺🇸_美国_youtube@资源分享师_102'
+  - '[zyfxs] 🇹🇷_土耳其_youtube@资源分享师_103'
+  - '[zyfxs] 🇹🇷_土耳其_youtube@资源分享师_104'
 rules:
 - MATCH,节点选择
