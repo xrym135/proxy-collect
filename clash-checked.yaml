@@ -69,22 +69,24 @@ proxies:
   type: vless
   udp: true
   uuid: 48ff2b70-e180-582f-8866-d9a2edeed5f5
-- cipher: chacha20-ietf-poly1305
-  name: '[85la] qilan.de | GB 286553 | 2.1MB/S HOST'
-  password: k1dBOmOB4oqi7Ump37a1bQ
-  port: 8080
-  server: 82.38.31.192
-  type: ss
-  udp: true
 - alterId: 0
   cipher: auto
-  name: '[85la] qilan.de | US VMESS 2383222 | 16.2MB/S HOST'
-  network: tcp
-  port: 18000
-  server: 84.17.41.2
+  client-fingerprint: chrome
+  name: '[85la] qilan.de | US VMESS 68906 | 2.2MB/S HOST'
+  network: ws
+  port: 8443
+  server: 172.67.161.144
+  servername: v2ray1.dozapp.xyz
+  skip-cert-verify: false
+  sni: v2ray1.dozapp.xyz
+  tls: true
   type: vmess
   udp: true
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
+  ws-opts:
+    headers:
+      Host: v2ray1.dozapp.xyz
+    path: /lMnsZUN4/
 - alterId: 0
   cipher: auto
   name: '[85la] qilan.de | US VMESS 1336899 | 4.0MB/S HOST'
@@ -126,6 +128,21 @@ proxies:
   server: 15.204.247.206
   type: ss
   udp: true
+- client-fingerprint: chrome
+  down: '100'
+  name: '[85la] qilan.de | NL HYSTERIA2 3738987 | 33.5MB/S HOST'
+  obfs: salamander
+  obfs-password: HysteriaHowdy
+  password: HowdyHysteria2023w0W
+  port: 8443
+  server: 51.15.19.206
+  servername: sni-here.com
+  skip-cert-verify: true
+  sni: sni-here.com
+  tls: true
+  type: hysteria2
+  udp: true
+  up: '30'
 - cipher: aes-128-cfb
   name: '[85la] qilan.de | NL 277439 | 2.0MB/S HOST'
   password: shadowsocks
@@ -151,19 +168,6 @@ proxies:
     headers:
       Host: v2ray1.dozapp.xyz
     path: /lMnsZUN4/
-- alterId: 0
-  cipher: auto
-  name: '[85la] qilan.de | IN VMESS 286791 | 40.1MB/S CORP'
-  network: ws
-  port: 80
-  server: 152.67.8.205
-  type: vmess
-  udp: true
-  uuid: 9db4c708-aef8-4359-821b-38e47990be0d
-  ws-opts:
-    headers:
-      Host: 152.67.8.205
-    path: /
 - alterId: 0
   cipher: auto
   name: '[85la] qilan.de | CA VMESS 3155844 | 5.7MB/S MOB'
@@ -227,6 +231,13 @@ proxies:
   udp: true
   uuid: d1a6a033-fdbd-46a6-a177-3370ba042b9f
 - cipher: chacha20-ietf-poly1305
+  name: '[85la] qilan.de | GB 286969 | 2.5MB/S HOST'
+  password: k1dBOmOB4oqi7Ump37a1bQ
+  port: 8080
+  server: 82.38.31.203
+  type: ss
+  udp: true
+- cipher: chacha20-ietf-poly1305
   name: '[85la] qilan.de | GB 408889 | 2.1MB/S HOST'
   password: k1dBOmOB4oqi7Ump37a1bQ
   port: 8080
@@ -251,13 +262,23 @@ proxies:
     headers:
       Host: guanwang.awsno.com
     path: /hls/cctv5phd.m3u8
-- cipher: chacha20-ietf-poly1305
-  name: '[85la] qilan.de | GB 285068 | 2.0MB/S HOST'
-  password: k1dBOmOB4oqi7Ump37a1bQ
-  port: 8080
-  server: 82.38.31.193
-  type: ss
+- cipher: none
+  client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  name: '[85la] qilan.de | CA VLESS 3738412 | 4.0MB/S HOST'
+  network: raw
+  port: 443
+  reality-opts:
+    public-key: uTmb-ytXsx8p0fkBz7A76SHpWk7_oVutIA4LGTE8BQk
+    short-id: f98843107912e782
+  server: 209.200.246.148
+  servername: www.cloudflare.com
+  skip-cert-verify: false
+  sni: www.cloudflare.com
+  tls: true
+  type: vless
   udp: true
+  uuid: ca52e2b6-fb9f-4dac-b6dc-49da9923f251
 - cipher: none
   client-fingerprint: chrome
   flow: xtls-rprx-vision
@@ -492,31 +513,10 @@ proxies:
   type: ss
   udp: true
 - cipher: chacha20-ietf-poly1305
-  name: '[85la] qilan.de | GB 286459 | 2.2MB/S HOST'
-  password: k1dBOmOB4oqi7Ump37a1bQ
-  port: 8080
-  server: 82.38.31.212
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: '[85la] qilan.de | CA 249830 | 2.7MB/S HOST'
-  password: Y6R9pAtvxxzmGC
-  port: 5000
-  server: 51.222.200.165
-  type: ss
-  udp: true
-- cipher: chacha20-ietf-poly1305
   name: '[85la] qilan.de | GB 349943 | 2.0MB/S HOST'
   password: k1dBOmOB4oqi7Ump37a1bQ
   port: 8080
   server: 82.38.31.204
-  type: ss
-  udp: true
-- cipher: chacha20-ietf-poly1305
-  name: '[85la] qilan.de | GB 286563 | 2.0MB/S HOST'
-  password: k1dBOmOB4oqi7Ump37a1bQ
-  port: 8080
-  server: 82.38.31.214
   type: ss
   udp: true
 - cipher: chacha20-ietf-poly1305
@@ -559,19 +559,6 @@ proxies:
   type: vless
   udp: true
   uuid: 1f8cf47a-b66a-4916-979f-26edfcf44eea
-- alterId: 0
-  cipher: auto
-  name: '[85la] qilan.de | KZ VMESS 3530368 | 4.0MB/S HOST'
-  network: ws
-  port: 80
-  server: 38.107.234.57
-  type: vmess
-  udp: true
-  uuid: 567f4be5-12ab-42e1-b8d9-db6fd1fdd31c
-  ws-opts:
-    headers:
-      Host: 3h-kazakhstan1.09vpn.com
-    path: /vmess/
 - cipher: chacha20-ietf-poly1305
   name: '[85la] qilan.de | GB 287163 | 2.2MB/S HOST'
   password: k1dBOmOB4oqi7Ump37a1bQ
@@ -595,25 +582,11 @@ proxies:
   type: vless
   udp: true
   uuid: 301d514e-4aa0-47b0-ba44-a0cb891cd52f
-- cipher: chacha20-ietf-poly1305
-  name: '[85la] qilan.de | NL 302221 | 1.9MB/S HOST'
-  password: oZIoA69Q8yhcQV8ka3Pa3A
-  port: 443
-  server: 193.29.139.235
-  type: ss
-  udp: true
 - cipher: rc4-md5
   name: '[85la] qilan.de | CA 3624479 | 3.6MB/S HOST'
   password: 14fFPrbezE3HDZzsMOr6
   port: 8080
   server: 138.197.141.58
-  type: ss
-  udp: true
-- cipher: chacha20-ietf-poly1305
-  name: '[85la] qilan.de | GB 408991 | 2.2MB/S HOST'
-  password: k1dBOmOB4oqi7Ump37a1bQ
-  port: 8080
-  server: 82.38.31.195
   type: ss
   udp: true
 - cipher: rc4-md5
@@ -658,13 +631,6 @@ proxies:
   server: 23.251.121.242
   type: ss
   udp: true
-- cipher: chacha20-ietf-poly1305
-  name: '[85la] qilan.de | NL 286687 | 2.1MB/S HOST'
-  password: QCXDxuDlTTMD7jtgHUjIoj
-  port: 8080
-  server: 193.29.139.168
-  type: ss
-  udp: true
 - client-fingerprint: chrome
   down: '100'
   name: '[85la] qilan.de | FR HYSTERIA2 3293721 | 5.9MB/S HOST'
@@ -676,38 +642,11 @@ proxies:
   type: hysteria2
   udp: true
   up: '30'
-- alterId: 0
-  cipher: auto
-  name: '[85la] qilan.de | US VMESS 7711 | 2.1MB/S CORP'
-  network: ws
-  port: 39495
-  server: 129.146.77.248
-  type: vmess
-  udp: true
-  uuid: f836c736-87fc-4fde-aabc-00857ecdff3e
-  ws-opts:
-    headers:
-      Host: 129.146.77.248
-    path: /cctv13.m3u8
-- cipher: chacha20-ietf-poly1305
-  name: '[85la] qilan.de | GB 286760 | 1.9MB/S HOST'
-  password: k1dBOmOB4oqi7Ump37a1bQ
-  port: 8080
-  server: 82.38.31.199
-  type: ss
-  udp: true
 - cipher: chacha20-ietf-poly1305
   name: '[85la] qilan.de | GB 350264 | 2.0MB/S HOST'
   password: k1dBOmOB4oqi7Ump37a1bQ
   port: 8080
   server: 82.38.31.181
-  type: ss
-  udp: true
-- cipher: chacha20-ietf-poly1305
-  name: '[85la] qilan.de | GB AA2B | 2.1MB/S HOST'
-  password: k1dBOmOB4oqi7Ump37a1bQ
-  port: 8080
-  server: 82.38.31.198
   type: ss
   udp: true
 - alterId: 0
@@ -1105,13 +1044,23 @@ proxies:
   tls: true
   type: hysteria
   up: '11'
-- cipher: 2022-blake3-chacha20-poly1305
-  name: '[datiya] 🇩🇪 德国2'
-  password: c/bwraFtXztWMXYr2+1fnF6F3sfTZSITFRjMt7P1upY=
-  port: 443
-  server: 34.247.66.20
-  type: ss
+- client-fingerprint: firefox
+  name: '[datiya] 🇰🇷 韩国2'
+  network: ws
+  port: 37020
+  server: 124.57.36.207
+  servername: firefly-free-nodes.pages.dev
+  skip-cert-verify: true
+  tfo: false
+  tls: true
+  type: vless
   udp: true
+  uuid: d9863405-25e6-4359-8fe4-2d7856c3fb1c
+  ws-opts:
+    headers:
+      Host: firefly-free-nodes.pages.dev
+    path: /
+    v2ray-http-upgrade: false
 - alterId: 0
   cipher: auto
   name: '[datiya] 🇺🇸 美国5'
@@ -1163,19 +1112,6 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
-  name: '[fxrj] 分享日记_4'
-  network: ws
-  port: 80
-  server: 172.111.146.64
-  servername: ''
-  skip-cert-verify: true
-  tls: false
-  type: vmess
-  uuid: 05b8c783-7f59-47f9-9923-06a465679f6a
-  ws-opts:
-    path: /vmess/
-- alterId: 0
-  cipher: auto
   name: '[fxrj] 分享日记_5'
   network: tcp
   port: 11371
@@ -1211,21 +1147,6 @@ proxies:
   tls: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: '[fxrj] 分享日记_8'
-  network: ws
-  port: 80
-  server: 47.86.198.75
-  servername: ''
-  skip-cert-verify: true
-  tls: false
-  type: vmess
-  uuid: f0d3987f-84f5-417d-95ad-2a2f3df2a00c
-  ws-opts:
-    headers:
-      host: realname.chinatelecomhk.com
-    path: /spn.html
 - alterId: 0
   cipher: auto
   name: '[fxrj] 分享日记_9'
@@ -1617,6 +1538,17 @@ proxies:
   tls: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: '[fxrj] 分享日记_53'
+  network: tcp
+  port: 48111
+  server: 129.146.143.80
+  servername: ''
+  skip-cert-verify: true
+  tls: false
+  type: vmess
+  uuid: d4603cc2-e0ee-4651-83f5-1db5b7168177
 - alterId: 0
   cipher: auto
   name: '[fxrj] 分享日记_54'
@@ -3463,21 +3395,6 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
-  name: '[fxrj] 分享日记_237'
-  network: ws
-  port: 8443
-  server: 188.114.97.3
-  servername: ''
-  skip-cert-verify: true
-  tls: true
-  type: vmess
-  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
-  ws-opts:
-    headers:
-      host: v2ray1.dozapp.xyz
-    path: /lMnsZUN4/
-- alterId: 0
-  cipher: auto
   name: '[fxrj] 分享日记_238'
   network: tcp
   port: 1270
@@ -4010,20 +3927,6 @@ proxies:
     path: /
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: '[fxrj] 分享日记_304'
-  network: tcp
-  port: 52014
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  server: 162.251.60.44
-  servername: cloudflare.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
   name: '[fxrj] 分享日记_305'
   network: tcp
   port: 52014
@@ -4078,6 +3981,19 @@ proxies:
   type: vless
   udp: true
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: '[fxrj] 分享日记_309'
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: Svl81isn16RPAFnjtmYw7A6TPnsEPLHuYYaJht65Rzc
+  server: 47.253.226.114
+  servername: www.cloudflare.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 055a1ce8-2a16-4a0d-a2c2-22826c9b2413
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
   name: '[fxrj] 分享日记_310'
@@ -4500,20 +4416,6 @@ proxies:
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
-  name: '[fxrj] 分享日记_359'
-  network: tcp
-  port: 8443
-  reality-opts:
-    public-key: yr_opKG6DGTppNDXkk-DhGSYJZXbb9o-caexk2FZO38
-    short-id: 8f3c6e2a1b5d4f09
-  server: cloud-de04.dynv6.net
-  servername: tradingview.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 1d1eda2e-0bd7-4478-877b-1c5425c6c4dd
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
   name: '[fxrj] 分享日记_360'
   network: tcp
   port: 443
@@ -4729,6 +4631,13 @@ proxies:
   sni: be1.vpnjantit.com
   type: trojan
   udp: true
+- name: '[fxrj] 分享日记_390'
+  password: eb2c21bf-ac84-442e-8869-c0f208ef9a4c
+  port: 8443
+  server: 135.126.18.11
+  skip-cert-verify: true
+  sni: fr.static-s3.org
+  type: hysteria2
 - name: '[fxrj] 分享日记_391'
   password: b652305a-0c63-4527-8cb3-0ea582076124
   port: 2443
@@ -4765,6 +4674,14 @@ proxies:
   skip-cert-verify: false
   sni: crosscards.site
   sub_tag: P002-260618
+  tls: true
+  type: http
+  udp: true
+- name: '[jcnode] 🇷🇴罗马尼亚RO001 1.96MB/s危险 TG@jcnode'
+  password: None
+  port: 9002
+  server: 193.176.84.23
+  skip-cert-verify: true
   tls: true
   type: http
   udp: true
@@ -4941,6 +4858,21 @@ proxies:
   type: http
   udp: true
   username: 'null'
+- name: '[jcnode] 🇷🇴罗马尼亚RO002 1.82MB/s危险 TG@jcnode'
+  port: 9002
+  server: 193.176.84.23
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: '[jcnode] 🇯🇵日本JP016 1.81MB/s纯净 TG@jcnode'
+  password: 'null'
+  port: 443
+  server: fan.571589.xyz
+  sni: fan.571589.xyz
+  tls: true
+  type: http
+  username: 'null'
 - name: '[jcnode] 🇺🇸美国US040 1.81MB/s危险 TG@jcnode'
   port: 9002
   server: 138.199.35.195
@@ -5078,6 +5010,13 @@ proxies:
   tls: true
   type: http
   udp: true
+- name: '[jcnode] 🇷🇴罗马尼亚RO003 1.75MB/s危险 TG@jcnode'
+  port: 9002
+  server: 193.176.84.20
+  skip-cert-verify: true
+  sni: www.bing.com
+  tls: true
+  type: http
 - name: '[jcnode] 🇺🇸美国US065 1.74MB/s危险 TG@jcnode'
   port: 9002
   server: 138.199.35.217
@@ -5090,6 +5029,13 @@ proxies:
   server: 138.199.35.207
   skip-cert-verify: true
   sni: 138.199.35.207
+  tls: true
+  type: http
+- name: '[jcnode] 🇷🇴罗马尼亚RO004 1.74MB/s危险 TG@jcnode'
+  port: 9002
+  server: 193.176.84.21
+  skip-cert-verify: true
+  sni: www.bing.com
   tls: true
   type: http
 - name: '[jcnode] 🇺🇸美国US070 1.72MB/s危险 TG@jcnode'
@@ -5132,6 +5078,14 @@ proxies:
   tls: true
   type: http
   username: 'null'
+- name: '[jcnode] 🇷🇴罗马尼亚RO005 1.72MB/s危险 TG@jcnode'
+  password: null
+  port: 9002
+  server: 193.176.84.26
+  skip-cert-verify: true
+  tls: true
+  type: http
+  username: null
 - name: '[jcnode] 🇺🇸美国US077 1.71MB/s危险 TG@jcnode'
   port: 9002
   server: 138.199.35.202
@@ -5179,6 +5133,22 @@ proxies:
   tls: true
   type: http
   udp: true
+- name: '[jcnode] 🇷🇴罗马尼亚RO006 1.69MB/s危险 TG@jcnode'
+  password: None
+  port: 9002
+  server: 193.176.84.20
+  skip-cert-verify: true
+  sub_tag: P002-260618
+  tls: true
+  type: http
+  udp: true
+- name: '[jcnode] 🇷🇴罗马尼亚RO007 1.68MB/s危险 TG@jcnode'
+  port: 9002
+  server: 193.176.84.24
+  skip-cert-verify: true
+  sni: www.bing.com
+  tls: true
+  type: http
 - name: '[jcnode] 🇺🇸美国US088 1.68MB/s危险 TG@jcnode'
   password: ''
   port: 9002
@@ -5197,6 +5167,15 @@ proxies:
   tls: true
   type: http
   username: null
+- name: '[jcnode] 🇷🇴罗马尼亚RO008 1.68MB/s危险 TG@jcnode'
+  password: 'null'
+  port: 9002
+  server: 193.176.84.27
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+  username: 'null'
 - name: '[jcnode] 🇺🇸美国US091 1.68MB/s危险 TG@jcnode'
   password: 'null'
   port: 9002
@@ -5221,6 +5200,13 @@ proxies:
   tls: true
   type: http
   username: 'null'
+- name: '[jcnode] 🇷🇴罗马尼亚RO010 1.67MB/s危险 TG@jcnode'
+  port: 9002
+  server: 193.176.84.22
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
 - name: '[jcnode] 🇺🇸美国US093 1.66MB/s危险 TG@jcnode'
   password: None
   port: 9002
@@ -5309,6 +5295,14 @@ proxies:
   tls: true
   type: http
   username: null
+- name: '[jcnode] 🇷🇴罗马尼亚RO013 1.64MB/s危险 TG@jcnode'
+  password: ''
+  port: 9002
+  server: 193.176.84.27
+  skip-cert-verify: true
+  tls: true
+  type: http
+  username: ''
 - name: '[jcnode] 🇺🇸美国US104 1.63MB/s危险 TG@jcnode'
   password: None
   port: 9002
@@ -5368,6 +5362,13 @@ proxies:
   tls: true
   type: http
   udp: true
+- name: '[jcnode] 🇷🇴罗马尼亚RO014 1.58MB/s危险 TG@jcnode'
+  port: 9002
+  server: 193.176.84.25
+  skip-cert-verify: true
+  sni: 193.176.84.25
+  tls: true
+  type: http
 - name: '[jcnode] 🇺🇸美国US121 1.58MB/s危险 TG@jcnode'
   port: 9002
   server: 138.199.35.213
@@ -5375,6 +5376,13 @@ proxies:
   tls: true
   type: http
   udp: true
+- name: '[jcnode] 🇷🇴罗马尼亚RO015 1.58MB/s危险 TG@jcnode'
+  port: 9002
+  server: 193.176.84.19
+  skip-cert-verify: true
+  sni: www.bing.com
+  tls: true
+  type: http
 - name: '[jcnode] 🇳🇱荷兰NL023 1.57MB/s危险 TG@jcnode'
   password: None
   port: 9002
@@ -5409,12 +5417,30 @@ proxies:
   tls: true
   type: http
   username: 'null'
+- name: '[jcnode] 🇷🇴罗马尼亚RO017 1.55MB/s危险 TG@jcnode'
+  password: None
+  port: 9002
+  server: 193.176.84.17
+  skip-cert-verify: true
+  sub_tag: P002-260618
+  tls: true
+  type: http
+  udp: true
 - name: '[jcnode] 🇺🇸美国US128 1.54MB/s危险 TG@jcnode'
   password: None
   port: 9002
   server: 138.199.35.207
   skip-cert-verify: true
   sub_tag: P002-260618
+  tls: true
+  type: http
+  udp: true
+- name: '[jcnode] 🇷🇴罗马尼亚RO018 1.54MB/s危险 TG@jcnode'
+  password: None
+  port: 9002
+  server: 193.176.84.22
+  skip-cert-verify: true
+  sub_tag: R002-260618
   tls: true
   type: http
   udp: true
@@ -5450,6 +5476,15 @@ proxies:
   tls: true
   type: http
   username: null
+- name: '[jcnode] 🇷🇴罗马尼亚RO021 1.48MB/s危险 TG@jcnode'
+  password: 'null'
+  port: 9002
+  server: 193.176.84.26
+  skip-cert-verify: true
+  sni: 193.176.84.26
+  tls: true
+  type: http
+  username: 'null'
 - name: '[jcnode] 🇳🇱荷兰NL029 1.47MB/s危险 TG@jcnode'
   password: ''
   port: 9002
@@ -5458,6 +5493,15 @@ proxies:
   tls: true
   type: http
   username: ''
+- name: '[jcnode] 🇷🇴罗马尼亚RO022 1.47MB/s危险 TG@jcnode'
+  password: None
+  port: 9002
+  server: 193.176.84.26
+  skip-cert-verify: true
+  sub_tag: P002-260618
+  tls: true
+  type: http
+  udp: true
 - name: '[jcnode] 🇵🇱波兰PL001 1.43MB/s中性 TG@jcnode'
   password: None
   port: 443
@@ -5476,6 +5520,16 @@ proxies:
   tls: true
   type: http
   udp: true
+- name: '[jcnode] 🇷🇴罗马尼亚RO027 1.36MB/s危险 TG@jcnode'
+  password: ''
+  port: 9002
+  server: 193.176.84.16
+  skip-cert-verify: true
+  sub_tag: P002-260618
+  tls: true
+  type: http
+  udp: true
+  username: ''
 - name: '[jcnode] 🇫🇷法国FR004 1.33MB/s中性 TG@jcnode'
   port: 443
   server: 103.82.101.43
@@ -5491,6 +5545,24 @@ proxies:
   tls: true
   type: http
   username: 'null'
+- name: '[jcnode] 🇷🇴罗马尼亚RO031 1.3MB/s危险 TG@jcnode'
+  password: None
+  port: 9002
+  server: 193.176.84.25
+  skip-cert-verify: true
+  sub_tag: R002-260618
+  tls: true
+  type: http
+  udp: true
+- name: '[jcnode] 🇷🇴罗马尼亚RO032 1.28MB/s危险 TG@jcnode'
+  password: None
+  port: 9002
+  server: 193.176.84.16
+  skip-cert-verify: true
+  sub_tag: P002-260618
+  tls: true
+  type: http
+  udp: true
 - name: '[jcnode] 🇳🇱荷兰NL040 1.26MB/s危险 TG@jcnode'
   password: None
   port: 9002
@@ -5499,12 +5571,30 @@ proxies:
   tls: true
   type: http
   username: null
-- name: '[jcnode] 🇩🇪德国DE005 1.21MB/s危险 TG@jcnode'
-  port: 443
-  server: 185.44.107.166
+- name: '[jcnode] 🇷🇴罗马尼亚RO038 1.17MB/s危险 TG@jcnode'
+  port: 9002
+  server: 193.176.84.17
   skip-cert-verify: true
   tls: true
   type: http
+  udp: true
+- name: '[jcnode] 🇷🇴罗马尼亚RO039 1.14MB/s危险 TG@jcnode'
+  password: None
+  port: 9002
+  server: 193.176.84.19
+  skip-cert-verify: true
+  sub_tag: P002-260618
+  tls: true
+  type: http
+  udp: true
+- name: '[jcnode] 🇷🇴罗马尼亚RO040 1.09MB/s危险 TG@jcnode'
+  password: None
+  port: 9002
+  server: 193.176.84.21
+  skip-cert-verify: true
+  tls: true
+  type: http
+  username: null
 - name: '[jcnode] 🇳🇱荷兰NL045 1.07MB/s危险 TG@jcnode'
   password: None
   port: 443
@@ -5526,6 +5616,14 @@ proxies:
   tls: true
   type: http
   username: testuser1
+- name: '[jcnode] 🇷🇴罗马尼亚RO047 0.63MB/s危险 TG@jcnode'
+  password: 'null'
+  port: 9002
+  server: 193.176.84.22
+  skip-cert-verify: true
+  tls: true
+  type: http
+  username: 'null'
 - name: '[jcnode] 🇳🇱荷兰NL053 0.42MB/s中性 TG@jcnode'
   port: 443
   server: 185.140.209.235
@@ -5625,6 +5723,14 @@ proxies:
   tls: true
   type: http
   username: 'null'
+- name: '[jcnode] 🇷🇴罗马尼亚RO049 测速未知危险 TG@jcnode'
+  password: None
+  port: 9002
+  server: 193.176.84.37
+  skip-cert-verify: true
+  tls: true
+  type: http
+  username: null
 - name: '[jcnode] 🇷🇴罗马尼亚RO050 测速未知危险 TG@jcnode'
   port: 9002
   server: 193.176.84.39
@@ -5632,6 +5738,16 @@ proxies:
   tls: true
   type: http
   udp: true
+- name: '[jcnode] 🇷🇴罗马尼亚RO052 测速未知危险 TG@jcnode'
+  password: 'null'
+  port: 9002
+  server: 193.176.84.40
+  skip-cert-verify: true
+  sub_tag: R002-260618
+  tls: true
+  type: http
+  udp: true
+  username: 'null'
 - name: '[jcnode] 🇷🇴罗马尼亚RO053 测速未知危险 TG@jcnode'
   password: None
   port: 9002
@@ -5650,6 +5766,31 @@ proxies:
   tls: true
   type: http
   username: null
+- name: '[jcnode] 🇷🇴罗马尼亚RO054 测速未知危险 TG@jcnode'
+  password: None
+  port: 9002
+  server: 193.176.84.34
+  skip-cert-verify: true
+  sub_tag: P002-260618
+  tls: true
+  type: http
+  udp: true
+- name: '[jcnode] 🇷🇴罗马尼亚RO055 测速未知危险 TG@jcnode'
+  password: None
+  port: 9002
+  server: 193.176.84.40
+  skip-cert-verify: true
+  sub_tag: P002-260618
+  tls: true
+  type: http
+  udp: true
+- name: '[jcnode] 🇷🇴罗马尼亚RO057 测速未知危险 TG@jcnode'
+  port: 9002
+  server: 193.176.84.40
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
 - name: '[jcnode] 🇷🇴罗马尼亚RO060 测速未知危险 TG@jcnode'
   port: 9002
   server: 193.176.84.29
@@ -5662,6 +5803,13 @@ proxies:
   port: 9002
   server: 193.176.84.32
   skip-cert-verify: true
+  tls: true
+  type: http
+- name: '[jcnode] 🇷🇴罗马尼亚RO062 测速未知危险 TG@jcnode'
+  port: 9002
+  server: 193.176.84.37
+  skip-cert-verify: true
+  sni: www.bing.com
   tls: true
   type: http
 - name: '[jcnode] 🇳🇱荷兰NL074 测速未知危险 TG@jcnode'
@@ -5687,6 +5835,30 @@ proxies:
   tls: true
   type: http
   username: null
+- name: '[jcnode] 🇷🇴罗马尼亚RO070 测速未知危险 TG@jcnode'
+  password: None
+  port: 9002
+  server: 193.176.84.36
+  skip-cert-verify: true
+  sub_tag: P002-260618
+  tls: true
+  type: http
+  udp: true
+- name: '[jcnode] 🇷🇴罗马尼亚RO071 测速未知危险 TG@jcnode'
+  password: ''
+  port: 9002
+  server: 193.176.84.35
+  skip-cert-verify: true
+  tls: true
+  type: http
+  username: ''
+- name: '[jcnode] 🇷🇴罗马尼亚RO075 测速未知危险 TG@jcnode'
+  port: 9002
+  server: 193.176.84.38
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
 - name: '[jcnode] 🇷🇴罗马尼亚RO076 测速未知危险 TG@jcnode'
   password: 'null'
   port: 9002
@@ -5695,6 +5867,13 @@ proxies:
   tls: true
   type: http
   username: 'null'
+- name: '[jcnode] 🇷🇴罗马尼亚RO078 测速未知危险 TG@jcnode'
+  port: 9002
+  server: 193.176.84.36
+  skip-cert-verify: true
+  sni: www.bing.com
+  tls: true
+  type: http
 - name: '[jcnode] 🇺🇸美国US231 测速未知中性 TG@jcnode'
   password: None
   port: 443
@@ -5703,6 +5882,76 @@ proxies:
   tls: true
   type: http
   username: null
+- name: '[jcnode] 🇷🇴罗马尼亚RO080 测速未知危险 TG@jcnode'
+  password: None
+  port: 9002
+  server: 193.176.84.30
+  skip-cert-verify: true
+  sub_tag: P002-260618
+  tls: true
+  type: http
+  udp: true
+- name: '[jcnode] 🇷🇴罗马尼亚RO082 测速未知危险 TG@jcnode'
+  port: 9002
+  server: 193.176.84.30
+  skip-cert-verify: true
+  tls: true
+  type: http
+- name: '[jcnode] 🇷🇴罗马尼亚RO083 测速未知危险 TG@jcnode'
+  password: None
+  port: 9002
+  server: 193.176.84.38
+  skip-cert-verify: true
+  sub_tag: P002-260618
+  tls: true
+  type: http
+  udp: true
+- name: '[jcnode] 🇷🇴罗马尼亚RO086 测速未知危险 TG@jcnode'
+  password: None
+  port: 9002
+  server: 193.176.84.31
+  skip-cert-verify: true
+  tls: true
+  type: http
+  username: ''
+- name: '[jcnode] 🇷🇴罗马尼亚RO087 测速未知危险 TG@jcnode'
+  password: 'null'
+  port: 9002
+  server: 193.176.84.30
+  skip-cert-verify: true
+  tls: true
+  type: http
+  username: 'null'
+- name: '[jcnode] 🇲🇽墨西哥MX003 测速未知中性 TG@jcnode'
+  port: 443
+  server: 45.134.9.41
+  skip-cert-verify: true
+  sni: 991cc80f13caf81d3426ddebb2da7f49-240d6105b6ef86f0.apache-iv.com
+  tls: true
+  type: http
+- name: '[jcnode] 🇷🇴罗马尼亚RO088 测速未知危险 TG@jcnode'
+  port: 9002
+  server: 193.176.84.34
+  skip-cert-verify: true
+  tls: true
+  type: http
+- name: '[jcnode] 🇷🇴罗马尼亚RO090 测速未知危险 TG@jcnode'
+  password: 'null'
+  port: 9002
+  server: 193.176.84.36
+  skip-cert-verify: true
+  sub_tag: K001-260618
+  tls: true
+  type: http
+  udp: true
+  username: 'null'
+- name: '[jcnode] 🇺🇸美国US243 测速未知 TG@jcnode'
+  password: test123
+  port: 1080
+  server: 104.168.249.36
+  skip-cert-verify: true
+  type: socks5
+  username: test123
 - name: '[jcnode] 🇩🇪德国DE040 测速未知中性 TG@jcnode'
   password: e4b72b531a2d10900519
   port: 443
@@ -5713,6 +5962,13 @@ proxies:
   type: http
   udp: true
   username: testuser1
+- name: '[jcnode] 🇷🇴罗马尼亚RO091 测速未知危险 TG@jcnode'
+  port: 9002
+  server: 193.176.84.31
+  skip-cert-verify: true
+  sni: www.bing.com
+  tls: true
+  type: http
 - name: '[jcnode] 🇷🇴罗马尼亚RO094 测速未知危险 TG@jcnode'
   password: 'null'
   port: 9002
@@ -5822,6 +6078,25 @@ proxies:
   server: 82.153.62.9
   type: ss
   udp: true
+- client-fingerprint: chrome
+  encryption: none
+  name: '[qfzyfx] 青枫资源分享@QFZYFX 🇯🇵JP_3|1.1MB/s|GPT⁺-JP|YT-JP|NF-JP|D+-JP|GM-JP|6%'
+  network: ws
+  packet-encoding: xudp
+  port: 26418
+  server: 154.31.112.237
+  servername: wkytah9k8oggj60.qzfi0skkopy875xhtc0l9pwds.workers.dev
+  tls: true
+  type: vless
+  udp: true
+  uuid: 3bc49f62-2cc0-4d2c-90ef-1460b7ca6a01
+  ws-opts:
+    headers:
+      Host: wkytah9k8oggj60.qzfi0skkopy875xhtc0l9pwds.workers.dev
+      User-Agent: Mozilla/5.0 (Windows NT 10.0; WOW64) AppleWebKit/537.36 (KHTML,
+        like Gecko) Chrome/55.0.2883.87 Safari/537.36
+    path: /@Marisa_kristi
+  xudp: true
 - cipher: aes-256-gcm
   name: '[qfzyfx] 青枫资源分享@QFZYFX 🇪🇸ES_1|260KB/s|GPT⁺-ES|YT-IN|NF-US|GM-IN|50%'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
@@ -5864,6 +6139,25 @@ proxies:
   server: 202.50.253.81
   type: ss
   udp: true
+- client-fingerprint: chrome
+  encryption: none
+  name: '[qfzyfx] 青枫资源分享@QFZYFX 🇸🇬SG_5|2.1MB/s|YT-SG|NF-SG|D+-SG|GM-SG|6%'
+  network: ws
+  packet-encoding: xudp
+  port: 443
+  server: 104.17.147.22
+  servername: wallweb7.pages.dev
+  tls: true
+  type: vless
+  udp: true
+  uuid: bf20cf5a-30c1-4022-9bcb-ba798ad51531
+  ws-opts:
+    headers:
+      Host: wallweb7.pages.dev
+      User-Agent: Mozilla/5.0 (Windows NT 6.3; Win64; x64) AppleWebKit/537.36 (KHTML,
+        like Gecko) Chrome/70.0.3538.77 Safari/537.36
+    path: /
+  xudp: true
 - client-fingerprint: chrome
   encryption: none
   flow: xtls-rprx-vision
@@ -6126,6 +6420,44 @@ proxies:
   type: vless
   udp: true
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  xudp: true
+- client-fingerprint: chrome
+  encryption: none
+  name: '[qfzyfx] 青枫资源分享@QFZYFX 🇸🇬SG_8|1.2MB/s|YT-SG|NF-SG|D+-SG|GM-SG|6%'
+  network: ws
+  packet-encoding: xudp
+  port: 443
+  server: 172.67.74.32
+  servername: wallweb7.pages.dev
+  tls: true
+  type: vless
+  udp: true
+  uuid: bf20cf5a-30c1-4022-9bcb-ba798ad51531
+  ws-opts:
+    headers:
+      Host: wallweb7.pages.dev
+      User-Agent: Mozilla/5.0 (Windows NT 6.1; WOW64) AppleWebKit/537.36 (KHTML, like
+        Gecko) Chrome/53.0.2785.143 Safari/537.36
+    path: /
+  xudp: true
+- client-fingerprint: chrome
+  encryption: none
+  name: '[qfzyfx] 青枫资源分享@QFZYFX 🇯🇵JP_4|1.4MB/s|GPT⁺-JP|YT-JP|NF-JP|D+-JP|GM-JP|6%'
+  network: ws
+  packet-encoding: xudp
+  port: 26418
+  server: 154.31.112.237
+  servername: o-85ley6knn8ut.6nvkygqh144t7xtdyvh0y3o4gzo3ujhnk8n.workers.dev
+  tls: true
+  type: vless
+  udp: true
+  uuid: de09b29d-89f2-4da4-8fc0-053a8fa0059b
+  ws-opts:
+    headers:
+      Host: o-85ley6knn8ut.6nvkygqh144t7xtdyvh0y3o4gzo3ujhnk8n.workers.dev
+      User-Agent: Mozilla/5.0 (Windows NT 6.1; Win64; x64) AppleWebKit/537.36 (KHTML,
+        like Gecko) Chrome/69.0.3497.100 Safari/537.36
+    path: /@Marisa_kristi
   xudp: true
 - client-fingerprint: random
   encryption: none
@@ -6390,6 +6722,46 @@ proxies:
   udp: true
 - client-fingerprint: chrome
   encryption: none
+  name: '[qfzyfx] 青枫资源分享@QFZYFX 🇸🇬SG_22|1.5MB/s|GPT⁺-SG|YT-SG|NF-SG|D+-SG|GM-SG|6%'
+  network: ws
+  packet-encoding: xudp
+  port: 443
+  server: web-tomcat.pages.dev
+  servername: web-tomcat.pages.dev
+  tls: true
+  type: vless
+  udp: true
+  uuid: 2cf94f4d-9d5b-49ca-81a3-ddc0529a2dac
+  ws-opts:
+    headers:
+      Host: web-tomcat.pages.dev
+      User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
+        like Gecko) Chrome/67.0.3396.87 Safari/537.36
+    path: /
+  xudp: true
+- client-fingerprint: chrome
+  encryption: none
+  name: '[qfzyfx] 青枫资源分享@QFZYFX 🇸🇬SG_23|1.6MB/s|YT-SG|NF-SG|D+-SG|GM-SG|6%'
+  network: ws
+  packet-encoding: xudp
+  port: 443
+  server: 172.66.47.178
+  servername: 14f7f5f0.mrbl69black.pages.dev
+  tls: true
+  type: vless
+  udp: true
+  uuid: 0d5a2112-789f-4755-88e6-61a1a8f8067b
+  ws-opts:
+    early-data-header-name: Sec-WebSocket-Protocol
+    headers:
+      Host: 14f7f5f0.mrbl69black.pages.dev
+      User-Agent: Mozilla/5.0 (Windows NT 6.1) AppleWebKit/537.36 (KHTML, like Gecko)
+        Chrome/39.0.2171.95 Safari/537.36
+    max-early-data: 2560
+    path: /i0ihonn0tga2xaoo
+  xudp: true
+- client-fingerprint: chrome
+  encryption: none
   flow: xtls-rprx-vision
   name: '[qfzyfx] 青枫资源分享@QFZYFX 🇩🇪DE_8|223KB/s|GPT⁺-DE|YT-DE|NF-DE|GM-DE|100%'
   network: tcp
@@ -6404,6 +6776,44 @@ proxies:
   type: vless
   udp: true
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  xudp: true
+- client-fingerprint: chrome
+  encryption: none
+  name: '[qfzyfx] 青枫资源分享@QFZYFX 🇸🇬SG_24|1.1MB/s|GPT⁺-SG|YT-SG|NF-SG|D+-SG|GM-SG|6%'
+  network: ws
+  packet-encoding: xudp
+  port: 8443
+  server: 188.114.99.137
+  servername: vp17.1145678.xyz
+  tls: true
+  type: vless
+  udp: true
+  uuid: 5d7b401c-78fa-4254-872e-6d42bf7e75ec
+  ws-opts:
+    headers:
+      Host: vp17.1145678.xyz
+      User-Agent: Mozilla/5.0 (Windows NT 10.0; WOW64) AppleWebKit/537.36 (KHTML,
+        like Gecko) Chrome/70.0.3538.67 Safari/537.36
+    path: /class/toolfp=chrome
+  xudp: true
+- client-fingerprint: chrome
+  encryption: none
+  name: '[qfzyfx] 青枫资源分享@QFZYFX 🇸🇬SG_25|575KB/s|GPT⁺-SG|YT-SG|NF-SG|D+-SG|GM-SG|6%'
+  network: ws
+  packet-encoding: xudp
+  port: 8443
+  server: 104.18.190.52
+  servername: wallweb-boi.pages.dev
+  tls: true
+  type: vless
+  udp: true
+  uuid: 8895be79-9817-4011-b81a-14a35a3d328e
+  ws-opts:
+    headers:
+      Host: wallweb-boi.pages.dev
+      User-Agent: Mozilla/5.0 (Windows NT 6.1; WOW64) AppleWebKit/537.36 (KHTML, like
+        Gecko) Chrome/48.0.2564.109 Safari/537.36
+    path: /
   xudp: true
 - client-fingerprint: random
   encryption: none
@@ -6552,6 +6962,25 @@ proxies:
   type: http
   udp: true
   username: ''
+- client-fingerprint: chrome
+  encryption: none
+  name: '[qfzyfx] 青枫资源分享@QFZYFX 🇯🇵JP_5|1.3MB/s|GPT⁺-JP|YT-JP|NF-JP|D+-JP|GM-JP|6%'
+  network: ws
+  packet-encoding: xudp
+  port: 26418
+  server: 154.31.112.237
+  servername: o-85ley6knn8ut.6nvkygqh144t7xtdyvh0y3o4gzo3ujhnk8n.workers.dev
+  tls: true
+  type: vless
+  udp: true
+  uuid: e725a834-8df7-4111-b556-eb6e4a447d00
+  ws-opts:
+    headers:
+      Host: o-85ley6knn8ut.6nvkygqh144t7xtdyvh0y3o4gzo3ujhnk8n.workers.dev
+      User-Agent: Mozilla/5.0 (Windows NT 6.1; Win64; x64) AppleWebKit/537.36 (KHTML,
+        like Gecko) Chrome/55.0.2883.87 Safari/537.36
+    path: /@Marisa_kristi
+  xudp: true
 - name: '[qfzyfx] 青枫资源分享@QFZYFX 🇸🇬SG_27|1.2MB/s|GPT⁺-SG|YT-SG|NF-SG|D+-SG|GM-SG|33%'
   password: ''
   port: 443
@@ -6610,6 +7039,25 @@ proxies:
   type: vless
   udp: true
   uuid: 35d4f917-83ff-479e-97f1-a8c83778c33d
+  xudp: true
+- client-fingerprint: chrome
+  encryption: none
+  name: '[qfzyfx] 青枫资源分享@QFZYFX 🇸🇬SG_33|1.5MB/s|GPT⁺-SG|YT-SG|NF-SG|D+-SG|GM-SG|6%'
+  network: ws
+  packet-encoding: xudp
+  port: 2083
+  server: 104.17.167.185
+  servername: vp21.cc.cd
+  tls: true
+  type: vless
+  udp: true
+  uuid: 7b102311-43fd-4e8f-877e-8090623c101d
+  ws-opts:
+    headers:
+      Host: vp21.cc.cd
+      User-Agent: Mozilla/5.0 (Windows NT 5.1) AppleWebKit/537.36 (KHTML, like Gecko)
+        Chrome/46.0.2490.71 Safari/537.36
+    path: /fp=chrome
   xudp: true
 - alterId: '0'
   cipher: auto
@@ -6710,6 +7158,100 @@ proxies:
   udp: true
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   xudp: true
+- client-fingerprint: chrome
+  encryption: none
+  name: '[qfzyfx] 青枫资源分享@QFZYFX 🇸🇬SG_35|174KB/s|GPT⁺-SG|YT-SG|NF-SG|D+-SG|GM-SG|6%'
+  network: ws
+  packet-encoding: xudp
+  port: 8443
+  server: 162.159.135.234
+  servername: vp17.1145678.xyz
+  tls: true
+  type: vless
+  udp: true
+  uuid: 5d7b401c-78fa-4254-872e-6d42bf7e75ec
+  ws-opts:
+    headers:
+      Host: vp17.1145678.xyz
+      User-Agent: Mozilla/5.0 (Windows NT 6.1; WOW64) AppleWebKit/537.36 (KHTML, like
+        Gecko) Chrome/36.0.1985.125 Safari/537.36
+    path: /class/toolfp
+  xudp: true
+- client-fingerprint: chrome
+  name: '[qfzyfx] 青枫资源分享@QFZYFX 🇸🇬SG_36|1.8MB/s|GPT⁺-SG|YT-SG|NF-SG|D+-SG|GM-SG|6%'
+  network: ws
+  password: 273e3ba1-ef63-47c1-88db-c368bf1e8736
+  port: 443
+  server: 172.66.147.167
+  skip-cert-verify: false
+  sni: musetest.pages.dev
+  type: trojan
+  udp: true
+  ws-opts:
+    headers:
+      User-Agent: Mozilla/5.0 (Linux; Android 4.4.2; de-de; SAMSUNG GT-I9195 Build/KOT49H)
+        AppleWebKit/537.36 (KHTML, like Gecko) Version/1.5 Chrome/28.0.1500.94 Mobile
+        Safari/537.36
+    path: /
+- client-fingerprint: unsafe
+  encryption: none
+  name: '[qfzyfx] 青枫资源分享@QFZYFX 🇸🇬SG_37|2.0MB/s|GPT⁺-SG|YT-SG|NF-SG|D+-SG|GM-SG|6%'
+  network: ws
+  packet-encoding: xudp
+  port: 443
+  server: 188.114.97.6
+  servername: courses.mftplus.qzz.io
+  tls: true
+  type: vless
+  udp: true
+  uuid: b9ede7a5-5b4b-4aee-ac37-2c307e587e47
+  ws-opts:
+    headers:
+      Host: courses.mftplus.qzz.io
+      User-Agent: Mozilla/5.0 (Linux; Android 6.0.1; CPH1607 Build/MMB29M; wv) AppleWebKit/537.36
+        (KHTML, like Gecko) Version/4.0 Chrome/63.0.3239.111 Mobile Safari/537.36
+    path: /eyJqdW5rIjoidVkzQm1ROUg4dyIsInByb3RvY29sIjoidmwiLCJtb2RlIjoicHJveHlpcCIsInBhbmVsSVBzIjpbXX0=
+  xudp: true
+- client-fingerprint: chrome
+  encryption: none
+  name: '[qfzyfx] 青枫资源分享@QFZYFX 🇸🇬SG_38|1.3MB/s|YT-SG|NF-SG|D+-SG|GM-SG|6%'
+  network: ws
+  packet-encoding: xudp
+  port: 2096
+  server: 188.114.97.6
+  servername: levikoconfig.levikogjgfdd.ir
+  tls: true
+  type: vless
+  udp: true
+  uuid: 50414e45-4c5f-5a45-5553-6f51879c0594
+  ws-opts:
+    headers:
+      Host: levikoconfig.levikogjgfdd.ir
+      User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
+        like Gecko) Chrome/62.0.3202.89 Safari/537.36
+    path: /
+  xudp: true
+- client-fingerprint: chrome
+  encryption: none
+  name: '[qfzyfx] 青枫资源分享@QFZYFX 🇸🇬SG_39|292KB/s|GPT-SG|YT-SG|NF-SG|D+-SG|GM-SG|6%'
+  network: ws
+  packet-encoding: xudp
+  port: 443
+  server: 188.114.97.6
+  servername: pmpmppm.pages.dev
+  tls: true
+  type: vless
+  udp: true
+  uuid: 87c467e9-f0af-4b03-8fbd-65fd375d3a26
+  ws-opts:
+    early-data-header-name: Sec-WebSocket-Protocol
+    headers:
+      Host: pmpmppm.pages.dev
+      User-Agent: Mozilla/5.0 (Windows NT 6.1; WOW64) AppleWebKit/537.36 (KHTML, like
+        Gecko) Chrome/41.0.2272.118 Safari/537.36
+    max-early-data: 2048
+    path: /
+  xudp: true
 - name: '[qfzyfx] 青枫资源分享@QFZYFX 🇵🇭PH_1|967KB/s|GPT⁺-PH|YT-US|NF-HK|D+-PH|GM-US|0%'
   password: jpmqsctc
   port: 42000
@@ -6754,6 +7296,23 @@ proxies:
   type: vmess
   udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  xudp: true
+- client-fingerprint: firefox
+  encryption: none
+  flow: xtls-rprx-vision
+  name: '[qfzyfx] 青枫资源分享@QFZYFX 🇧🇬BG_1|407KB/s|GPT⁺-BG|YT-RU|NF-BG|D+-IT|6%'
+  network: tcp
+  packet-encoding: xudp
+  port: 443
+  reality-opts:
+    public-key: yZuRk-wlaVq72CKdr_z9L33HUE2zNYJxjX0GfvwlJwM
+    short-id: bf1e9d96359b4450
+  server: 45.137.201.93
+  servername: bl3-mwscloud.msemse.ru
+  tls: true
+  type: vless
+  udp: true
+  uuid: 06285b43-b428-4512-9e49-715154406d4a
   xudp: true
 - client-fingerprint: chrome
   encryption: none
@@ -6921,6 +7480,84 @@ proxies:
   type: http
   udp: true
   username: ''
+- client-fingerprint: chrome
+  encryption: none
+  name: '[qfzyfx] 青枫资源分享@QFZYFX 🇸🇬SG_47|1.8MB/s|GPT⁺-SG|YT-SG|NF-SG|D+-SG|GM-SG|6%'
+  network: ws
+  packet-encoding: xudp
+  port: 8443
+  server: 162.159.138.144
+  servername: iok990.pages.dev
+  tls: true
+  type: vless
+  udp: true
+  uuid: 13a35482-25e7-4939-831f-4fb3b70c493a
+  ws-opts:
+    headers:
+      Host: iok990.pages.dev
+      User-Agent: Mozilla/5.0 (Linux; Android 7.0; BLL-L22 Build/HUAWEIBLL-L22) AppleWebKit/537.36
+        (KHTML, like Gecko) Chrome/55.0.2883.91 Mobile Safari/537.36
+    path: /
+  xudp: true
+- client-fingerprint: chrome
+  encryption: none
+  name: '[qfzyfx] 青枫资源分享@QFZYFX 🇸🇬SG_48|1.7MB/s|YT-SG|NF-SG|D+-SG|GM-SG|6%'
+  network: ws
+  packet-encoding: xudp
+  port: 443
+  server: 104.24.225.89
+  servername: ghzo7q51sn2b5e2i1670v7dmx.pages.dev
+  tls: true
+  type: vless
+  udp: true
+  uuid: dbbed131-4ae8-4297-a102-438a2e19b0d9
+  ws-opts:
+    headers:
+      Host: ghzo7q51sn2b5e2i1670v7dmx.pages.dev
+      User-Agent: Mozilla/5.0 (Windows NT 10.0) AppleWebKit/537.36 (KHTML, like Gecko)
+        Chrome/70.0.3538.67 Safari/537.36
+    path: /vl/c5r0drvdsoezo90ujw3stijxlpfwzod?ed=2560fp=chrome
+  xudp: true
+- client-fingerprint: chrome
+  encryption: none
+  name: '[qfzyfx] 青枫资源分享@QFZYFX 🇸🇬SG_49|1.3MB/s|YT-SG|NF-SG|D+-SG|GM-SG|6%'
+  network: ws
+  packet-encoding: xudp
+  port: 2087
+  server: 104.16.183.101
+  servername: ghzo7q51sn2b5e2i1670v7dmx.pages.dev
+  tls: true
+  type: vless
+  udp: true
+  uuid: dbbed131-4ae8-4297-a102-438a2e19b0d9
+  ws-opts:
+    early-data-header-name: Sec-WebSocket-Protocol
+    headers:
+      Host: ghzo7q51sn2b5e2i1670v7dmx.pages.dev
+      User-Agent: Mozilla/5.0 (Windows NT 6.1) AppleWebKit/537.36 (KHTML, like Gecko)
+        Chrome/56.0.2924.87 Safari/537.36
+    max-early-data: 2560
+    path: /vl/c5r0drvdsoezo90ujw3stijxlpfwzod
+  xudp: true
+- client-fingerprint: chrome
+  encryption: none
+  name: '[qfzyfx] 青枫资源分享@QFZYFX 🇸🇬SG_51|1.0MB/s|GPT⁺-SG|YT-SG|NF-SG|D+-SG|GM-SG|6%'
+  network: ws
+  packet-encoding: xudp
+  port: 443
+  server: 162.159.130.234
+  servername: v2n1.11676767.xyz
+  tls: true
+  type: vless
+  udp: true
+  uuid: 5d7b401c-78fa-4254-872e-6d42bf7e75ec
+  ws-opts:
+    headers:
+      Host: v2n1.11676767.xyz
+      User-Agent: Mozilla/5.0 (Linux; Android 7.0; Redmi Note 4 Build/NRD90M) AppleWebKit/537.36
+        (KHTML, like Gecko) Chrome/63.0.3239.111 Mobile Safari/537.36
+    path: /static/cart
+  xudp: true
 - cipher: aes-256-gcm
   name: '[qfzyfx] 青枫资源分享@QFZYFX 🇨🇱CL_1|282KB/s|GPT⁺-CL|YT-GB|NF-CL|D+-CL|GM-GB|66%'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
@@ -6944,6 +7581,61 @@ proxies:
   type: vless
   udp: true
   uuid: 0a769f28-2789-49bf-97ce-e7d6bb736577
+  xudp: true
+- client-fingerprint: chrome
+  encryption: none
+  name: '[qfzyfx] 青枫资源分享@QFZYFX 🇸🇬SG_52|2.4MB/s|YT-SG|NF-SG|D+-SG|GM-SG|6%'
+  network: ws
+  packet-encoding: xudp
+  port: 2087
+  server: 188.114.97.6
+  servername: levikoconfig.levikogjgfdd.ir
+  tls: true
+  type: vless
+  udp: true
+  uuid: 50414e45-4c5f-5a45-5553-6f51879c0594
+  ws-opts:
+    headers:
+      Host: levikoconfig.levikogjgfdd.ir
+      User-Agent: Mozilla/5.0 (Windows NT 6.3; WOW64) AppleWebKit/537.36 (KHTML, like
+        Gecko) Chrome/51.0.2704.106 Safari/537.36
+    path: /
+  xudp: true
+- client-fingerprint: chrome
+  encryption: none
+  name: '[qfzyfx] 青枫资源分享@QFZYFX 🇸🇬SG_53|974KB/s|GPT⁺-SG|YT-SG|NF-SG|D+-SG|GM-SG|6%'
+  network: ws
+  packet-encoding: xudp
+  port: 2096
+  server: 172.64.153.41
+  servername: iok990.pages.dev
+  tls: true
+  type: vless
+  udp: true
+  uuid: 13a35482-25e7-4939-831f-4fb3b70c493a
+  ws-opts:
+    headers:
+      Host: iok990.pages.dev
+      User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_10_3) AppleWebKit/537.36
+        (KHTML, like Gecko) Chrome/42.0.2311.90 Safari/537.36
+    path: /
+  xudp: true
+- client-fingerprint: firefox
+  encryption: none
+  flow: xtls-rprx-vision
+  name: '[qfzyfx] 青枫资源分享@QFZYFX 🇧🇬BG_2|179KB/s|GPT⁺-BG|YT-RU|NF-BG|D+-IT|6%'
+  network: tcp
+  packet-encoding: xudp
+  port: 443
+  reality-opts:
+    public-key: yZuRk-wlaVq72CKdr_z9L33HUE2zNYJxjX0GfvwlJwM
+    short-id: bf1e9d96359b4450
+  server: 45.137.201.245
+  servername: bl3-mwscloud.msemse.ru
+  tls: true
+  type: vless
+  udp: true
+  uuid: 06285b43-b428-4512-9e49-715154406d4a
   xudp: true
 - client-fingerprint: firefox
   encryption: none
@@ -6996,6 +7688,15 @@ proxies:
   udp: true
   uuid: 06285b43-b428-4512-9e49-715154406d4a
   xudp: true
+- name: '[qfzyfx] 青枫资源分享@QFZYFX 🇷🇴RO_4|192KB/s|GPT⁺-RO|NF-RO|GM-RO|51%'
+  password: ''
+  port: 9002
+  server: 193.176.84.9
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+  username: ''
 - name: '[qfzyfx] 青枫资源分享@QFZYFX 🇺🇸US_65|1.2MB/s|GPT⁺-US|YT-US|NF-US|2%'
   password: ''
   port: 443
@@ -7204,20 +7905,99 @@ proxies:
   xudp: true
 - client-fingerprint: chrome
   encryption: none
-  flow: xtls-rprx-vision
-  name: '[qfzyfx] 青枫资源分享@QFZYFX 🇵🇱PL_3|1.5MB/s|GPT⁺-PL|YT-US|NF-PL|GM-UZ|0%'
-  network: tcp
+  name: '[qfzyfx] 青枫资源分享@QFZYFX 🇸🇬SG_58|2.1MB/s|GPT-SG|YT-SG|NF-SG|D+-SG|GM-SG|6%'
+  network: ws
   packet-encoding: xudp
-  port: 6658
-  reality-opts:
-    public-key: jGmjU0vrRXCnIwn0rVatYKf5ihWZhMvqidp2ceY1QAM
-    short-id: 8c01e365
-  server: 151.115.89.11
-  servername: utpn.com
+  port: 2083
+  server: 172.66.0.172
+  servername: wk1.f1w.de5.net
   tls: true
   type: vless
   udp: true
-  uuid: 859b7d71-a9fc-4234-8e03-42eb876a170a
+  uuid: d342d11e-d424-4583-b36e-524ab1f0afa4
+  ws-opts:
+    headers:
+      Host: wk1.f1w.de5.net
+      User-Agent: Mozilla/5.0 (Windows NT 6.1; WOW64) AppleWebKit/537.36 (KHTML, like
+        Gecko) Chrome/50.0.2661.94 Safari/537.36
+    path: /
+  xudp: true
+- client-fingerprint: chrome
+  encryption: none
+  name: '[qfzyfx] 青枫资源分享@QFZYFX 🇸🇬SG_59|952KB/s|GPT⁺-SG|YT-SG|NF-SG|D+-SG|GM-SG|6%'
+  network: ws
+  packet-encoding: xudp
+  port: 2083
+  server: 172.66.44.211
+  servername: wk1.f1w.de5.net
+  tls: true
+  type: vless
+  udp: true
+  uuid: d342d11e-d424-4583-b36e-524ab1f0afa4
+  ws-opts:
+    headers:
+      Host: wk1.f1w.de5.net
+      User-Agent: Mozilla/5.0 (Windows NT 6.3; Win64; x64) AppleWebKit/537.36 (KHTML,
+        like Gecko) Chrome/67.0.3396.99 Safari/537.36
+    path: /
+  xudp: true
+- client-fingerprint: unsafe
+  encryption: none
+  name: '[qfzyfx] 青枫资源分享@QFZYFX 🇸🇬SG_61|484KB/s|YT-SG|NF-SG|D+-SG|GM-SG|6%'
+  network: ws
+  packet-encoding: xudp
+  port: 443
+  server: 172.64.149.88
+  servername: top-e4s.pages.dev
+  tls: true
+  type: vless
+  udp: true
+  uuid: d37a75db-76b6-4db8-b213-0d5b044d138d
+  ws-opts:
+    headers:
+      Host: top-e4s.pages.dev
+      User-Agent: Mozilla/5.0 (Linux; Android 4.4.2; de-de; SAMSUNG GT-I9195 Build/KOT49H)
+        AppleWebKit/537.36 (KHTML, like Gecko) Version/1.5 Chrome/28.0.1500.94 Mobile
+        Safari/537.36
+    path: /
+  xudp: true
+- client-fingerprint: chrome
+  encryption: none
+  name: '[qfzyfx] 青枫资源分享@QFZYFX 🇸🇬SG_62|2.1MB/s|GPT⁺-SG|YT-SG|NF-SG|D+-SG|GM-SG|6%'
+  network: ws
+  packet-encoding: xudp
+  port: 443
+  server: 104.26.14.111
+  servername: v2n5.11676767.xyz
+  tls: true
+  type: vless
+  udp: true
+  uuid: 5d7b401c-78fa-4254-872e-6d42bf7e75ec
+  ws-opts:
+    headers:
+      Host: v2n5.11676767.xyz
+      User-Agent: Mozilla/5.0 (Windows NT 6.1) AppleWebKit/537.36 (KHTML, like Gecko)
+        Chrome/57.0.2987.133 Safari/537.36
+    path: /doujin/channels/cb
+  xudp: true
+- client-fingerprint: chrome
+  encryption: none
+  name: '[qfzyfx] 青枫资源分享@QFZYFX 🇫🇷FR_2|1.4MB/s|GPT⁺-FR|YT-FR|NF-IT|D+-FR|GM-FR|6%'
+  network: ws
+  packet-encoding: xudp
+  port: 443
+  server: 156.154.245.83
+  servername: v2n5.11676767.xyz
+  tls: true
+  type: vless
+  udp: true
+  uuid: 5d7b401c-78fa-4254-872e-6d42bf7e75ec
+  ws-opts:
+    headers:
+      Host: v2n5.11676767.xyz
+      User-Agent: Mozilla/5.0 (Windows NT 6.1; Win64; x64) AppleWebKit/537.36 (KHTML,
+        like Gecko) Chrome/60.0.3112.113 Safari/537.36
+    path: /doujin/channels/cbfp=chrome
   xudp: true
 - client-fingerprint: chrome
   encryption: none
@@ -7390,6 +8170,23 @@ proxies:
     headers:
       Host: vmess.lbw666.dpdns.org
     path: /ws
+  xudp: true
+- client-fingerprint: random
+  encryption: none
+  flow: xtls-rprx-vision
+  name: '[qfzyfx] 青枫资源分享@QFZYFX 🇺🇸US_72|2.0MB/s|GPT⁺-US|YT-GB|NF-US|D+-US|GM-GB|41%'
+  network: tcp
+  packet-encoding: xudp
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  server: 185.116.173.16
+  servername: cloudflare.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   xudp: true
 - client-fingerprint: chrome
   encryption: none
@@ -7611,6 +8408,15 @@ proxies:
   type: http
   udp: true
   username: ''
+- name: '[qfzyfx] 青枫资源分享@QFZYFX 🇷🇴RO_11|189KB/s|GPT⁺-RO|YT-RO|NF-RO|GM-RO|51%'
+  password: 'null'
+  port: 9002
+  server: 193.176.84.19
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+  username: 'null'
 - name: '[qfzyfx] 青枫资源分享@QFZYFX 🇳🇱NL_27|272KB/s|GPT⁺-NL|YT-NL|NF-NL|GM-NL|50%'
   password: None
   port: 9002
@@ -7647,6 +8453,24 @@ proxies:
   type: http
   udp: true
   username: ''
+- name: '[qfzyfx] 青枫资源分享@QFZYFX 🇷🇴RO_15|138KB/s|GPT⁺-RO|YT-RO|NF-RO|GM-RO|51%'
+  password: ''
+  port: 9002
+  server: 193.176.84.7
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+  username: ''
+- name: '[qfzyfx] 青枫资源分享@QFZYFX 🇷🇴RO_20|696KB/s|GPT⁺-RO|NF-RO|GM-RO|51%'
+  password: 'null'
+  port: 9002
+  server: 193.176.84.34
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+  username: 'null'
 - name: '[qfzyfx] 青枫资源分享@QFZYFX 🇬🇧GB_5|1.0MB/s|GPT⁺-GB|NF-DE|D+-GB|0%'
   password: ''
   port: 8443
@@ -7674,6 +8498,15 @@ proxies:
   type: http
   udp: true
   username: ''
+- name: '[qfzyfx] 青枫资源分享@QFZYFX 🇷🇴RO_23|1.2MB/s|GPT⁺-RO|YT-RO|NF-RO|GM-RO|33%'
+  password: 'null'
+  port: 9002
+  server: 193.176.84.16
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+  username: 'null'
 - name: '[qfzyfx] 青枫资源分享@QFZYFX 🇩🇪DE_19|1.5MB/s|GPT⁺-DE|YT-DE|NF-HU|D+-DE|GM-DE|23%'
   password: ''
   port: 443
@@ -7692,6 +8525,15 @@ proxies:
   type: http
   udp: true
   username: 'null'
+- name: '[qfzyfx] 青枫资源分享@QFZYFX 🇷🇴RO_27|151KB/s|GPT⁺-RO|YT-RO|NF-RO|GM-RO|51%'
+  password: None
+  port: 9002
+  server: 193.176.84.27
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+  username: ''
 - alpn:
   - h2
   - http/1.1
@@ -7721,6 +8563,51 @@ proxies:
   type: http
   udp: true
   username: 'null'
+- name: '[qfzyfx] 青枫资源分享@QFZYFX 🇷🇴RO_32|130KB/s|GPT⁺-RO|YT-RO|NF-RO|GM-RO|51%'
+  password: ''
+  port: 9002
+  server: 193.176.84.18
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+  username: ''
+- name: '[qfzyfx] 青枫资源分享@QFZYFX 🇷🇴RO_33|384KB/s|GPT⁺-RO|NF-RO|GM-RO|51%'
+  password: ''
+  port: 9002
+  server: 193.176.84.14
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+  username: ''
+- name: '[qfzyfx] 青枫资源分享@QFZYFX 🇷🇴RO_34|417KB/s|GPT⁺-RO|YT-RO|NF-RO|GM-RO|51%'
+  password: ''
+  port: 9002
+  server: 193.176.84.11
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+  username: ''
+- name: '[qfzyfx] 青枫资源分享@QFZYFX 🇷🇴RO_36|413KB/s|GPT⁺-RO|NF-RO|GM-RO|51%'
+  password: ''
+  port: 9002
+  server: 193.176.84.8
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+  username: ''
+- name: '[qfzyfx] 青枫资源分享@QFZYFX 🇷🇴RO_37|1.5MB/s|GPT⁺-RO|NF-RO|GM-RO|51%'
+  password: 'null'
+  port: 9002
+  server: 193.176.84.35
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+  username: 'null'
 - name: '[qfzyfx] 青枫资源分享@QFZYFX 🇫🇷FR_4|1.9MB/s|GPT⁺-FR|YT-FR|NF-FR|D+-FR|GM-FR|1%'
   password: ''
   port: 443
@@ -7730,10 +8617,37 @@ proxies:
   type: http
   udp: true
   username: ''
+- name: '[qfzyfx] 青枫资源分享@QFZYFX 🇷🇴RO_38|633KB/s|GPT⁺-RO|YT-RO|NF-RO|GM-RO|100%'
+  password: ''
+  port: 9002
+  server: 193.176.84.3
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+  username: ''
+- name: '[qfzyfx] 青枫资源分享@QFZYFX 🇷🇴RO_40|355KB/s|GPT⁺-RO|NF-RO|GM-RO|51%'
+  password: 'null'
+  port: 9002
+  server: 193.176.84.23
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+  username: 'null'
 - name: '[qfzyfx] 青枫资源分享@QFZYFX 🇺🇸US_100|1.0MB/s|GPT⁺-US|YT-US|NF-US|D+-US|GM-US|9%'
   password: ''
   port: 443
   server: 64.98.50.100
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+  username: ''
+- name: '[qfzyfx] 青枫资源分享@QFZYFX 🇷🇴RO_42|1.4MB/s|GPT⁺-RO|YT-RO|NF-RO|GM-RO|51%'
+  password: ''
+  port: 9002
+  server: 193.176.84.12
   skip-cert-verify: true
   tls: true
   type: http
@@ -7779,6 +8693,15 @@ proxies:
         (KHTML, like Gecko) Chrome/55.0.2883.91 Mobile Safari/537.36
     path: /entry/aleque/de10
   xudp: true
+- name: '[qfzyfx] 青枫资源分享@QFZYFX 🇷🇴RO_53|147KB/s|GPT⁺-RO|YT-RO|NF-RO|GM-RO|51%'
+  password: ''
+  port: 9002
+  server: 193.176.84.6
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+  username: ''
 - name: '[qfzyfx] 青枫资源分享@QFZYFX 🇸🇬SG_64|354KB/s|GPT⁺-SG|YT-SG|NF-SG|D+-SG|GM-SG|33%'
   password: ''
   port: 443
@@ -7797,6 +8720,24 @@ proxies:
   type: http
   udp: true
   username: ''
+- name: '[qfzyfx] 青枫资源分享@QFZYFX 🇷🇴RO_56|537KB/s|GPT⁺-RO|YT-RO|NF-RO|GM-RO|51%'
+  password: 'null'
+  port: 9002
+  server: 193.176.84.38
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+  username: 'null'
+- name: '[qfzyfx] 青枫资源分享@QFZYFX 🇷🇴RO_57|1003KB/s|GPT⁺-RO|NF-RO|GM-RO|51%'
+  password: 'null'
+  port: 9002
+  server: 193.176.84.31
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+  username: 'null'
 - name: '[qfzyfx] 青枫资源分享@QFZYFX 🇸🇬SG_66|1.8MB/s|GPT⁺-SG|YT-SG|NF-SG|D+-SG|GM-SG|33%'
   password: 'null'
   port: 443
@@ -7827,6 +8768,15 @@ proxies:
   password: ''
   port: 443
   server: 154.26.139.7
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+  username: ''
+- name: '[qfzyfx] 青枫资源分享@QFZYFX 🇷🇴RO_59|199KB/s|GPT⁺-RO|YT-RO|NF-RO|GM-RO|51%'
+  password: ''
+  port: 9002
+  server: 193.176.84.5
   skip-cert-verify: true
   tls: true
   type: http
@@ -7885,15 +8835,6 @@ proxies:
   type: http
   udp: true
   username: ''
-- name: '[qfzyfx] 青枫资源分享@QFZYFX 🇮🇱IL_1|587KB/s|GPT⁺-IL|YT-US|NF-IL|D+-IL|GM-US|1%'
-  password: ''
-  port: 443
-  server: 62.90.77.30
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-  username: ''
 - name: '[qfzyfx] 青枫资源分享@QFZYFX 🇺🇸US_103|245KB/s|GPT⁺-US|YT-US|NF-US|0%'
   password: ''
   port: 443
@@ -7903,6 +8844,24 @@ proxies:
   type: http
   udp: true
   username: ''
+- name: '[qfzyfx] 青枫资源分享@QFZYFX 🇷🇴RO_64|897KB/s|GPT⁺-RO|NF-RO|GM-RO|51%'
+  password: None
+  port: 9002
+  server: 193.176.84.24
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+  username: ''
+- name: '[qfzyfx] 青枫资源分享@QFZYFX 🇷🇴RO_65|1.4MB/s|GPT⁺-RO|NF-RO|GM-RO|51%'
+  password: 'null'
+  port: 9002
+  server: 193.176.84.17
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+  username: 'null'
 - name: '[qfzyfx] 青枫资源分享@QFZYFX 🇩🇪DE_23|2.4MB/s|GPT⁺-DE|YT-CN|NF-DE|40%'
   password: ''
   port: 9002
@@ -7930,6 +8889,21 @@ proxies:
   type: http
   udp: true
   username: ''
+- client-fingerprint: chrome
+  name: '[qfzyfx] 青枫资源分享@QFZYFX 🇨🇭CH_3|1.2MB/s|GPT⁺-CH|YT-CH|NF-CH|D+-CH|GM-CH|6%'
+  network: ws
+  password: f426d3c9-fb43-43c0-868b-898dfa451a74
+  port: 443
+  server: 103.63.30.163
+  skip-cert-verify: false
+  sni: likejennie.pages.dev
+  type: trojan
+  udp: true
+  ws-opts:
+    headers:
+      User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
+        like Gecko) Chrome/70.0.3538.102 Safari/537.36
+    path: /
 - name: '[qfzyfx] 青枫资源分享@QFZYFX 🇩🇪DE_26|2.1MB/s|GPT⁺-DE|YT-CN|NF-DE|100%'
   password: ''
   port: 9002
@@ -7948,6 +8922,25 @@ proxies:
   type: http
   udp: true
   username: ''
+- client-fingerprint: chrome
+  encryption: none
+  name: '[qfzyfx] 青枫资源分享@QFZYFX 🇫🇷FR_6|577KB/s|GPT-US|YT-FR|NF-FR|D+-FR|GM-FR|6%'
+  network: ws
+  packet-encoding: xudp
+  port: 443
+  server: 2.28.55.241
+  servername: bvymczyhm7.ts.edui.bbroot.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: f3dbaf82-6151-ea0c-5fca-9baaff1ffbcb
+  ws-opts:
+    headers:
+      Host: bvymczyhm7.ts.edui.bbroot.com
+      User-Agent: Mozilla/5.0 (Windows NT 6.2; WOW64) AppleWebKit/537.36 (KHTML, like
+        Gecko) Chrome/51.0.2704.106 Safari/537.36
+    path: /pg/li8571-f86256e9bb5299f2
+  xudp: true
 - name: '[qfzyfx] 青枫资源分享@QFZYFX 🇩🇪DE_28|1.1MB/s|GPT⁺-DE|YT-DE|NF-DE|GM-DE|57%'
   password: ''
   port: 9002
@@ -7965,6 +8958,25 @@ proxies:
   type: socks5
   udp: true
   username: uqywawrz
+- client-fingerprint: chrome
+  encryption: none
+  name: '[qfzyfx] 青枫资源分享@QFZYFX 🇩🇪DE_29|2.1MB/s|GPT⁺-US|YT-US|NF-DE|D+-DE|6%'
+  network: ws
+  packet-encoding: xudp
+  port: 443
+  server: 192.124.189.90
+  servername: 48na9.nsgf.3b8.bc.edui.bbroot.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: f3dbaf82-6151-ea0c-5fca-9baaff1ffbcb
+  ws-opts:
+    headers:
+      Host: 48na9.nsgf.3b8.bc.edui.bbroot.com
+      User-Agent: Mozilla/5.0 (Windows NT 6.3; Win64; x64) AppleWebKit/537.36 (KHTML,
+        like Gecko) Chrome/63.0.3239.132 Safari/537.36
+    path: /pg/li8571-f86256e9bb5299f2
+  xudp: true
 - client-fingerprint: chrome
   encryption: none
   name: '[qfzyfx] 青枫资源分享@QFZYFX 🇪🇪EE_3|1.1MB/s|GPT⁺-EE|YT-LV|NF-LV|GM-LV|0%'
@@ -8017,6 +9029,40 @@ proxies:
   type: http
   udp: true
   username: 'null'
+- client-fingerprint: chrome
+  name: '[qfzyfx] 青枫资源分享@QFZYFX 🇩🇪DE_34|2.1MB/s|GPT-US|YT-US|NF-DE|D+-DE|6%'
+  network: ws
+  password: 0c075281-23c1-4e73-b52f-86e6991a537c
+  port: 8443
+  server: 171.22.114.64
+  skip-cert-verify: true
+  sni: k5acb.jtpy.bwj.8g.edush.ccwu.cc
+  type: trojan
+  udp: true
+  ws-opts:
+    headers:
+      User-Agent: Mozilla/5.0 (Linux; Android 6.0.1; CPH1607 Build/MMB29M; wv) AppleWebKit/537.36
+        (KHTML, like Gecko) Version/4.0 Chrome/63.0.3239.111 Mobile Safari/537.36
+    path: /pg/li8571-f86256e9bb5299f2
+- client-fingerprint: chrome
+  encryption: none
+  name: '[qfzyfx] 青枫资源分享@QFZYFX 🇩🇪DE_35|2.1MB/s|GPT⁺-US|YT-US|NF-DE|D+-DE|6%'
+  network: ws
+  packet-encoding: xudp
+  port: 8443
+  server: 72.60.35.189
+  servername: 7ab5k7jgo1.ts.edui.bbroot.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: f3dbaf82-6151-ea0c-5fca-9baaff1ffbcb
+  ws-opts:
+    headers:
+      Host: 7ab5k7jgo1.ts.edui.bbroot.com
+      User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,
+        like Gecko) Chrome/69.0.3497.100 Safari/537.36
+    path: /pg/li8571-f86256e9bb5299f2
+  xudp: true
 - name: '[qfzyfx] 青枫资源分享@QFZYFX 🇲🇽MX_1|603KB/s|GPT⁺-MX|YT-US|NF-MX|0%'
   password: sZnD8GTz
   port: 42000
@@ -8051,6 +9097,14 @@ proxies:
   type: socks5
   udp: true
   username: Tek2x6av
+- name: '[qfzyfx] 青枫资源分享@QFZYFX 🇩🇪DE_38|324KB/s|GPT-DE|NF-DE|6%'
+  password: ''
+  port: 10809
+  server: 91.107.179.68
+  skip-cert-verify: true
+  type: socks5
+  udp: true
+  username: ''
 - client-fingerprint: random
   encryption: none
   flow: xtls-rprx-vision
@@ -8219,26 +9273,6 @@ proxies:
     mode: auto
     path: /b8781628721c
   xudp: true
-- alpn:
-  - h2
-  - http/1.1
-  client-fingerprint: firefox
-  encryption: none
-  name: '[qfzyfx] 青枫资源分享@QFZYFX 🇷🇺RU_2|1.9MB/s|YT-RU|0%'
-  network: xhttp
-  packet-encoding: xudp
-  port: 8444
-  server: 193.111.204.15
-  servername: ru-370-ebky.tunel-to-russia.site
-  tls: true
-  type: vless
-  udp: true
-  uuid: 68e18236-7c1d-4649-b7a1-34a530e50b16
-  xhttp-opts:
-    host: ru-370-ebky.tunel-to-russia.site
-    mode: auto
-    path: /xh
-  xudp: true
 - client-fingerprint: chrome
   encryption: none
   name: '[qfzyfx] 青枫资源分享@QFZYFX 🇵🇱PL_11|1.2MB/s|GPT⁺-PL|YT-RU|NF-PL|GM-DE|0%'
@@ -8338,56 +9372,6 @@ proxies:
   xhttp-opts:
     path: /b8781628721c
   xudp: true
-- client-fingerprint: firefox
-  encryption: none
-  flow: xtls-rprx-vision
-  name: '[qfzyfx] 青枫资源分享@QFZYFX 🇺🇸US_108|2.6MB/s|GPT⁺-US|YT-US|NF-US|D+-US|GM-US|66%'
-  network: tcp
-  packet-encoding: xudp
-  port: 443
-  reality-opts:
-    public-key: nxD-AQQE9AvwyyZbE-_MRKROgEIiaiUM_eF-UtpecTg
-    short-id: 208fcaa5883d97bb
-  server: 178.214.127.50
-  servername: s4z21lap4a.mail.ru
-  tls: true
-  type: vless
-  udp: true
-  uuid: 4e20435d-755d-49b5-894c-5e068b21389a
-  xudp: true
-- alpn:
-  - h2
-  - http/1.1
-  client-fingerprint: firefox
-  encryption: none
-  name: '[qfzyfx] 青枫资源分享@QFZYFX 🇷🇺RU_3|1.8MB/s|YT-RU|0%'
-  network: xhttp
-  packet-encoding: xudp
-  port: 8444
-  server: 185.126.66.103
-  servername: ru-366-72e2.tunel-to-russia.site
-  tls: true
-  type: vless
-  udp: true
-  uuid: 68e18236-7c1d-4649-b7a1-34a530e50b16
-  xhttp-opts:
-    host: ru-366-72e2.tunel-to-russia.site
-    mode: auto
-    path: /xh
-  xudp: true
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: '[xqkxw] 乌克兰  YouTube@小青科学网'
-  port: 443
-  reality-opts:
-    public-key: x2ZB8fQ2tcPnrJGKwEeoLDsaiMdqXoVkvetGuSyjngI
-    short-id: 01312a10bde874ca
-  server: 85.90.196.146
-  servername: www.ubuntu.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: e9c74198-8649-48c3-af41-6b9463d2f8c9
 - client-fingerprint: random
   flow: xtls-rprx-vision
   name: '[xqkxw] 德国  YouTube@小青科学网_48'
@@ -8440,19 +9424,19 @@ proxies:
   type: vless
   udp: true
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: '[xqkxw] 捷克  YouTube@小青科学网'
-  port: 443
-  reality-opts:
-    public-key: AYWmPXv5wk39DJWgeWDYrgcDRahsirUaLmyVYGS_qTY
-    short-id: 2c15383bd35ced09
-  server: 46.28.70.173
-  servername: www.ubuntu.com
+- name: '[xqkxw] 美国  YouTube@小青科学网_116'
+  network: ws
+  port: 2087
+  server: 104.17.140.132
+  servername: tvvtvtv.pages.dev
   tls: true
   type: vless
   udp: true
-  uuid: 2a32bb23-ba3c-4c61-a6ae-0a13bea2e347
+  uuid: 13a35482-25e7-4939-831f-4fb3b70c493a
+  ws-opts:
+    headers:
+      Host: tvvtvtv.pages.dev
+    path: /
 - alterId: 0
   cipher: auto
   client-fingerprint: chrome
@@ -8478,6 +9462,83 @@ proxies:
   type: vless
   udp: true
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+- name: '[yudou] 美国(yudou99.com 玉豆分享)'
+  network: ws
+  port: 443
+  server: 172.66.0.118
+  servername: v1n3.11676767.xyz
+  skip-cert-verify: false
+  sni: v1n3.11676767.xyz
+  tls: true
+  type: vless
+  udp: true
+  uuid: 5d7b401c-78fa-4254-872e-6d42bf7e75ec
+  ws-opts:
+    headers:
+      Host: v1n3.11676767.xyz
+    path: /picture/lessons
+- name: '[yudou] 德国(yudou99.com 玉豆分享) (2)'
+  network: ws
+  port: 8443
+  server: 178.104.227.104
+  servername: m230c.y04g.fkj.s9.edui.bbroot.com
+  skip-cert-verify: false
+  sni: m230c.y04g.fkj.s9.edui.bbroot.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: f3dbaf82-6151-ea0c-5fca-9baaff1ffbcb
+  ws-opts:
+    headers:
+      Host: m230c.y04g.fkj.s9.edui.bbroot.com
+    path: /pg/li8571-f86256e9bb5299f2
+- client-fingerprint: chrome
+  name: '[yudou] 美国(yudou99.com 玉豆分享) (2)'
+  network: ws
+  port: 2083
+  server: 172.67.74.177
+  servername: edge.yzkvm.top
+  skip-cert-verify: false
+  sni: edge.yzkvm.top
+  tls: true
+  type: vless
+  udp: true
+  uuid: bba95b1f-f48c-454b-897b-a6c6bc307df1
+  ws-opts:
+    headers:
+      Host: edge.yzkvm.top
+    path: /
+- name: '[yudou] 德国(yudou99.com 玉豆分享) (4)'
+  network: ws
+  port: 8443
+  server: 178.104.176.97
+  servername: m230c.y04g.fkj.s9.edui.bbroot.com
+  skip-cert-verify: false
+  sni: m230c.y04g.fkj.s9.edui.bbroot.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: f3dbaf82-6151-ea0c-5fca-9baaff1ffbcb
+  ws-opts:
+    headers:
+      Host: m230c.y04g.fkj.s9.edui.bbroot.com
+    path: /pg/li8571-f86256e9bb5299f2
+- client-fingerprint: chrome
+  name: '[yudou] 美国(yudou99.com 玉豆分享) (5)'
+  network: ws
+  port: 443
+  server: 10080-64e.pages.dev
+  servername: 10080-64e.pages.dev
+  skip-cert-verify: false
+  sni: 10080-64e.pages.dev
+  tls: true
+  type: vless
+  udp: true
+  uuid: 51a0af77-a60c-4d9b-81a4-f50e1b38d90b
+  ws-opts:
+    headers:
+      Host: 10080-64e.pages.dev
+    path: /
 - cipher: 2022-blake3-chacha20-poly1305
   name: '[yudou] 美国(yudou99.com 玉豆分享) (6)'
   password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
@@ -8487,6 +9548,24 @@ proxies:
   tls: false
   type: ss
   udp: true
+- alpn:
+  - http/1.1
+  client-fingerprint: unsafe
+  name: '[yudou] 美国(yudou99.com 玉豆分享) (9)'
+  network: ws
+  port: 443
+  server: 104.21.33.59
+  servername: pv3x6al7mq4uucu7c-w1ou505zc55wmf.pages.dev
+  skip-cert-verify: false
+  sni: pv3x6al7mq4uucu7c-w1ou505zc55wmf.pages.dev
+  tls: true
+  type: vless
+  udp: true
+  uuid: 433740ea-3d53-43bf-8887-a90af78ae753
+  ws-opts:
+    headers:
+      Host: pv3x6al7mq4uucu7c-w1ou505zc55wmf.pages.dev
+    path: /vl/KSPdmco70dfoXFS292o2Nv6yPt?ed=2560
 - client-fingerprint: firefox
   flow: xtls-rprx-vision
   name: '[yudou] 美国(yudou99.com 玉豆分享) (10)'
@@ -8517,6 +9596,21 @@ proxies:
     headers:
       Host: four04-rd37.onrender.com
     path: /ws/2ee0d2aa-867e-a77e-9538-2edfc0b242aafp=firefoxfp=chrome
+- name: '[yudou] 美国(yudou99.com 玉豆分享) (16)'
+  network: ws
+  port: 443
+  server: 103.11.76.162
+  servername: 80wpx.8who.e02.0l.edui.bbroot.com
+  skip-cert-verify: false
+  sni: 80wpx.8who.e02.0l.edui.bbroot.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: f3dbaf82-6151-ea0c-5fca-9baaff1ffbcb
+  ws-opts:
+    headers:
+      Host: 80wpx.8who.e02.0l.edui.bbroot.com
+    path: /pg/li8571-f86256e9bb5299f2
 - client-fingerprint: firefox
   flow: xtls-rprx-vision
   name: '[yudou] 俄罗斯(yudou99.com 玉豆分享)'
@@ -8532,21 +9626,25 @@ proxies:
   type: vless
   udp: true
   uuid: 9079c417-1540-4e4f-b405-e63aa4df7842
-- client-fingerprint: firefox
-  flow: xtls-rprx-vision
-  name: '[yudou] 德国(yudou99.com 玉豆分享) (8)'
+- alpn:
+  - http/1.1
+  client-fingerprint: chrome
+  name: '[yudou] 美国(yudou99.com 玉豆分享) (46)'
+  network: ws
   port: 443
-  reality-opts:
-    public-key: vWMmS5PpMYt2jF5Y8b2pABi0tkCUvN5SaHMOi8uMHjs
-    short-id: 793396d68d218397
-  server: 91.132.190.191
-  servername: www.wildberries.ru
+  server: 65.9.95.124
+  servername: d23br0fn2cyr09.cloudfront.net
   skip-cert-verify: false
-  sni: www.wildberries.ru
+  sni: d23br0fn2cyr09.cloudfront.net
   tls: true
   type: vless
   udp: true
-  uuid: 86fc90d5-67de-46cb-b1b9-c98067c80df9
+  uuid: 8b2768b4-6568-4bb5-a8eb-4f854e811447
+  ws-opts:
+    headers:
+      Host: d23br0fn2cyr09.cloudfront.net
+    path: /
+    v2ray-http-upgrade: true
 - client-fingerprint: firefox
   flow: xtls-rprx-vision
   name: '[yudou] 俄罗斯(yudou99.com 玉豆分享) (2)'
@@ -8608,21 +9706,6 @@ proxies:
   type: vless
   udp: true
   uuid: 859b7d71-a9fc-4234-8e03-42eb876a170a
-- client-fingerprint: safari
-  flow: xtls-rprx-vision
-  name: '[zyfxs] 🇷🇺_俄罗斯_youtube@资源分享师_08'
-  port: 9443
-  reality-opts:
-    public-key: hdMsL2G2p77AnAgkLhyrsHK64EUgbc4ZoxzjM6QaSTc
-    short-id: a72e90b4
-  server: 185.86.147.85
-  servername: smotrim.ru
-  skip-cert-verify: false
-  sni: smotrim.ru
-  tls: true
-  type: vless
-  udp: true
-  uuid: 06285b43-b428-4512-9e49-715154406d4a
 - client-fingerprint: chrome
   name: '[zyfxs] 🇺🇸_美国_youtube@资源分享师_14'
   network: ws
@@ -8694,30 +9777,21 @@ proxies:
   type: vless
   udp: true
   uuid: 859b7d71-a9fc-4234-8e03-42eb876a170a
-- cipher: 2022-blake3-aes-256-gcm
-  name: '[zyfxs] 🇨🇦_加拿大_youtube@资源分享师_50'
-  password: Dy541HxbJNx1Dymsz9Zmz7vFgR8i3o446hD8sxOKdh8=
-  port: 31358
-  server: ca-mn-002.superfast-vpn.com
-  skip-cert-verify: false
-  tls: false
-  type: ss
-  udp: true
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: '[zyfxs] 🇸🇬_新加坡_youtube@资源分享师_53'
+- name: '[zyfxs] 🇩🇪_德国_youtube@资源分享师_45'
+  network: ws
   port: 443
-  reality-opts:
-    public-key: _Vh-CYHiog3kK0YFRlSAn3pqbZxzT2UMaEfdpzafhHY
-    short-id: 2a51b55c
-  server: sg-sg-003.superfast-vpn.com
-  servername: www.googletagmanager.com
+  server: 5.45.103.67
+  servername: 80wpx.8who.e02.0l.edui.bbroot.com
   skip-cert-verify: false
-  sni: www.googletagmanager.com
+  sni: 80wpx.8who.e02.0l.edui.bbroot.com
   tls: true
   type: vless
   udp: true
-  uuid: 8673eeae-6eb2-4161-bc64-eae476d74990
+  uuid: f3dbaf82-6151-ea0c-5fca-9baaff1ffbcb
+  ws-opts:
+    headers:
+      Host: 80wpx.8who.e02.0l.edui.bbroot.com
+    path: /pg/li8571-f86256e9bb5299f2
 - client-fingerprint: chrome
   name: '[zyfxs] 🇺🇸_美国_youtube@资源分享师_57'
   network: ws
@@ -8804,24 +9878,24 @@ proxy-groups:
   - '[85la] qilan.de | US Louis Downtown | 40.1MB/S HOST'
   - '[85la] qilan.de | US VMESS 1298346 | 14.6MB/S HOST'
   - '[85la] qilan.de | FR VLESS 1308360 | 2.0MB/S HOST'
-  - '[85la] qilan.de | GB 286553 | 2.1MB/S HOST'
-  - '[85la] qilan.de | US VMESS 2383222 | 16.2MB/S HOST'
+  - '[85la] qilan.de | US VMESS 68906 | 2.2MB/S HOST'
   - '[85la] qilan.de | US VMESS 1336899 | 4.0MB/S HOST'
   - '[85la] qilan.de | US VMESS 26063 | 22.3MB/S HOST'
   - '[85la] qilan.de | US 933012 | 11.4MB/S HOST'
   - '[85la] qilan.de | US 249844 | 1.8MB/S HOST'
+  - '[85la] qilan.de | NL HYSTERIA2 3738987 | 33.5MB/S HOST'
   - '[85la] qilan.de | NL 277439 | 2.0MB/S HOST'
   - '[85la] qilan.de | US VMESS 7632 | 40.1MB/S HOST'
-  - '[85la] qilan.de | IN VMESS 286791 | 40.1MB/S CORP'
   - '[85la] qilan.de | CA VMESS 3155844 | 5.7MB/S MOB'
   - '[85la] qilan.de | GB 408965 | 2.1MB/S HOST'
   - '[85la] qilan.de | US 1083595 | 2.5MB/S HOST'
   - '[85la] qilan.de | US VMESS 1241626 | 4.2MB/S HOST'
   - '[85la] qilan.de | TW HYSTERIA2 1317419 | 2.6MB/S HOST'
   - '[85la] qilan.de | RO VLESS 3739201 | 40.1MB/S HOST'
+  - '[85la] qilan.de | GB 286969 | 2.5MB/S HOST'
   - '[85la] qilan.de | GB 408889 | 2.1MB/S HOST'
   - '[85la] qilan.de | US VMESS 2317576 | 28.6MB/S HOST'
-  - '[85la] qilan.de | GB 285068 | 2.0MB/S HOST'
+  - '[85la] qilan.de | CA VLESS 3738412 | 4.0MB/S HOST'
   - '[85la] qilan.de | GR VLESS 2309233 | 2.0MB/S HOST'
   - '[85la] qilan.de | CH HYSTERIA2 1317532 | 8.6MB/S CORP'
   - '[85la] qilan.de | US 285463 | 4.3MB/S HOST'
@@ -8845,32 +9919,22 @@ proxy-groups:
   - '[85la] qilan.de | FR HYSTERIA2 2703716 | 10.8MB/S HOST'
   - '[85la] qilan.de | GB 286277 | 2.0MB/S HOST'
   - '[85la] qilan.de | NL BEB7 | 2.1MB/S HOST'
-  - '[85la] qilan.de | GB 286459 | 2.2MB/S HOST'
-  - '[85la] qilan.de | CA 249830 | 2.7MB/S HOST'
   - '[85la] qilan.de | GB 349943 | 2.0MB/S HOST'
-  - '[85la] qilan.de | GB 286563 | 2.0MB/S HOST'
   - '[85la] qilan.de | GB 349698 | 1.9MB/S HOST'
   - '[85la] qilan.de | GB 286232 | 2.3MB/S HOST'
   - '[85la] qilan.de | US VMESS 469076 | 4.2MB/S HOST'
   - '[85la] qilan.de | IL VLESS 1607482 | 4.1MB/S HOST'
-  - '[85la] qilan.de | KZ VMESS 3530368 | 4.0MB/S HOST'
   - '[85la] qilan.de | GB 287163 | 2.2MB/S HOST'
   - '[85la] qilan.de | NL VLESS 3736846 | 2.2MB/S HOST'
-  - '[85la] qilan.de | NL 302221 | 1.9MB/S HOST'
   - '[85la] qilan.de | CA 3624479 | 3.6MB/S HOST'
-  - '[85la] qilan.de | GB 408991 | 2.2MB/S HOST'
   - '[85la] qilan.de | CA 301767 | 1.8MB/S HOST'
   - '[85la] qilan.de | GB 286533 | 2.0MB/S HOST'
   - '[85la] qilan.de | NL 286198 | 2.2MB/S HOST'
   - '[85la] qilan.de | GB 285075 | 2.4MB/S HOST'
   - '[85la] qilan.de | GB 286916 | 2.2MB/S HOST'
   - '[85la] qilan.de | US 1083608 | 2.0MB/S HOST'
-  - '[85la] qilan.de | NL 286687 | 2.1MB/S HOST'
   - '[85la] qilan.de | FR HYSTERIA2 3293721 | 5.9MB/S HOST'
-  - '[85la] qilan.de | US VMESS 7711 | 2.1MB/S CORP'
-  - '[85la] qilan.de | GB 286760 | 1.9MB/S HOST'
   - '[85la] qilan.de | GB 350264 | 2.0MB/S HOST'
-  - '[85la] qilan.de | GB AA2B | 2.1MB/S HOST'
   - '[85la] qilan.de | CA VMESS 5587994 | 5.6MB/S'
   - '[85la] qilan.de | HK VMESS 1329088 | 2.1MB/S HOST'
   - '[85la] qilan.de | GB 287017 | 2.1MB/S HOST'
@@ -8906,16 +9970,14 @@ proxy-groups:
   - '[cfmeme] 🇺🇸_US_美国_IPV4 (17)'
   - '[cfmeme] 🇺🇸_US_美国_IPV4 (18)'
   - '[cfmeme] 🇺🇸_US_美国_IPV4 (19)'
-  - '[datiya] 🇩🇪 德国2'
+  - '[datiya] 🇰🇷 韩国2'
   - '[datiya] 🇺🇸 美国5'
   - '[fxrj] 分享日记_1'
   - '[fxrj] 分享日记_2'
   - '[fxrj] 分享日记_3'
-  - '[fxrj] 分享日记_4'
   - '[fxrj] 分享日记_5'
   - '[fxrj] 分享日记_6'
   - '[fxrj] 分享日记_7'
-  - '[fxrj] 分享日记_8'
   - '[fxrj] 分享日记_9'
   - '[fxrj] 分享日记_11'
   - '[fxrj] 分享日记_12'
@@ -8951,6 +10013,7 @@ proxy-groups:
   - '[fxrj] 分享日记_49'
   - '[fxrj] 分享日记_50'
   - '[fxrj] 分享日记_51'
+  - '[fxrj] 分享日记_53'
   - '[fxrj] 分享日记_54'
   - '[fxrj] 分享日记_56'
   - '[fxrj] 分享日记_57'
@@ -9117,7 +10180,6 @@ proxy-groups:
   - '[fxrj] 分享日记_232'
   - '[fxrj] 分享日记_233'
   - '[fxrj] 分享日记_236'
-  - '[fxrj] 分享日记_237'
   - '[fxrj] 分享日记_238'
   - '[fxrj] 分享日记_239'
   - '[fxrj] 分享日记_240'
@@ -9166,11 +10228,11 @@ proxy-groups:
   - '[fxrj] 分享日记_288'
   - '[fxrj] 分享日记_292'
   - '[fxrj] 分享日记_297'
-  - '[fxrj] 分享日记_304'
   - '[fxrj] 分享日记_305'
   - '[fxrj] 分享日记_306'
   - '[fxrj] 分享日记_307'
   - '[fxrj] 分享日记_308'
+  - '[fxrj] 分享日记_309'
   - '[fxrj] 分享日记_310'
   - '[fxrj] 分享日记_312'
   - '[fxrj] 分享日记_313'
@@ -9201,7 +10263,6 @@ proxy-groups:
   - '[fxrj] 分享日记_352'
   - '[fxrj] 分享日记_354'
   - '[fxrj] 分享日记_357'
-  - '[fxrj] 分享日记_359'
   - '[fxrj] 分享日记_360'
   - '[fxrj] 分享日记_361'
   - '[fxrj] 分享日记_362'
@@ -9219,11 +10280,13 @@ proxy-groups:
   - '[fxrj] 分享日记_386'
   - '[fxrj] 分享日记_388'
   - '[fxrj] 分享日记_389'
+  - '[fxrj] 分享日记_390'
   - '[fxrj] 分享日记_391'
   - '[fxrj] 分享日记_392'
   - '[jcnode] 🇯🇵日本JP008 2.42MB/s纯净 TG@jcnode'
   - '[jcnode] 🇳🇱荷兰NL001 2.16MB/s中性 TG@jcnode'
   - '[jcnode] 🇺🇸美国US005 2.05MB/s中性 TG@jcnode'
+  - '[jcnode] 🇷🇴罗马尼亚RO001 1.96MB/s危险 TG@jcnode'
   - '[jcnode] 🇳🇱荷兰NL002 1.94MB/s中性 TG@jcnode'
   - '[jcnode] 🇳🇱荷兰NL003 1.94MB/s危险 TG@jcnode'
   - '[jcnode] 🇳🇱荷兰NL004 1.93MB/s危险 TG@jcnode'
@@ -9245,6 +10308,8 @@ proxy-groups:
   - '[jcnode] 🇺🇸美国US034 1.83MB/s危险 TG@jcnode'
   - '[jcnode] 🇺🇸美国US036 1.82MB/s危险 TG@jcnode'
   - '[jcnode] 🇺🇸美国US038 1.82MB/s危险 TG@jcnode'
+  - '[jcnode] 🇷🇴罗马尼亚RO002 1.82MB/s危险 TG@jcnode'
+  - '[jcnode] 🇯🇵日本JP016 1.81MB/s纯净 TG@jcnode'
   - '[jcnode] 🇺🇸美国US040 1.81MB/s危险 TG@jcnode'
   - '[jcnode] 🇺🇸美国US041 1.81MB/s危险 TG@jcnode'
   - '[jcnode] 🇫🇷法国FR001 1.81MB/s中性 TG@jcnode'
@@ -9262,24 +10327,31 @@ proxy-groups:
   - '[jcnode] 🇺🇸美国US056 1.76MB/s危险 TG@jcnode'
   - '[jcnode] 🇺🇸美国US058 1.76MB/s危险 TG@jcnode'
   - '[jcnode] 🇺🇸美国US061 1.75MB/s危险 TG@jcnode'
+  - '[jcnode] 🇷🇴罗马尼亚RO003 1.75MB/s危险 TG@jcnode'
   - '[jcnode] 🇺🇸美国US065 1.74MB/s危险 TG@jcnode'
   - '[jcnode] 🇺🇸美国US068 1.74MB/s危险 TG@jcnode'
+  - '[jcnode] 🇷🇴罗马尼亚RO004 1.74MB/s危险 TG@jcnode'
   - '[jcnode] 🇺🇸美国US070 1.72MB/s危险 TG@jcnode'
   - '[jcnode] 🇺🇸美国US072 1.72MB/s危险 TG@jcnode'
   - '[jcnode] 🇳🇱荷兰NL012 1.72MB/s危险 TG@jcnode'
   - '[jcnode] 🇺🇸美国US074 1.72MB/s危险 TG@jcnode'
   - '[jcnode] 🇺🇸美国US076 1.72MB/s危险 TG@jcnode'
+  - '[jcnode] 🇷🇴罗马尼亚RO005 1.72MB/s危险 TG@jcnode'
   - '[jcnode] 🇺🇸美国US077 1.71MB/s危险 TG@jcnode'
   - '[jcnode] 🇺🇸美国US078 1.71MB/s危险 TG@jcnode'
   - '[jcnode] 🇺🇸美国US080 1.71MB/s危险 TG@jcnode'
   - '[jcnode] 🇺🇸美国US083 1.7MB/s危险 TG@jcnode'
   - '[jcnode] 🇳🇱荷兰NL015 1.7MB/s危险 TG@jcnode'
   - '[jcnode] 🇺🇸美国US084 1.7MB/s危险 TG@jcnode'
+  - '[jcnode] 🇷🇴罗马尼亚RO006 1.69MB/s危险 TG@jcnode'
+  - '[jcnode] 🇷🇴罗马尼亚RO007 1.68MB/s危险 TG@jcnode'
   - '[jcnode] 🇺🇸美国US088 1.68MB/s危险 TG@jcnode'
   - '[jcnode] 🇺🇸美国US089 1.68MB/s中性 TG@jcnode'
+  - '[jcnode] 🇷🇴罗马尼亚RO008 1.68MB/s危险 TG@jcnode'
   - '[jcnode] 🇺🇸美国US091 1.68MB/s危险 TG@jcnode'
   - '[jcnode] 🇺🇸美国US092 1.67MB/s中性 TG@jcnode'
   - '[jcnode] 🇳🇱荷兰NL017 1.67MB/s危险 TG@jcnode'
+  - '[jcnode] 🇷🇴罗马尼亚RO010 1.67MB/s危险 TG@jcnode'
   - '[jcnode] 🇺🇸美国US093 1.66MB/s危险 TG@jcnode'
   - '[jcnode] 🇺🇸美国US094 1.66MB/s危险 TG@jcnode'
   - '[jcnode] 🇺🇸美国US096 1.66MB/s危险 TG@jcnode'
@@ -9290,6 +10362,7 @@ proxy-groups:
   - '[jcnode] 🇺🇸美国US101 1.64MB/s危险 TG@jcnode'
   - '[jcnode] 🇺🇸美国US102 1.64MB/s危险 TG@jcnode'
   - '[jcnode] 🇺🇸美国US103 1.64MB/s危险 TG@jcnode'
+  - '[jcnode] 🇷🇴罗马尼亚RO013 1.64MB/s危险 TG@jcnode'
   - '[jcnode] 🇺🇸美国US104 1.63MB/s危险 TG@jcnode'
   - '[jcnode] 🇺🇸美国US106 1.62MB/s危险 TG@jcnode'
   - '[jcnode] 🇺🇸美国US109 1.62MB/s危险 TG@jcnode'
@@ -9297,26 +10370,38 @@ proxy-groups:
   - '[jcnode] 🇳🇱荷兰NL020 1.62MB/s危险 TG@jcnode'
   - '[jcnode] 🇺🇸美国US113 1.61MB/s危险 TG@jcnode'
   - '[jcnode] 🇳🇱荷兰NL022 1.58MB/s中性 TG@jcnode'
+  - '[jcnode] 🇷🇴罗马尼亚RO014 1.58MB/s危险 TG@jcnode'
   - '[jcnode] 🇺🇸美国US121 1.58MB/s危险 TG@jcnode'
+  - '[jcnode] 🇷🇴罗马尼亚RO015 1.58MB/s危险 TG@jcnode'
   - '[jcnode] 🇳🇱荷兰NL023 1.57MB/s危险 TG@jcnode'
   - '[jcnode] 🇺🇸美国US123 1.57MB/s危险 TG@jcnode'
   - '[jcnode] 🇺🇸美国US124 1.56MB/s危险 TG@jcnode'
   - '[jcnode] 🇳🇱荷兰NL024 1.56MB/s危险 TG@jcnode'
+  - '[jcnode] 🇷🇴罗马尼亚RO017 1.55MB/s危险 TG@jcnode'
   - '[jcnode] 🇺🇸美国US128 1.54MB/s危险 TG@jcnode'
+  - '[jcnode] 🇷🇴罗马尼亚RO018 1.54MB/s危险 TG@jcnode'
   - '[jcnode] 🇺🇸美国US132 1.52MB/s危险 TG@jcnode'
   - '[jcnode] 🇺🇸美国US133 1.52MB/s危险 TG@jcnode'
   - '[jcnode] 🇺🇸美国US137 1.51MB/s危险 TG@jcnode'
   - '[jcnode] 🇺🇸美国US140 1.49MB/s危险 TG@jcnode'
+  - '[jcnode] 🇷🇴罗马尼亚RO021 1.48MB/s危险 TG@jcnode'
   - '[jcnode] 🇳🇱荷兰NL029 1.47MB/s危险 TG@jcnode'
+  - '[jcnode] 🇷🇴罗马尼亚RO022 1.47MB/s危险 TG@jcnode'
   - '[jcnode] 🇵🇱波兰PL001 1.43MB/s中性 TG@jcnode'
   - '[jcnode] 🇺🇸美国US160 1.36MB/s危险 TG@jcnode'
+  - '[jcnode] 🇷🇴罗马尼亚RO027 1.36MB/s危险 TG@jcnode'
   - '[jcnode] 🇫🇷法国FR004 1.33MB/s中性 TG@jcnode'
   - '[jcnode] 🇳🇱荷兰NL037 1.32MB/s中性 TG@jcnode'
+  - '[jcnode] 🇷🇴罗马尼亚RO031 1.3MB/s危险 TG@jcnode'
+  - '[jcnode] 🇷🇴罗马尼亚RO032 1.28MB/s危险 TG@jcnode'
   - '[jcnode] 🇳🇱荷兰NL040 1.26MB/s危险 TG@jcnode'
-  - '[jcnode] 🇩🇪德国DE005 1.21MB/s危险 TG@jcnode'
+  - '[jcnode] 🇷🇴罗马尼亚RO038 1.17MB/s危险 TG@jcnode'
+  - '[jcnode] 🇷🇴罗马尼亚RO039 1.14MB/s危险 TG@jcnode'
+  - '[jcnode] 🇷🇴罗马尼亚RO040 1.09MB/s危险 TG@jcnode'
   - '[jcnode] 🇳🇱荷兰NL045 1.07MB/s危险 TG@jcnode'
   - '[jcnode] 🇳🇱荷兰NL047 0.92MB/s危险 TG@jcnode'
   - '[jcnode] 🇳🇱荷兰NL048 0.89MB/s中性 TG@jcnode'
+  - '[jcnode] 🇷🇴罗马尼亚RO047 0.63MB/s危险 TG@jcnode'
   - '[jcnode] 🇳🇱荷兰NL053 0.42MB/s中性 TG@jcnode'
   - '[jcnode] 🇹🇼台湾TW001 测速未知 TG@jcnode'
   - '[jcnode] 🇭🇰香港HK004 测速未知纯净 TG@jcnode'
@@ -9330,17 +10415,37 @@ proxy-groups:
   - '[jcnode] 🇺🇸美国US196 测速未知危险 TG@jcnode'
   - '[jcnode] 🇳🇱荷兰NL062 测速未知中性 TG@jcnode'
   - '[jcnode] 🇳🇱荷兰NL063 测速未知危险 TG@jcnode'
+  - '[jcnode] 🇷🇴罗马尼亚RO049 测速未知危险 TG@jcnode'
   - '[jcnode] 🇷🇴罗马尼亚RO050 测速未知危险 TG@jcnode'
+  - '[jcnode] 🇷🇴罗马尼亚RO052 测速未知危险 TG@jcnode'
   - '[jcnode] 🇷🇴罗马尼亚RO053 测速未知危险 TG@jcnode'
   - '[jcnode] 🇺🇸美国US203 测速未知 TG@jcnode'
+  - '[jcnode] 🇷🇴罗马尼亚RO054 测速未知危险 TG@jcnode'
+  - '[jcnode] 🇷🇴罗马尼亚RO055 测速未知危险 TG@jcnode'
+  - '[jcnode] 🇷🇴罗马尼亚RO057 测速未知危险 TG@jcnode'
   - '[jcnode] 🇷🇴罗马尼亚RO060 测速未知危险 TG@jcnode'
   - '[jcnode] 🇷🇴罗马尼亚RO061 测速未知危险 TG@jcnode'
+  - '[jcnode] 🇷🇴罗马尼亚RO062 测速未知危险 TG@jcnode'
   - '[jcnode] 🇳🇱荷兰NL074 测速未知危险 TG@jcnode'
   - '[jcnode] 🇷🇴罗马尼亚RO066 测速未知危险 TG@jcnode'
   - '[jcnode] 🇷🇴罗马尼亚RO069 测速未知危险 TG@jcnode'
+  - '[jcnode] 🇷🇴罗马尼亚RO070 测速未知危险 TG@jcnode'
+  - '[jcnode] 🇷🇴罗马尼亚RO071 测速未知危险 TG@jcnode'
+  - '[jcnode] 🇷🇴罗马尼亚RO075 测速未知危险 TG@jcnode'
   - '[jcnode] 🇷🇴罗马尼亚RO076 测速未知危险 TG@jcnode'
+  - '[jcnode] 🇷🇴罗马尼亚RO078 测速未知危险 TG@jcnode'
   - '[jcnode] 🇺🇸美国US231 测速未知中性 TG@jcnode'
+  - '[jcnode] 🇷🇴罗马尼亚RO080 测速未知危险 TG@jcnode'
+  - '[jcnode] 🇷🇴罗马尼亚RO082 测速未知危险 TG@jcnode'
+  - '[jcnode] 🇷🇴罗马尼亚RO083 测速未知危险 TG@jcnode'
+  - '[jcnode] 🇷🇴罗马尼亚RO086 测速未知危险 TG@jcnode'
+  - '[jcnode] 🇷🇴罗马尼亚RO087 测速未知危险 TG@jcnode'
+  - '[jcnode] 🇲🇽墨西哥MX003 测速未知中性 TG@jcnode'
+  - '[jcnode] 🇷🇴罗马尼亚RO088 测速未知危险 TG@jcnode'
+  - '[jcnode] 🇷🇴罗马尼亚RO090 测速未知危险 TG@jcnode'
+  - '[jcnode] 🇺🇸美国US243 测速未知 TG@jcnode'
   - '[jcnode] 🇩🇪德国DE040 测速未知中性 TG@jcnode'
+  - '[jcnode] 🇷🇴罗马尼亚RO091 测速未知危险 TG@jcnode'
   - '[jcnode] 🇷🇴罗马尼亚RO094 测速未知危险 TG@jcnode'
   - '[qfzyfx] 青枫资源分享@QFZYFX 🇸🇬SG_1|1.2MB/s|GPT⁺-SG|YT-US|NF-SG|17%'
   - '[qfzyfx] 青枫资源分享@QFZYFX 🇯🇵JP_1|996KB/s|GPT⁺-JP|YT-CN|NF-HK|50%'
@@ -9355,12 +10460,14 @@ proxy-groups:
   - '[qfzyfx] 青枫资源分享@QFZYFX 🇸🇪SE_1|374KB/s|GPT⁺-SE|YT-SE|NF-SE|GM-SE|100%'
   - '[qfzyfx] 青枫资源分享@QFZYFX 🇩🇪DE_1|224KB/s|GPT⁺-DE|YT-TR|NF-NL|GM-TR|71%'
   - '[qfzyfx] 青枫资源分享@QFZYFX 🇩🇪DE_2|904KB/s|GPT⁺-DE|YT-DE|NF-NL|GM-DE|38%'
+  - '[qfzyfx] 青枫资源分享@QFZYFX 🇯🇵JP_3|1.1MB/s|GPT⁺-JP|YT-JP|NF-JP|D+-JP|GM-JP|6%'
   - '[qfzyfx] 青枫资源分享@QFZYFX 🇪🇸ES_1|260KB/s|GPT⁺-ES|YT-IN|NF-US|GM-IN|50%'
   - '[qfzyfx] 青枫资源分享@QFZYFX 🇪🇸ES_2|296KB/s|GPT⁺-ES|YT-IN|NF-US|GM-IN|50%'
   - '[qfzyfx] 青枫资源分享@QFZYFX 🇪🇸ES_3|1.7MB/s|GPT⁺-ES|YT-IN|NF-US|GM-IN|80%'
   - '[qfzyfx] 青枫资源分享@QFZYFX 🇪🇸ES_4|2.6MB/s|GPT⁺-ES|YT-IN|NF-US|GM-IN|75%'
   - '[qfzyfx] 青枫资源分享@QFZYFX 🇪🇸ES_5|341KB/s|GPT⁺-ES|YT-IN|NF-US|GM-IN|60%'
   - '[qfzyfx] 青枫资源分享@QFZYFX 🇮🇹IT_1|1.8MB/s|GPT⁺-IT|YT-US|NF-IT|GM-US|63%'
+  - '[qfzyfx] 青枫资源分享@QFZYFX 🇸🇬SG_5|2.1MB/s|YT-SG|NF-SG|D+-SG|GM-SG|6%'
   - '[qfzyfx] 青枫资源分享@QFZYFX 🇺🇸US_4|369KB/s|GPT⁺-US|YT-US|NF-US|GM-US|41%'
   - '[qfzyfx] 青枫资源分享@QFZYFX 🇺🇸US_5|145KB/s|GPT⁺-US|YT-US|NF-US|36%'
   - '[qfzyfx] 青枫资源分享@QFZYFX 🇸🇬SG_6|1.2MB/s|GPT⁺-SG|YT-IN|NF-HK|GM-IN|58%'
@@ -9380,6 +10487,8 @@ proxy-groups:
   - '[qfzyfx] 青枫资源分享@QFZYFX 🇨🇭CH_1|584KB/s|GPT⁺-CH|YT-JO|NF-CH|GM-JO|66%'
   - '[qfzyfx] 青枫资源分享@QFZYFX 🇩🇪DE_6|983KB/s|GPT⁺-DE|YT-DE|NF-NL|GM-DE|33%'
   - '[qfzyfx] 青枫资源分享@QFZYFX 🇧🇪BE_2|903KB/s|GPT⁺-BE|YT-JO|NF-NL|GM-JO|56%'
+  - '[qfzyfx] 青枫资源分享@QFZYFX 🇸🇬SG_8|1.2MB/s|YT-SG|NF-SG|D+-SG|GM-SG|6%'
+  - '[qfzyfx] 青枫资源分享@QFZYFX 🇯🇵JP_4|1.4MB/s|GPT⁺-JP|YT-JP|NF-JP|D+-JP|GM-JP|6%'
   - '[qfzyfx] 青枫资源分享@QFZYFX 🇺🇸US_12|999KB/s|GPT⁺-US|YT-US|NF-US|GM-US|84%'
   - '[qfzyfx] 青枫资源分享@QFZYFX 🇺🇸US_13|839KB/s|GPT⁺-US|YT-GB|NF-US|GM-GB|60%'
   - '[qfzyfx] 青枫资源分享@QFZYFX 🇺🇸US_14|554KB/s|GPT⁺-US|YT-US|NF-US|GM-US|50%'
@@ -9399,7 +10508,11 @@ proxy-groups:
   - '[qfzyfx] 青枫资源分享@QFZYFX 🇺🇸US_16|515KB/s|GPT⁺-US|YT-GB|NF-US|GM-GB|41%'
   - '[qfzyfx] 青枫资源分享@QFZYFX 🇺🇸US_17|913KB/s|GPT⁺-US|YT-US|NF-US|D+-US|GM-US|50%'
   - '[qfzyfx] 青枫资源分享@QFZYFX 🇺🇸US_18|457KB/s|GPT⁺-US|YT-US|NF-US|GM-US|50%'
+  - '[qfzyfx] 青枫资源分享@QFZYFX 🇸🇬SG_22|1.5MB/s|GPT⁺-SG|YT-SG|NF-SG|D+-SG|GM-SG|6%'
+  - '[qfzyfx] 青枫资源分享@QFZYFX 🇸🇬SG_23|1.6MB/s|YT-SG|NF-SG|D+-SG|GM-SG|6%'
   - '[qfzyfx] 青枫资源分享@QFZYFX 🇩🇪DE_8|223KB/s|GPT⁺-DE|YT-DE|NF-DE|GM-DE|100%'
+  - '[qfzyfx] 青枫资源分享@QFZYFX 🇸🇬SG_24|1.1MB/s|GPT⁺-SG|YT-SG|NF-SG|D+-SG|GM-SG|6%'
+  - '[qfzyfx] 青枫资源分享@QFZYFX 🇸🇬SG_25|575KB/s|GPT⁺-SG|YT-SG|NF-SG|D+-SG|GM-SG|6%'
   - '[qfzyfx] 青枫资源分享@QFZYFX 🇩🇪DE_9|1004KB/s|GPT⁺-DE|YT-DE|NF-DE|GM-DE|0%'
   - '[qfzyfx] 青枫资源分享@QFZYFX 🇳🇱NL_3|997KB/s|GPT⁺-NL|YT-NL|NF-NL|GM-NL|6%'
   - '[qfzyfx] 青枫资源分享@QFZYFX 🇩🇪DE_10|1.3MB/s|GPT⁺-DE|YT-TR|NF-DE|GM-TR|0%'
@@ -9412,22 +10525,30 @@ proxy-groups:
   - '[qfzyfx] 青枫资源分享@QFZYFX 🇺🇸US_23|1.1MB/s|GPT⁺-US|YT-GB|NF-US|D+-US|GM-GB|41%'
   - '[qfzyfx] 青枫资源分享@QFZYFX 🇬🇧GB_1|1007KB/s|GPT⁺-GB|YT-IN|NF-GB|GM-IN|67%'
   - '[qfzyfx] 青枫资源分享@QFZYFX 🇸🇬SG_26|219KB/s|GPT⁺-SG|YT-ID|NF-SG|GM-ID|19%'
+  - '[qfzyfx] 青枫资源分享@QFZYFX 🇯🇵JP_5|1.3MB/s|GPT⁺-JP|YT-JP|NF-JP|D+-JP|GM-JP|6%'
   - '[qfzyfx] 青枫资源分享@QFZYFX 🇸🇬SG_27|1.2MB/s|GPT⁺-SG|YT-SG|NF-SG|D+-SG|GM-SG|33%'
   - '[qfzyfx] 青枫资源分享@QFZYFX 🇸🇬SG_28|859KB/s|GPT⁺-SG|YT-SG|NF-SG|D+-SG|GM-SG|33%'
   - '[qfzyfx] 青枫资源分享@QFZYFX 🇸🇬SG_29|315KB/s|GPT⁺-SG|YT-SG|NF-SG|D+-SG|GM-SG|33%'
   - '[qfzyfx] 青枫资源分享@QFZYFX 🇸🇬SG_30|503KB/s|GPT⁺-SG|YT-SG|NF-SG|D+-SG|GM-SG|33%'
   - '[qfzyfx] 青枫资源分享@QFZYFX 🇸🇬SG_31|668KB/s|GPT⁺-SG|YT-SG|NF-SG|D+-SG|GM-SG|33%'
   - '[qfzyfx] 青枫资源分享@QFZYFX 🇸🇬SG_32|1014KB/s|GPT⁺-SG|YT-SG|NF-SG|GM-SG|2%'
+  - '[qfzyfx] 青枫资源分享@QFZYFX 🇸🇬SG_33|1.5MB/s|GPT⁺-SG|YT-SG|NF-SG|D+-SG|GM-SG|6%'
   - '[qfzyfx] 青枫资源分享@QFZYFX 🇩🇪DE_12|1.3MB/s|GPT⁺-DE|YT-DE|NF-DE|GM-DE|0%'
   - '[qfzyfx] 青枫资源分享@QFZYFX 🇸🇬SG_34|2.0MB/s|GPT⁺-SG|YT-SG|NF-SG|GM-SG|19%'
   - '[qfzyfx] 青枫资源分享@QFZYFX 🇬🇧GB_2|2.0MB/s|GPT⁺-GB|YT-GB|NF-GB|GM-GB|40%'
   - '[qfzyfx] 青枫资源分享@QFZYFX 🇭🇰HK_1|2.5MB/s|YT-HK|NF-HK|0%'
   - '[qfzyfx] 青枫资源分享@QFZYFX 🇺🇸US_25|2.1MB/s|GPT⁺-US|YT-GB|NF-US|D+-US|GM-GB|41%'
   - '[qfzyfx] 青枫资源分享@QFZYFX 🇺🇸US_26|1.6MB/s|GPT⁺-US|YT-US|NF-US|GM-US|0%'
+  - '[qfzyfx] 青枫资源分享@QFZYFX 🇸🇬SG_35|174KB/s|GPT⁺-SG|YT-SG|NF-SG|D+-SG|GM-SG|6%'
+  - '[qfzyfx] 青枫资源分享@QFZYFX 🇸🇬SG_36|1.8MB/s|GPT⁺-SG|YT-SG|NF-SG|D+-SG|GM-SG|6%'
+  - '[qfzyfx] 青枫资源分享@QFZYFX 🇸🇬SG_37|2.0MB/s|GPT⁺-SG|YT-SG|NF-SG|D+-SG|GM-SG|6%'
+  - '[qfzyfx] 青枫资源分享@QFZYFX 🇸🇬SG_38|1.3MB/s|YT-SG|NF-SG|D+-SG|GM-SG|6%'
+  - '[qfzyfx] 青枫资源分享@QFZYFX 🇸🇬SG_39|292KB/s|GPT-SG|YT-SG|NF-SG|D+-SG|GM-SG|6%'
   - '[qfzyfx] 青枫资源分享@QFZYFX 🇵🇭PH_1|967KB/s|GPT⁺-PH|YT-US|NF-HK|D+-PH|GM-US|0%'
   - '[qfzyfx] 青枫资源分享@QFZYFX 🇸🇬SG_40|1.7MB/s|GPT⁺-SG|YT-SG|NF-SG|D+-SG|GM-SG|0%'
   - '[qfzyfx] 青枫资源分享@QFZYFX 🇮🇹IT_2|1.4MB/s|GPT⁺-IT|YT-US|NF-IT|0%'
   - '[qfzyfx] 青枫资源分享@QFZYFX 🇺🇸US_27|590KB/s|GPT⁺-US|YT-US|NF-US|GM-US|57%'
+  - '[qfzyfx] 青枫资源分享@QFZYFX 🇧🇬BG_1|407KB/s|GPT⁺-BG|YT-RU|NF-BG|D+-IT|6%'
   - '[qfzyfx] 青枫资源分享@QFZYFX 🇵🇱PL_1|226KB/s|GPT⁺-PL|YT-US|NF-PL|GM-UZ|20%'
   - '[qfzyfx] 青枫资源分享@QFZYFX 🇺🇸US_28|308KB/s|GPT⁺-US|YT-US|NF-US|GM-US|2%'
   - '[qfzyfx] 青枫资源分享@QFZYFX 🇳🇱NL_8|2.0MB/s|GPT⁺-NL|YT-NL|NF-NL|GM-NL|50%'
@@ -9443,11 +10564,19 @@ proxy-groups:
   - '[qfzyfx] 青枫资源分享@QFZYFX 🇳🇱NL_11|880KB/s|GPT⁺-NL|NF-NL|GM-NL|0%'
   - '[qfzyfx] 青枫资源分享@QFZYFX 🇸🇬SG_44|1.6MB/s|GPT⁺-SG|YT-SG|NF-SG|GM-SG|33%'
   - '[qfzyfx] 青枫资源分享@QFZYFX 🇸🇬SG_45|1005KB/s|GPT⁺-SG|YT-SG|NF-SG|D+-SG|GM-SG|33%'
+  - '[qfzyfx] 青枫资源分享@QFZYFX 🇸🇬SG_47|1.8MB/s|GPT⁺-SG|YT-SG|NF-SG|D+-SG|GM-SG|6%'
+  - '[qfzyfx] 青枫资源分享@QFZYFX 🇸🇬SG_48|1.7MB/s|YT-SG|NF-SG|D+-SG|GM-SG|6%'
+  - '[qfzyfx] 青枫资源分享@QFZYFX 🇸🇬SG_49|1.3MB/s|YT-SG|NF-SG|D+-SG|GM-SG|6%'
+  - '[qfzyfx] 青枫资源分享@QFZYFX 🇸🇬SG_51|1.0MB/s|GPT⁺-SG|YT-SG|NF-SG|D+-SG|GM-SG|6%'
   - '[qfzyfx] 青枫资源分享@QFZYFX 🇨🇱CL_1|282KB/s|GPT⁺-CL|YT-GB|NF-CL|D+-CL|GM-GB|66%'
   - '[qfzyfx] 青枫资源分享@QFZYFX 🇧🇷BR_1|175KB/s|GPT⁺-BR|YT-BR|NF-BR|GM-BR|45%'
+  - '[qfzyfx] 青枫资源分享@QFZYFX 🇸🇬SG_52|2.4MB/s|YT-SG|NF-SG|D+-SG|GM-SG|6%'
+  - '[qfzyfx] 青枫资源分享@QFZYFX 🇸🇬SG_53|974KB/s|GPT⁺-SG|YT-SG|NF-SG|D+-SG|GM-SG|6%'
+  - '[qfzyfx] 青枫资源分享@QFZYFX 🇧🇬BG_2|179KB/s|GPT⁺-BG|YT-RU|NF-BG|D+-IT|6%'
   - '[qfzyfx] 青枫资源分享@QFZYFX 🇧🇬BG_3|235KB/s|GPT⁺-BG|YT-RU|NF-BG|D+-IT|6%'
   - '[qfzyfx] 青枫资源分享@QFZYFX 🇧🇬BG_4|528KB/s|GPT⁺-BG|YT-RU|NF-BG|D+-IT|6%'
   - '[qfzyfx] 青枫资源分享@QFZYFX 🇧🇬BG_5|158KB/s|GPT⁺-BG|YT-RU|NF-BG|D+-IT|6%'
+  - '[qfzyfx] 青枫资源分享@QFZYFX 🇷🇴RO_4|192KB/s|GPT⁺-RO|NF-RO|GM-RO|51%'
   - '[qfzyfx] 青枫资源分享@QFZYFX 🇺🇸US_65|1.2MB/s|GPT⁺-US|YT-US|NF-US|2%'
   - '[qfzyfx] 青枫资源分享@QFZYFX 🇫🇮FI_1|1.4MB/s|GPT⁺-FI|YT-RU|NF-LV|0%'
   - '[qfzyfx] 青枫资源分享@QFZYFX 🇫🇮FI_2|1.3MB/s|GPT⁺-FI|YT-RU|NF-LV|0%'
@@ -9463,7 +10592,11 @@ proxy-groups:
   - '[qfzyfx] 青枫资源分享@QFZYFX 🇫🇷FR_1|1.8MB/s|GPT⁺-FR|YT-FR|NF-FR|GM-FR|66%'
   - '[qfzyfx] 青枫资源分享@QFZYFX 🇩🇪DE_13|1.6MB/s|GPT⁺-DE|YT-DE|NF-DE|GM-US|8%'
   - '[qfzyfx] 青枫资源分享@QFZYFX 🇩🇪DE_14|444KB/s|GPT⁺-DE|YT-DE|NF-DE|GM-US|6%'
-  - '[qfzyfx] 青枫资源分享@QFZYFX 🇵🇱PL_3|1.5MB/s|GPT⁺-PL|YT-US|NF-PL|GM-UZ|0%'
+  - '[qfzyfx] 青枫资源分享@QFZYFX 🇸🇬SG_58|2.1MB/s|GPT-SG|YT-SG|NF-SG|D+-SG|GM-SG|6%'
+  - '[qfzyfx] 青枫资源分享@QFZYFX 🇸🇬SG_59|952KB/s|GPT⁺-SG|YT-SG|NF-SG|D+-SG|GM-SG|6%'
+  - '[qfzyfx] 青枫资源分享@QFZYFX 🇸🇬SG_61|484KB/s|YT-SG|NF-SG|D+-SG|GM-SG|6%'
+  - '[qfzyfx] 青枫资源分享@QFZYFX 🇸🇬SG_62|2.1MB/s|GPT⁺-SG|YT-SG|NF-SG|D+-SG|GM-SG|6%'
+  - '[qfzyfx] 青枫资源分享@QFZYFX 🇫🇷FR_2|1.4MB/s|GPT⁺-FR|YT-FR|NF-IT|D+-FR|GM-FR|6%'
   - '[qfzyfx] 青枫资源分享@QFZYFX 🇺🇸US_66|1.6MB/s|GPT⁺-US|YT-US|NF-US|GM-US|78%'
   - '[qfzyfx] 青枫资源分享@QFZYFX 🇧🇷BR_2|165KB/s|GPT⁺-BR|YT-GB|NF-BR|GM-GB|66%'
   - '[qfzyfx] 青枫资源分享@QFZYFX 🇺🇸US_67|1.8MB/s|GPT⁺-US|YT-RU|NF-US|0%'
@@ -9474,6 +10607,7 @@ proxy-groups:
   - '[qfzyfx] 青枫资源分享@QFZYFX 🇺🇸US_70|920KB/s|GPT⁺-US|YT-GB|NF-US|GM-GB|100%'
   - '[qfzyfx] 青枫资源分享@QFZYFX 🇹🇷TR_1|310KB/s|GPT⁺-TR|YT-TR|NF-TR|D+-TR|0%'
   - '[qfzyfx] 青枫资源分享@QFZYFX 🇺🇸US_71|144KB/s|GPT⁺-US|YT-RU|NF-US|2%'
+  - '[qfzyfx] 青枫资源分享@QFZYFX 🇺🇸US_72|2.0MB/s|GPT⁺-US|YT-GB|NF-US|D+-US|GM-GB|41%'
   - '[qfzyfx] 青枫资源分享@QFZYFX 🇮🇳IN_2|1.1MB/s|GPT⁺-IN|YT-IN|NF-IN|GM-IN|6%'
   - '[qfzyfx] 青枫资源分享@QFZYFX 🇳🇱NL_15|2.0MB/s|GPT⁺-NL|YT-RU|NF-NL|31%'
   - '[qfzyfx] 青枫资源分享@QFZYFX 🇻🇳VN_1|2.1MB/s|GPT⁺-VN|YT-ID|NF-SG|GM-ID|0%'
@@ -9491,51 +10625,75 @@ proxy-groups:
   - '[qfzyfx] 青枫资源分享@QFZYFX 🇳🇱NL_21|154KB/s|GPT⁺-NL|YT-NL|NF-NL|GM-NL|50%'
   - '[qfzyfx] 青枫资源分享@QFZYFX 🇳🇱NL_22|222KB/s|GPT⁺-NL|YT-NL|NF-NL|GM-NL|63%'
   - '[qfzyfx] 青枫资源分享@QFZYFX 🇺🇸US_88|180KB/s|GPT⁺-US|YT-US|NF-US|D+-US|GM-US|0%'
+  - '[qfzyfx] 青枫资源分享@QFZYFX 🇷🇴RO_11|189KB/s|GPT⁺-RO|YT-RO|NF-RO|GM-RO|51%'
   - '[qfzyfx] 青枫资源分享@QFZYFX 🇳🇱NL_27|272KB/s|GPT⁺-NL|YT-NL|NF-NL|GM-NL|50%'
   - '[qfzyfx] 青枫资源分享@QFZYFX 🇷🇴RO_13|525KB/s|GPT⁺-RO|NF-RO|GM-RO|51%'
   - '[qfzyfx] 青枫资源分享@QFZYFX 🇺🇸US_92|273KB/s|GPT⁺-US|YT-US|NF-US|GM-US|85%'
   - '[qfzyfx] 青枫资源分享@QFZYFX 🇺🇸US_93|212KB/s|GPT⁺-US|YT-US|NF-US|GM-US|58%'
+  - '[qfzyfx] 青枫资源分享@QFZYFX 🇷🇴RO_15|138KB/s|GPT⁺-RO|YT-RO|NF-RO|GM-RO|51%'
+  - '[qfzyfx] 青枫资源分享@QFZYFX 🇷🇴RO_20|696KB/s|GPT⁺-RO|NF-RO|GM-RO|51%'
   - '[qfzyfx] 青枫资源分享@QFZYFX 🇬🇧GB_5|1.0MB/s|GPT⁺-GB|NF-DE|D+-GB|0%'
   - '[qfzyfx] 青枫资源分享@QFZYFX 🇳🇱NL_29|2.1MB/s|GPT⁺-NL|YT-NL|NF-NL|GM-NL|63%'
   - '[qfzyfx] 青枫资源分享@QFZYFX 🇳🇱NL_30|957KB/s|GPT⁺-NL|YT-NL|NF-NL|D+-US|GM-NL|30%'
+  - '[qfzyfx] 青枫资源分享@QFZYFX 🇷🇴RO_23|1.2MB/s|GPT⁺-RO|YT-RO|NF-RO|GM-RO|33%'
   - '[qfzyfx] 青枫资源分享@QFZYFX 🇩🇪DE_19|1.5MB/s|GPT⁺-DE|YT-DE|NF-HU|D+-DE|GM-DE|23%'
   - '[qfzyfx] 青枫资源分享@QFZYFX 🇳🇱NL_31|1.6MB/s|GPT⁺-NL|YT-NL|NF-NL|GM-NL|63%'
+  - '[qfzyfx] 青枫资源分享@QFZYFX 🇷🇴RO_27|151KB/s|GPT⁺-RO|YT-RO|NF-RO|GM-RO|51%'
   - '[qfzyfx] 青枫资源分享@QFZYFX 🇫🇮FI_5|566KB/s|GPT⁺-FI|YT-LV|NF-FI|GM-LV|0%'
   - '[qfzyfx] 青枫资源分享@QFZYFX 🇺🇸US_98|2.0MB/s|GPT⁺-US|YT-US|NF-US|GM-US|58%'
+  - '[qfzyfx] 青枫资源分享@QFZYFX 🇷🇴RO_32|130KB/s|GPT⁺-RO|YT-RO|NF-RO|GM-RO|51%'
+  - '[qfzyfx] 青枫资源分享@QFZYFX 🇷🇴RO_33|384KB/s|GPT⁺-RO|NF-RO|GM-RO|51%'
+  - '[qfzyfx] 青枫资源分享@QFZYFX 🇷🇴RO_34|417KB/s|GPT⁺-RO|YT-RO|NF-RO|GM-RO|51%'
+  - '[qfzyfx] 青枫资源分享@QFZYFX 🇷🇴RO_36|413KB/s|GPT⁺-RO|NF-RO|GM-RO|51%'
+  - '[qfzyfx] 青枫资源分享@QFZYFX 🇷🇴RO_37|1.5MB/s|GPT⁺-RO|NF-RO|GM-RO|51%'
   - '[qfzyfx] 青枫资源分享@QFZYFX 🇫🇷FR_4|1.9MB/s|GPT⁺-FR|YT-FR|NF-FR|D+-FR|GM-FR|1%'
+  - '[qfzyfx] 青枫资源分享@QFZYFX 🇷🇴RO_38|633KB/s|GPT⁺-RO|YT-RO|NF-RO|GM-RO|100%'
+  - '[qfzyfx] 青枫资源分享@QFZYFX 🇷🇴RO_40|355KB/s|GPT⁺-RO|NF-RO|GM-RO|51%'
   - '[qfzyfx] 青枫资源分享@QFZYFX 🇺🇸US_100|1.0MB/s|GPT⁺-US|YT-US|NF-US|D+-US|GM-US|9%'
+  - '[qfzyfx] 青枫资源分享@QFZYFX 🇷🇴RO_42|1.4MB/s|GPT⁺-RO|YT-RO|NF-RO|GM-RO|51%'
   - '[qfzyfx] 青枫资源分享@QFZYFX 🇺🇸US_102|435KB/s|GPT⁺-US|YT-US|NF-US|D+-US|GM-US|0%'
   - '[qfzyfx] 青枫资源分享@QFZYFX 🇳🇱NL_32|720KB/s|GPT⁺-NL|YT-NL|NF-NL|GM-NL|21%'
   - '[qfzyfx] 青枫资源分享@QFZYFX 🇷🇴RO_50|1.5MB/s|GPT⁺-RO|NF-RO|D+-GB|GM-FR|0%'
+  - '[qfzyfx] 青枫资源分享@QFZYFX 🇷🇴RO_53|147KB/s|GPT⁺-RO|YT-RO|NF-RO|GM-RO|51%'
   - '[qfzyfx] 青枫资源分享@QFZYFX 🇸🇬SG_64|354KB/s|GPT⁺-SG|YT-SG|NF-SG|D+-SG|GM-SG|33%'
   - '[qfzyfx] 青枫资源分享@QFZYFX 🇸🇬SG_65|2.6MB/s|GPT⁺-SG|YT-SG|NF-SG|D+-SG|GM-SG|33%'
+  - '[qfzyfx] 青枫资源分享@QFZYFX 🇷🇴RO_56|537KB/s|GPT⁺-RO|YT-RO|NF-RO|GM-RO|51%'
+  - '[qfzyfx] 青枫资源分享@QFZYFX 🇷🇴RO_57|1003KB/s|GPT⁺-RO|NF-RO|GM-RO|51%'
   - '[qfzyfx] 青枫资源分享@QFZYFX 🇸🇬SG_66|1.8MB/s|GPT⁺-SG|YT-SG|NF-SG|D+-SG|GM-SG|33%'
   - '[qfzyfx] 青枫资源分享@QFZYFX 🇵🇭PH_2|2.7MB/s|GPT⁺-PH|YT-US|NF-HK|D+-PH|GM-US|0%'
   - '[qfzyfx] 青枫资源分享@QFZYFX 🇩🇪DE_20|220KB/s|GPT⁺-DE|YT-CN|NF-DE|D+-DE|0%'
   - '[qfzyfx] 青枫资源分享@QFZYFX 🇸🇬SG_67|508KB/s|GPT⁺-SG|YT-SG|NF-SG|D+-SG|GM-SG|33%'
+  - '[qfzyfx] 青枫资源分享@QFZYFX 🇷🇴RO_59|199KB/s|GPT⁺-RO|YT-RO|NF-RO|GM-RO|51%'
   - '[qfzyfx] 青枫资源分享@QFZYFX 🇵🇱PL_5|366KB/s|GPT⁺-PL|YT-GB|NF-PL|D+-IL|GM-GB|0%'
   - '[qfzyfx] 青枫资源分享@QFZYFX 🇳🇱NL_33|2.1MB/s|GPT⁺-NL|NF-NL|GM-NL|0%'
   - '[qfzyfx] 青枫资源分享@QFZYFX 🇫🇷FR_5|1.9MB/s|GPT⁺-FR|YT-FR|NF-FR|D+-FR|GM-FR|1%'
   - '[qfzyfx] 青枫资源分享@QFZYFX 🇮🇩ID_1|2.4MB/s|GPT⁺-ID|YT-CN|NF-SG|D+-ID|0%'
   - '[qfzyfx] 青枫资源分享@QFZYFX 🇩🇪DE_21|428KB/s|GPT⁺-DE|YT-DE|NF-DE|D+-DE|4%'
-  - '[qfzyfx] 青枫资源分享@QFZYFX 🇮🇱IL_1|587KB/s|GPT⁺-IL|YT-US|NF-IL|D+-IL|GM-US|1%'
   - '[qfzyfx] 青枫资源分享@QFZYFX 🇺🇸US_103|245KB/s|GPT⁺-US|YT-US|NF-US|0%'
+  - '[qfzyfx] 青枫资源分享@QFZYFX 🇷🇴RO_64|897KB/s|GPT⁺-RO|NF-RO|GM-RO|51%'
+  - '[qfzyfx] 青枫资源分享@QFZYFX 🇷🇴RO_65|1.4MB/s|GPT⁺-RO|NF-RO|GM-RO|51%'
   - '[qfzyfx] 青枫资源分享@QFZYFX 🇩🇪DE_23|2.4MB/s|GPT⁺-DE|YT-CN|NF-DE|40%'
   - '[qfzyfx] 青枫资源分享@QFZYFX 🇩🇪DE_24|180KB/s|GPT⁺-DE|YT-CN|NF-DE|25%'
   - '[qfzyfx] 青枫资源分享@QFZYFX 🇩🇪DE_25|725KB/s|GPT⁺-DE|YT-CN|NF-DE|25%'
+  - '[qfzyfx] 青枫资源分享@QFZYFX 🇨🇭CH_3|1.2MB/s|GPT⁺-CH|YT-CH|NF-CH|D+-CH|GM-CH|6%'
   - '[qfzyfx] 青枫资源分享@QFZYFX 🇩🇪DE_26|2.1MB/s|GPT⁺-DE|YT-CN|NF-DE|100%'
   - '[qfzyfx] 青枫资源分享@QFZYFX 🇳🇱NL_39|174KB/s|GPT⁺-NL|NF-NL|GM-NL|0%'
+  - '[qfzyfx] 青枫资源分享@QFZYFX 🇫🇷FR_6|577KB/s|GPT-US|YT-FR|NF-FR|D+-FR|GM-FR|6%'
   - '[qfzyfx] 青枫资源分享@QFZYFX 🇩🇪DE_28|1.1MB/s|GPT⁺-DE|YT-DE|NF-DE|GM-DE|57%'
   - '[qfzyfx] 青枫资源分享@QFZYFX 🇺🇸US_104|170KB/s|GPT⁺-US|YT-US|NF-US|D+-US|GM-US|0%'
+  - '[qfzyfx] 青枫资源分享@QFZYFX 🇩🇪DE_29|2.1MB/s|GPT⁺-US|YT-US|NF-DE|D+-DE|6%'
   - '[qfzyfx] 青枫资源分享@QFZYFX 🇪🇪EE_3|1.1MB/s|GPT⁺-EE|YT-LV|NF-LV|GM-LV|0%'
   - '[qfzyfx] 青枫资源分享@QFZYFX 🇩🇪DE_30|580KB/s|GPT⁺-DE|YT-CN|NF-DE|40%'
   - '[qfzyfx] 青枫资源分享@QFZYFX 🇩🇪DE_31|2.3MB/s|GPT⁺-DE|YT-CN|NF-DE|60%'
   - '[qfzyfx] 青枫资源分享@QFZYFX 🇩🇪DE_32|2.0MB/s|GPT⁺-DE|YT-CN|NF-DE|60%'
   - '[qfzyfx] 青枫资源分享@QFZYFX 🇩🇪DE_33|1.2MB/s|GPT⁺-DE|YT-DE|NF-DE|GM-DE|57%'
+  - '[qfzyfx] 青枫资源分享@QFZYFX 🇩🇪DE_34|2.1MB/s|GPT-US|YT-US|NF-DE|D+-DE|6%'
+  - '[qfzyfx] 青枫资源分享@QFZYFX 🇩🇪DE_35|2.1MB/s|GPT⁺-US|YT-US|NF-DE|D+-DE|6%'
   - '[qfzyfx] 青枫资源分享@QFZYFX 🇲🇽MX_1|603KB/s|GPT⁺-MX|YT-US|NF-MX|0%'
   - '[qfzyfx] 青枫资源分享@QFZYFX 🇺🇸US_105|515KB/s|GPT⁺-US|YT-US|NF-US|D+-US|GM-US|4%'
   - '[qfzyfx] 青枫资源分享@QFZYFX 🇬🇧GB_7|197KB/s|GPT⁺-GB|NF-GB|GM-GB|63%'
   - '[qfzyfx] 青枫资源分享@QFZYFX 🇲🇽MX_2|145KB/s|GPT⁺-MX|YT-US|NF-MX|0%'
+  - '[qfzyfx] 青枫资源分享@QFZYFX 🇩🇪DE_38|324KB/s|GPT-DE|NF-DE|6%'
   - '[qfzyfx] 青枫资源分享@QFZYFX 🇨🇱CL_2|1.6MB/s|GPT⁺-CL|YT-GB|NF-CL|D+-CL|GM-GB|66%'
   - '[qfzyfx] 青枫资源分享@QFZYFX 🇩🇪DE_39|617KB/s|GPT⁺-DE|NF-DE|GM-DE|38%'
   - '[qfzyfx] 青枫资源分享@QFZYFX 🇵🇱PL_6|491KB/s|GPT⁺-PL|YT-RU|NF-PL|GM-DE|0%'
@@ -9545,39 +10703,40 @@ proxy-groups:
   - '[qfzyfx] 青枫资源分享@QFZYFX 🇵🇱PL_9|2.5MB/s|GPT⁺-PL|YT-RU|NF-PL|D+-PL|17%'
   - '[qfzyfx] 青枫资源分享@QFZYFX 🇩🇪DE_40|163KB/s|GPT⁺-DE|NF-DE|GM-DE|38%'
   - '[qfzyfx] 青枫资源分享@QFZYFX 🇵🇱PL_10|562KB/s|GPT⁺-PL|YT-RU|NF-PL|GM-DE|0%'
-  - '[qfzyfx] 青枫资源分享@QFZYFX 🇷🇺RU_2|1.9MB/s|YT-RU|0%'
   - '[qfzyfx] 青枫资源分享@QFZYFX 🇵🇱PL_11|1.2MB/s|GPT⁺-PL|YT-RU|NF-PL|GM-DE|0%'
   - '[qfzyfx] 青枫资源分享@QFZYFX 🇵🇱PL_12|1013KB/s|GPT⁺-PL|YT-RU|NF-PL|GM-DE|0%'
   - '[qfzyfx] 青枫资源分享@QFZYFX 🇵🇱PL_13|2.5MB/s|GPT⁺-PL|YT-RU|NF-PL|D+-PL|17%'
   - '[qfzyfx] 青枫资源分享@QFZYFX 🇩🇪DE_41|353KB/s|GPT⁺-DE|YT-US|NF-DE|GM-DE|0%'
   - '[qfzyfx] 青枫资源分享@QFZYFX 🇵🇱PL_14|1.5MB/s|GPT⁺-PL|YT-RU|NF-PL|GM-DE|0%'
-  - '[qfzyfx] 青枫资源分享@QFZYFX 🇺🇸US_108|2.6MB/s|GPT⁺-US|YT-US|NF-US|D+-US|GM-US|66%'
-  - '[qfzyfx] 青枫资源分享@QFZYFX 🇷🇺RU_3|1.8MB/s|YT-RU|0%'
-  - '[xqkxw] 乌克兰  YouTube@小青科学网'
   - '[xqkxw] 德国  YouTube@小青科学网_48'
   - '[xqkxw] 英国  YouTube@小青科学网_2'
   - '[xqkxw] 美国  YouTube@小青科学网_11'
   - '[xqkxw] 美国  YouTube@小青科学网_7'
-  - '[xqkxw] 捷克  YouTube@小青科学网'
+  - '[xqkxw] 美国  YouTube@小青科学网_116'
   - '[xqkxw] node-58'
   - '[xqkxw] 英国  YouTube@小青科学网_10'
+  - '[yudou] 美国(yudou99.com 玉豆分享)'
+  - '[yudou] 德国(yudou99.com 玉豆分享) (2)'
+  - '[yudou] 美国(yudou99.com 玉豆分享) (2)'
+  - '[yudou] 德国(yudou99.com 玉豆分享) (4)'
+  - '[yudou] 美国(yudou99.com 玉豆分享) (5)'
   - '[yudou] 美国(yudou99.com 玉豆分享) (6)'
+  - '[yudou] 美国(yudou99.com 玉豆分享) (9)'
   - '[yudou] 美国(yudou99.com 玉豆分享) (10)'
   - '[yudou] 美国(yudou99.com 玉豆分享) (11)'
+  - '[yudou] 美国(yudou99.com 玉豆分享) (16)'
   - '[yudou] 俄罗斯(yudou99.com 玉豆分享)'
-  - '[yudou] 德国(yudou99.com 玉豆分享) (8)'
+  - '[yudou] 美国(yudou99.com 玉豆分享) (46)'
   - '[yudou] 俄罗斯(yudou99.com 玉豆分享) (2)'
   - '[yudou] 俄罗斯(yudou99.com 玉豆分享) (3)'
   - '[zyfxs] 🇺🇸_美国_youtube@资源分享师_03'
   - '[zyfxs] 🇵🇱_波兰_youtube@资源分享师_07'
-  - '[zyfxs] 🇷🇺_俄罗斯_youtube@资源分享师_08'
   - '[zyfxs] 🇺🇸_美国_youtube@资源分享师_14'
   - '[zyfxs] 🇺🇸_美国_youtube@资源分享师_15'
   - '[zyfxs] 🇩🇪_德国_youtube@资源分享师_19'
   - '[zyfxs] 🇵🇱_波兰_youtube@资源分享师_32'
   - '[zyfxs] 🇵🇱_波兰_youtube@资源分享师_35'
-  - '[zyfxs] 🇨🇦_加拿大_youtube@资源分享师_50'
-  - '[zyfxs] 🇸🇬_新加坡_youtube@资源分享师_53'
+  - '[zyfxs] 🇩🇪_德国_youtube@资源分享师_45'
   - '[zyfxs] 🇺🇸_美国_youtube@资源分享师_57'
   - '[zyfxs] 🇺🇸_美国_youtube@资源分享师_58'
   - '[zyfxs] 🇺🇸_美国_youtube@资源分享师_59'
